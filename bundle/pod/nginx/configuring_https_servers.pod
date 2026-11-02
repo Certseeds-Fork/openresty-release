@@ -448,6 +448,51 @@ an OpenSSL library without SNI support, nginx displays the warning:
 
 
 
+=head2 Client SSL certificates
+
+
+
+L<Verification
+of client SSL certificates|ngx_http_ssl_module> should be configured with care
+in named-based HTTPS servers.
+If a client does not request a server name through SNI,
+the entire SSL configuration of the default server is used
+to establish the connection.
+In this case,
+the server configuration that processes the HTTP request
+may be switched afterwards; see
+L<Virtual
+server selection|server_names>.
+As a result, a client with a certificate trusted by the default server
+may be able to request resources from other servers
+listening on the same address,
+including servers that verify client certificates
+against a different certificate authority.
+
+
+
+
+
+If this is not desired,
+connections without SNI should be limited by
+L<ngx_http_ssl_module>
+in the default server.
+This will enforce the check for inappropriate
+L<connection
+reuse|https://datatracker.ietf.org/doc/html/rfc9113#name-connection-reuse>:
+
+    
+    server {
+        listen               443 ssl default_server;
+        ssl_reject_handshake on;
+        return               421;
+    }
+
+
+
+
+
+
 =head1 Compatibility
 
 

@@ -277,3 +277,15 @@ the old master process, and only new processes will stay:
 
 
 
+
+
+
+
+B<NOTE>
+
+To preserve established QUIC connections during an upgrade or reload,
+L<ngx_http_v3_module>
+should be enabled.
+
+
+

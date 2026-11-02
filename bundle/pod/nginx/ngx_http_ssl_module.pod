@@ -259,6 +259,32 @@ and this may have a negative impact on performance.
 
 
 
+Since $ssl_server_name
+is chosen by the client,
+loading certificates with such a file name should be filtered:
+
+    
+    map $ssl_server_name $name {
+        hostnames;
+    
+        default        www.example.org;
+    
+        .example.org   www.example.org;
+        .example.com   www.example.com;
+    }
+    
+    server {
+        listen              443 ssl;
+        ssl_certificate     certs/$name.crt;
+        ssl_certificate_key certs/$name.key;
+    }
+
+
+
+
+
+
+
 The value
 C<data>:I<C<$variable>>
 can be specified instead of the I<C<file>> (1.15.10),
@@ -391,8 +417,6 @@ disables the cache.
 Example:
 
     
-    ssl_certificate       $ssl_server_name.crt;
-    ssl_certificate_key   $ssl_server_name.key;
     ssl_certificate_cache max=1000 inactive=20s valid=1m;
 
 
@@ -767,6 +791,17 @@ L<BoringSSL|https://boringssl.googlesource.com/boringssl/>.
 
 
 
+If the directive is specified
+on the L<ngx_http_core_module> level,
+the value from the default server can be used.
+Details are provided in the
+“L<Virtual
+server selection|server_names>” section.
+
+
+
+
+
 
 B<NOTE>
 
@@ -905,9 +940,9 @@ This directive appeared in version 1.29.4.
 
 Specifies a I<C<file>> with encrypted ClientHello configuration
 (C<ECHConfig>) in the
-L<PEM|https://datatracker.ietf.org/doc/draft-farrell-tls-pemesni/>
+L<PEM|https://datatracker.ietf.org/doc/html/rfc9934>
 format used to enable TLS 1.3
-L<ECH|https://datatracker.ietf.org/doc/html/draft-ietf-tls-esni>
+L<ECH|https://datatracker.ietf.org/doc/html/rfc9849>
 in shared mode.
 
 
@@ -917,9 +952,7 @@ in shared mode.
 
 B<NOTE>
 
-The directive is currently supported only when using OpenSSL
-L<ECH
-feature branch|https://github.com/openssl/openssl/tree/feature/ech>.
+The directive is supported when using OpenSSL 4.0 or higher.
 
 
 
@@ -951,7 +984,7 @@ This directive appeared in version 1.27.2.
 Enables logging of client connection SSL keys
 and specifies the path to the key log file.
 Keys are logged in the
-L<SSLKEYLOGFILE|https://datatracker.ietf.org/doc/html/draft-ietf-tls-keylogfile>
+L<SSLKEYLOGFILE|https://datatracker.ietf.org/doc/html/rfc9850>
 format compatible with Wireshark.
 
 
@@ -1424,6 +1457,17 @@ be more efficient.
 
 
 
+If the directive is specified
+on the L<ngx_http_core_module> level,
+the value from the default server can be used.
+Details are provided in the
+“L<Virtual
+server selection|server_names>” section.
+
+
+
+
+
 
 
 =head2 ssl_session_ticket_key
@@ -1484,6 +1528,17 @@ or AES128 (for 48-byte keys) is used for encryption.
 
 
 
+If the directive is specified
+on the L<ngx_http_core_module> level,
+the value from the default server can be used.
+Details are provided in the
+“L<Virtual
+server selection|server_names>” section.
+
+
+
+
+
 
 
 =head2 ssl_session_tickets
@@ -1515,6 +1570,17 @@ L<TLS session tickets|https://datatracker.ietf.org/doc/html/rfc5077>.
 
 
 
+If the directive is specified
+on the L<ngx_http_core_module> level,
+the value from the default server can be used.
+Details are provided in the
+“L<Virtual
+server selection|server_names>” section.
+
+
+
+
+
 
 
 =head2 ssl_session_timeout
@@ -1537,6 +1603,17 @@ B<context:> I<server>
 
 Specifies a time during which a client may reuse the
 session parameters.
+
+
+
+
+
+If the directive is specified
+on the L<ngx_http_core_module> level,
+the value from the default server can be used.
+Details are provided in the
+“L<Virtual
+server selection|server_names>” section.
 
 
 
@@ -2195,10 +2272,8 @@ returns the result of TLS 1.3 ECH processing:
 
 B<NOTE>
 
-The variable is currently supported only when using OpenSSL
-L<ECH feature branch|https://github.com/openssl/openssl/tree/feature/ech>
-and is therefore subject to change.
-The variable value will otherwise be an empty string.
+The variable is supported only when using OpenSSL version 4.0 or higher.
+With older versions, the variable value will be an empty string.
 
 
 
@@ -2254,6 +2329,36 @@ for the server certificate for an established SSL connection (1.29.3).
 B<NOTE>
 
 The variable is supported only when using OpenSSL version 3.5 or higher.
+With older versions, the variable value will be an empty string.
+
+
+B<NOTE>
+
+The variable is available only for new sessions.
+
+
+
+
+=item C<$ssl_sigalgs>
+
+
+
+
+returns the list of
+L<signature algorithms|https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml#tls-parameters-16>
+supported by the client (1.31.2).
+Known values are listed by names, unknown are shown in hexadecimal,
+for example:
+
+    
+    0xfe00:rsa_pkcs1_sha256:rsa_pss_rsae_sha256:ecdsa_secp256r1_sha256
+
+
+
+B<NOTE>
+
+The variable is fully supported only when using OpenSSL version 4.0 or higher.
+For OpenSSL versions 1.0.2+, the values are always shown in hexadecimal.
 With older versions, the variable value will be an empty string.
 
 

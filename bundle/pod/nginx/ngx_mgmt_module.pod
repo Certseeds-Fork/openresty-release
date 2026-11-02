@@ -190,6 +190,56 @@ C<E<sol>usrE<sol>localE<sol>etcE<sol>nginxE<sol>> for FreeBSD.
 
 
 
+=head2 license_pending_token
+
+
+B<syntax:> license_pending_token I<I<C<file>> E<verbar> C<off>>
+
+
+
+B<context:> I<mgmt>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Controls how a renewed JWT license token is handled
+after it is received from the F5 licensing endpoint.
+By default, the renewed token is saved and applied immediately.
+
+
+
+
+
+When set to a I<C<file>> path,
+the renewed token is saved to the specified file but not applied.
+The path is relative to
+C<state_path>.
+The token can be copied to the active license token file or applied using the
+C<PUT> method of the
+C<E<sol>apiE<sol>10E<sol>license> API endpoint.
+
+
+
+
+
+
+When set to C<off>,
+the renewal event is logged but the token is discarded.
+In this case, JWT license renewal is managed entirely through the
+C<PUT> method of the
+C<E<sol>apiE<sol>10E<sol>license> API endpoint.
+
+
+
+
+
+
+
 =head2 proxy
 
 

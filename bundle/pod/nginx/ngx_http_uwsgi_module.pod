@@ -2427,6 +2427,80 @@ C<SO_KEEPALIVE> socket option is turned on for the socket.
 
 
 
+=head2 uwsgi_socket_rcvbuf
+
+
+B<syntax:> uwsgi_socket_rcvbuf I<I<C<size>>>
+
+
+
+B<context:> I<http>
+
+
+B<context:> I<server>
+
+
+B<context:> I<location>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Sets the receive buffer size
+(the C<SO_RCVBUF> option)
+for outgoing connections to a uwsgi server.
+The special value C<0> cancels the effect
+of the C<uwsgi_socket_rcvbuf> directive
+inherited from the previous configuration level, which allows
+keeping the operating system’s settings in effect for the socket.
+
+
+
+
+
+
+
+=head2 uwsgi_socket_sndbuf
+
+
+B<syntax:> uwsgi_socket_sndbuf I<I<C<size>>>
+
+
+
+B<context:> I<http>
+
+
+B<context:> I<server>
+
+
+B<context:> I<location>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Sets the send buffer size
+(the C<SO_SNDBUF> option)
+for outgoing connections to a uwsgi server.
+The special value C<0> cancels the effect
+of the C<uwsgi_socket_sndbuf> directive
+inherited from the previous configuration level, which allows
+keeping the operating system’s settings in effect for the socket.
+
+
+
+
+
+
+
 =head2 uwsgi_ssl_certificate
 
 
@@ -2807,7 +2881,7 @@ This directive appeared in version 1.27.2.
 Enables logging of secured uwsgi server connection SSL keys
 and specifies the path to the key log file.
 Keys are logged in the
-L<SSLKEYLOGFILE|https://datatracker.ietf.org/doc/html/draft-ietf-tls-keylogfile>
+L<SSLKEYLOGFILE|https://datatracker.ietf.org/doc/html/rfc9850>
 format compatible with Wireshark.
 
 

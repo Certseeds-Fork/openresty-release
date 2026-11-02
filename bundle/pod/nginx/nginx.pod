@@ -79,6 +79,12 @@ L<syntax>
 
 =item *
 
+L<regex_captures>
+
+
+
+=item *
+
 L<switches>
 
 
@@ -401,6 +407,12 @@ L<ngx_http_dav_module|ngx_http_dav_module>
 
 =item *
 
+L<ngx_http_db_module|ngx_http_db_module>
+
+
+
+=item *
+
 L<ngx_http_empty_gif_module|ngx_http_empty_gif_module>
 
 
@@ -492,6 +504,12 @@ L<ngx_http_internal_redirect_module|ngx_http_internal_redirect_module>
 =item *
 
 L<ngx_http_js_module|ngx_http_js_module>
+
+
+
+=item *
+
+L<ngx_http_json_module|ngx_http_json_module>
 
 
 

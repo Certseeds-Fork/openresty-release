@@ -89,6 +89,48 @@ It is enough to declare just the required character entities, for example:
 
 
 
+=head2 xml_external_entities
+
+
+B<syntax:> xml_external_entities I<C<on> E<verbar> C<off>>
+
+
+B<default:> I<off>
+
+
+B<context:> I<http>
+
+
+B<context:> I<server>
+
+
+B<context:> I<location>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Enables or disables loading of external entities declared in the
+internal DTD subset of the processed XML.
+Only loading of file-based external entities is supported.
+
+B<NOTE>
+
+To prevent reading arbitrary local files accessible to the worker
+process, it is recommended to enable external entities only when the
+processed XML is trusted.
+
+
+
+
+
+
+
+
 =head2 xslt_last_modified
 
 

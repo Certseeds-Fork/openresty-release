@@ -338,31 +338,67 @@ For example, half-request per second is 30rE<sol>m.
 
 
 
+Additionally,
+the following functionality is available as part of our
+commercial subscription:
+
+
+=over
+
+
+
+
+=item *
+
+
+
+The C<rate> parameter can contain variables (1.31.3).
+The rate is evaluated at runtime for each request.
+Example:
+
+    
+    map $uri $rate {
+        default       10r/s;
+        /api/slow     1r/s;
+        /api/fast     100r/s;
+    }
+    
+    limit_req_zone $binary_remote_addr zone=one:10m rate=$rate;
+
+
+
+
+
+
+
+=item *
+
+
+
 The C<sync> parameter (1.15.3) enables
 L<synchronization|ngx_stream_zone_sync_module>
 of the shared memory zone.
 
-B<NOTE>
-
-The C<sync> parameter is available as part of our
-commercial subscription.
 
 
 
 
+=item *
 
 
 
-B<NOTE>
-
-Additionally, as part of our
-commercial subscription,
-the
-L<status information|ngx_http_api_module>
+The L<status information|ngx_http_api_module>
 for each such shared memory zone can be
 L<obtained|ngx_http_api_module> or
 L<reset|ngx_http_api_module>
 with the L<API|ngx_http_api_module> since 1.17.7.
+
+
+
+
+
+=back
+
 
 
 

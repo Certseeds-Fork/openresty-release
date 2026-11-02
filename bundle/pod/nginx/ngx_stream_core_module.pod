@@ -794,7 +794,7 @@ preceding the name with a tilde (“C<~>”):
 
 
 Regular expressions can contain captures that can later
-be used in other directives:
+be used in other directives (see L<regex_captures>):
 
     
     server {
@@ -869,6 +869,26 @@ the first matching regular expression
 
 =back
 
+
+
+
+
+
+
+
+B<NOTE>
+
+The server is selected by name at the
+L<SSL|stream_processing> or
+L<preread|stream_processing> phase.
+Directives processed at earlier phases, such as
+L<ngx_stream_realip_module>,
+L<ngx_stream_limit_conn_module>,
+L<ngx_stream_set_module>,
+L<ngx_stream_access_module>, and
+L<ngx_stream_access_module>,
+are taken from the default server
+for the corresponding address:port pair.
 
 
 

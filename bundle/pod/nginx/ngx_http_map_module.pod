@@ -114,6 +114,11 @@ symbols (1.0.4) for case-insensitive matching.
 A regular expression can contain named and positional captures
 that can later be used in other directives along with the
 resulting variable.
+The regular expressions are matched when the resulting variable is
+evaluated, and a successful match replaces the positional captures
+“C<$1>”...“C<$9>”
+set by previously matched regular expressions, see
+L<regex_captures>.
 
 
 

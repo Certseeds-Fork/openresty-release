@@ -12,9 +12,8 @@ ngx_http_js_module - Module ngx_http_js_module
 
 
 The C<ngx_http_js_module> module is used to implement
-location and variable handlers
-in L<njs|index> —
-a subset of the JavaScript language.
+location, variable, and filter handlers in JavaScript
+with L<njs|index>.
 
 
 
@@ -139,10 +138,10 @@ The F<http.js> file:
         r.return(200, JSON.stringify(results, undefined, 4));
     }
     
-    // since 0.7.0
+    // since 0.9.5
     async function hash(r) {
         let hash = await crypto.subtle.digest('SHA-512', r.headersIn.host);
-        r.setReturnValue(Buffer.from(hash).toString('hex'));
+        return Buffer.from(hash).toString('hex');
     }
     
     export default {foo, summary, baz, hello, fetch, hash};
@@ -1168,7 +1167,8 @@ This directive appeared in version 0.4.0.
 
 
 
-Imports a module that implements location and variable handlers in njs.
+Imports a module that implements location, variable,
+and filter handlers in njs.
 The C<export_name> is used as a namespace
 to access module functions.
 If the C<export_name> is not specified,
@@ -1447,7 +1447,8 @@ by default, there is no delay.
 
 
 
-By default, the C<js_handler> is executed on worker process 0.
+By default, the C<js_periodic> handler
+is executed on worker process 0.
 The optional C<worker_affinity> parameter
 allows specifying particular worker processes
 where the location content handler should be executed.

@@ -293,6 +293,21 @@ to support more appropriate methods such as kqueue, epoll, or E<sol>devE<sol>pol
 
 
 =item 
+C<--with-control-api>
+
+
+
+
+
+enables the use of
+L<nginx control REST API|https://docs.nginx.com/nginx/admin-guide/basic-functionality/runtime-control#control-api>
+(1.31.5), see also the
+L<C<-l>|switches>
+command-line parameter.
+
+
+
+=item 
 C<--with-threads>
 
 
@@ -454,8 +469,13 @@ enables building the
 L<ngx_http_geoip_module|ngx_http_geoip_module>
 module that creates variables depending on the client IP address
 and the precompiled
-L<MaxMind|http://www.maxmind.com> databases.
+L<MaxMind|https://www.maxmind.com> databases.
 This module is not built by default.
+The L<libmaxminddb|https://github.com/maxmind/libmaxminddb>
+library for MMDB databases or
+L<GeoIP Legacy C|https://github.com/maxmind/geoip-api-c> library
+for DAT databases
+is required to build and run this module.
 
 
 
@@ -632,6 +652,21 @@ C<--with-http_stub_status_module>
 enables building the
 L<ngx_http_stub_status_module|ngx_http_stub_status_module>
 module that provides access to basic status information.
+This module is not built by default.
+
+
+
+=item 
+C<--with-http_json_module>
+
+
+
+
+
+enables building the
+L<ngx_http_json_module|ngx_http_json_module>
+module that creates variables with values extracted from a JSON
+document.
 This module is not built by default.
 
 
@@ -894,6 +929,20 @@ C<--without-http_grpc_module>
 disables building the
 L<ngx_http_grpc_module|ngx_http_grpc_module>
 module that passes requests to a gRPC server.
+
+
+
+=item 
+C<--without-http_tunnel_module>
+
+
+
+
+
+disables building the
+L<ngx_http_tunnel_module|ngx_http_tunnel_module>
+module that handles HTTPE<sol>1.1 CONNECT requests
+and establishes an end-to-end virtual connection.
 
 
 
@@ -1432,8 +1481,13 @@ enables building the
 L<ngx_stream_geoip_module|ngx_stream_geoip_module>
 module that creates variables depending on the client IP address
 and the precompiled
-L<MaxMind|http://www.maxmind.com> databases.
+L<MaxMind|https://www.maxmind.com> databases.
 This module is not built by default.
+The L<libmaxminddb|https://github.com/maxmind/libmaxminddb>
+library for MMDB databases or
+L<GeoIP Legacy C|https://github.com/maxmind/geoip-api-c> library
+for DAT databases
+is required to build and run this module.
 
 
 

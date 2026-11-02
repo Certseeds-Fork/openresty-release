@@ -169,22 +169,7 @@ A named regular expression capture can be used later as a variable:
 
 
 
-The PCRE library supports named captures using the following syntax:
-
-
-
-
-If nginx fails to start and displays the error message:
-
-
-    
-    pcre_compile() failed: unrecognized character after (?< in ...
-
-
-
-this means that the PCRE library is old and the syntax
-“C<?PE<lt>I<C<name>>E<gt>>” should be tried instead.
-The captures can also be used in digital form:
+The captures can also be used in positional form:
 
 
     
@@ -199,7 +184,10 @@ The captures can also be used in digital form:
 
 
 However, such usage should be limited to simple cases (like the above),
-since the digital references can easily be overwritten.
+since positional captures are easily overwritten by other regular
+expressions.
+See “L<regex_captures>” for the named capture syntax
+and for details on how long captured values stay available.
 
 
 
@@ -441,11 +429,28 @@ As such, certain directives should be specified with caution:
 =item *
 
 in case of the
-L<ngx_http_ssl_module> directive,
-the protocol list is set by the OpenSSL library before
-the server configuration could be applied according to the name
-requested through SNI,
+L<ngx_http_ssl_module>
+directive,
+the protocol list can be applied from a virtual server configuration
+only if supported by the underlying library
+(OpenSSL 1.1.1 or higher, BoringSSL, AWS-LC).
+For the libraries not listed above, the protocol list is set before
+the server configuration could be applied according to SNI,
 thus, protocols should be specified only for a default server;
+
+
+
+=item *
+
+in case of the
+L<ngx_http_ssl_module>,
+L<ngx_http_ssl_module>,
+L<ngx_http_ssl_module>,
+and, consequently,
+L<ngx_http_ssl_module>
+directives,
+SSL sessions are always resumed from the default server context,
+thus, the directives should be specified only for a default server;
 
 
 

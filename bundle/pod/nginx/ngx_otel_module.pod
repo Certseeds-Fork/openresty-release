@@ -23,9 +23,9 @@ context propagation and OTLPE<sol>gRPC export protocol.
 
 
 The source code of the module is available
-L<here|https://github.com/nginxinc/nginx-otel>.
+L<here|https://github.com/nginx/nginx-otel>.
 Download and install instructions are available
-L<here|https://github.com/nginxinc/nginx-otel/blob/main/README.md>.
+L<here|https://github.com/nginx/nginx-otel/blob/main/README.md>.
 
 
 

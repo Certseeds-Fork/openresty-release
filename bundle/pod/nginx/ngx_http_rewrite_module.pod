@@ -191,7 +191,8 @@ matching of a variable against a regular expression using the
 “C<~>” (for case-sensitive matching) and
 “C<~*>” (for case-insensitive matching) operators.
 Regular expressions can contain captures that are made available for
-later reuse in the C<$1>..C<$9> variables.
+later reuse in the C<$1>..C<$9> variables
+(see L<regex_captures>).
 Negative operators “C<!~>” and “C<!~*>”
 are also available.
 If a regular expression includes the “C<}>”

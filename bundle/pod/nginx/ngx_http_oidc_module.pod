@@ -556,6 +556,48 @@ to prevent session reuse across providers.
 
 
 
+=head2 session_sync_leeway
+
+
+B<syntax:> session_sync_leeway I<I<C<time>>>
+
+
+B<default:> I<0>
+
+
+B<context:> I<oidc_provider>
+
+
+
+This directive appeared in version 1.31.6.
+
+
+
+
+
+Sets the maximum wait time for a session to appear in the
+key-value zone
+if a request contains a session cookie
+but the corresponding session is not found.
+This allows for session
+L<synchronization|ngx_stream_zone_sync_module>
+delays between cluster nodes.
+
+
+
+
+
+The value must be in the range from C<0> to
+C<5s>.
+The default value of C<0> disables waiting.
+It is recommended to set the smallest possible value.
+
+
+
+
+
+
+
 =head2 session_timeout
 
 

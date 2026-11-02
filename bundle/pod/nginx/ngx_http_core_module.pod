@@ -277,9 +277,10 @@ except C<$document_root> and C<$realpath_root>.
 
 
 If C<alias> is used inside a location defined
-with a regular expression then such regular expression should
-contain captures and C<alias> should refer to
-these captures (0.7.40), for example:
+with a regular expression then its value specifies
+a complete file path (0.7.40).
+Such path should typically refer to the captures contained
+within the regular expression:
 
     
     location ~ ^/users/(.+\.(?:gif|jpe?g|png))$ {
@@ -287,6 +288,13 @@ these captures (0.7.40), for example:
     }
 
 
+
+
+
+
+
+If C<alias> is used inside a predicate location
+then its value specifies a complete file path.
 
 
 
@@ -414,6 +422,80 @@ temporary file.
 By default, buffer size is equal to two memory pages.
 This is 8K on x86, other 32-bit platforms, and x86-64.
 It is usually 16K on other 64-bit platforms.
+
+
+
+
+
+
+
+=head2 client_body_early_read
+
+
+B<syntax:> client_body_early_read I<I<C<string>> ...>
+
+
+
+B<context:> I<http>
+
+
+B<context:> I<server>
+
+
+
+This directive appeared in version 1.31.5.
+
+
+
+
+
+Enables reading of the client request body immediately after the request
+headers are received,
+using the request body read settings from the C<server> block.
+If at least one value of the string parameters is not empty
+and is not equal to “0”, then nginx reads the request body early.
+
+
+
+
+
+The directive is incompatible with modules
+that use unbuffered request body processing, such as the
+L<ngx_http_grpc_module|ngx_http_grpc_module> module.
+The directive is also incompatible with modules
+which write the request body to a file, such as
+L<ngx_http_dav_module|ngx_http_dav_module> module.
+
+
+
+
+
+The L</client_body_in_file_only> directive is ignored
+when the request body is read early.
+
+
+
+
+
+Example:
+
+    
+    map $http_content_type $is_json {
+        application/json  1;
+    }
+    
+    server {
+        listen 8000;
+    
+        client_body_early_read $is_json;
+    
+        client_max_body_size    256;
+        client_body_buffer_size 256;
+    
+        return 200 $request_body;
+    }
+
+
 
 
 
@@ -1783,6 +1865,21 @@ into the keep-alive state, these buffers are released.
 
 
 
+The limits are similarly applied in HTTPE<sol>2 and HTTPE<sol>3 connections.
+The size of one buffer
+limits the maximum size of a request header field compressed with
+L<HPACK|https://datatracker.ietf.org/doc/html/rfc7541>
+and
+L<QPACK|https://datatracker.ietf.org/doc/html/rfc9204>,
+respectively.
+Note that if Huffman encoding is applied,
+the actual size of decompressed name and value strings may be larger.
+The maximum size of the entire request header is limited after decompression.
+
+
+
+
+
 If the directive is specified on the L</server> level,
 the value from the default server can be used.
 Details are provided in the
@@ -2607,6 +2704,9 @@ B<syntax:> location I<[
     ] I<C<uri>> { B<...> } >
 
 
+B<syntax:> location I<I<C<$variable>> { B<...> } >
+
+
 B<syntax:> location I<C<@>I<C<name>> { B<...> } >
 
 
@@ -2620,7 +2720,8 @@ B<context:> I<location>
 
 
 
-Sets configuration depending on a request URI.
+Sets configuration depending on a request URI
+or the value of a variable (1.31.5).
 
 
 
@@ -2637,10 +2738,36 @@ adjacent slashes into a single slash.
 
 
 
-A location can either be defined by a prefix string, or by a regular expression.
+A location can be defined by a prefix string, a regular expression,
+or a predicate (1.31.5).
 Regular expressions are specified with the preceding
 “C<~*>” modifier (for case-insensitive matching), or the
 “C<~>” modifier (for case-sensitive matching).
+A predicate is specified with the preceding “C<$>”
+and contains a variable evaluated during request processing.
+A predicate location matches if the variable value is not empty
+and is not equal to “0”.
+
+
+
+
+
+
+B<NOTE>
+
+The value of a cacheable variable is evaluated once per request,
+and is also used when locations are searched after
+an internal redirect and in subrequests.
+To evaluate a predicate on each location search,
+a non-cacheable variable can be used, for example,
+a L<ngx_http_map_module> variable
+with the C<volatile> parameter.
+
+
+
+
+
+
 To find location matching a given request, nginx first checks
 locations defined using the prefix strings (prefix locations).
 Among them, the location with the longest matching
@@ -2649,8 +2776,10 @@ Then regular expressions are checked, in the order of their appearance
 in the configuration file.
 The search of regular expressions terminates on the first match,
 and the corresponding configuration is used.
-If no match with a regular expression is found then the
-configuration of the prefix location remembered earlier is used.
+If no match with a regular expression is found, predicate locations are checked
+in the order of their appearance in the configuration file.
+If no predicate location matches, the configuration of the prefix location
+remembered earlier is used.
 
 
 
@@ -2672,14 +2801,15 @@ However, comparison is limited to one-byte locales.
 
 
 Regular expressions can contain captures (0.7.40) that can later
-be used in other directives.
+be used in other directives, see
+L<regex_captures>.
 
 
 
 
 
-If the longest matching prefix location has the “C<^~>” modifier
-then regular expressions are not checked.
+If the longest matching prefix location has the “C<^~>” modifier,
+then regular expressions and predicate locations are not checked.
 
 
 
@@ -2733,14 +2863,20 @@ Let’s illustrate the above by an example:
     location ~* \.(gif|jpg|jpeg)$ {
         [ configuration E ]
     }
+    
+    location $arg_pred {
+        [ configuration F ]
+    }
 
 
 The “C<E<sol>>” request will match configuration A,
 the “C<E<sol>index.html>” request will match configuration B,
 the “C<E<sol>documentsE<sol>document.html>” request will match
 configuration C,
-the “C<E<sol>imagesE<sol>1.gif>” request will match configuration D, and
-the “C<E<sol>documentsE<sol>1.jpg>” request will match configuration E.
+the “C<E<sol>imagesE<sol>1.gif>” request will match configuration D,
+the “C<E<sol>documentsE<sol>1.jpg>” request will match configuration E,
+and the “C<E<sol>documentsE<sol>index.html?pred=1>” request will match
+configuration F.
 
 
 
@@ -4052,7 +4188,7 @@ preceding the name with a tilde (“C<~>”):
 
 
 Regular expressions can contain captures (0.7.40) that can later
-be used in other directives:
+be used in other directives (see L<regex_captures>):
 
     
     server {

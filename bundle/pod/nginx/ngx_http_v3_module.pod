@@ -264,6 +264,23 @@ B<context:> I<main>
 Enables routing of QUIC packets using
 L<eBPF|https://ebpf.io/>.
 When enabled, this allows supporting QUIC connection migration.
+Since 1.31.7, this also allows established QUIC connections
+to be preserved during
+L<configuration reloads|control>
+and during L<live upgrade|control>.
+
+
+
+
+
+
+B<NOTE>
+
+The directive value cannot be changed during a configuration reload.
+To change the directive value, nginx must be restarted.
+The directive cannot be disabled during the live upgrade
+if QUIC BPF maps are inherited from the previous nginx instance.
+
 
 
 

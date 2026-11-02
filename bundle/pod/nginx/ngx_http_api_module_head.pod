@@ -120,22 +120,22 @@ a supported API version in the URI.
 Examples of API requests with this configuration:
 
     
-    http://127.0.0.1/api/9/
-    http://127.0.0.1/api/9/nginx
-    http://127.0.0.1/api/9/connections
-    http://127.0.0.1/api/9/workers
-    http://127.0.0.1/api/9/http/requests
-    http://127.0.0.1/api/9/http/server_zones/server_backend
-    http://127.0.0.1/api/9/http/caches/cache_backend
-    http://127.0.0.1/api/9/http/upstreams/backend
-    http://127.0.0.1/api/9/http/upstreams/backend/servers/
-    http://127.0.0.1/api/9/http/upstreams/backend/servers/1
-    http://127.0.0.1/api/9/http/keyvals/one?key=arg1
-    http://127.0.0.1/api/9/stream/
-    http://127.0.0.1/api/9/stream/server_zones/server_backend
-    http://127.0.0.1/api/9/stream/upstreams/
-    http://127.0.0.1/api/9/stream/upstreams/backend
-    http://127.0.0.1/api/9/stream/upstreams/backend/servers/1
+    http://127.0.0.1/api/10/
+    http://127.0.0.1/api/10/nginx
+    http://127.0.0.1/api/10/connections
+    http://127.0.0.1/api/10/workers
+    http://127.0.0.1/api/10/http/requests
+    http://127.0.0.1/api/10/http/server_zones/server_backend
+    http://127.0.0.1/api/10/http/caches/cache_backend
+    http://127.0.0.1/api/10/http/upstreams/backend
+    http://127.0.0.1/api/10/http/upstreams/backend/servers/
+    http://127.0.0.1/api/10/http/upstreams/backend/servers/1
+    http://127.0.0.1/api/10/http/keyvals/one?key=arg1
+    http://127.0.0.1/api/10/stream/
+    http://127.0.0.1/api/10/stream/server_zones/server_backend
+    http://127.0.0.1/api/10/stream/upstreams/
+    http://127.0.0.1/api/10/stream/upstreams/backend
+    http://127.0.0.1/api/10/stream/upstreams/backend/servers/1
 
 
 
@@ -177,7 +177,7 @@ By default, the API is read-only.
 All API requests should contain a supported API version in the URI.
 If the request URI equals the location prefix,
 the list of supported API versions is returned.
-The current API version is “C<9>”.
+The current API version is “C<10>”.
 
 
 
@@ -187,7 +187,7 @@ The optional “C<fields>” argument in the request line
 specifies which fields of the requested objects will be output:
 
     
-    http://127.0.0.1/api/9/nginx?fields=version,build
+    http://127.0.0.1/api/10/nginx?fields=version,build
 
 
 
@@ -254,6 +254,18 @@ redirect|ngx_http_core_module> happens during request processing.
 
 =over
 
+
+
+
+=item *
+
+L<Deferred autorenewal|ngx_mgmt_module>
+of JWT license tokens:
+the “C<PUT>” method for
+adding a JWT license token,
+and the “C<pending_renewal>” field were added
+to the E<sol>license data
+in version 10.
 
 
 

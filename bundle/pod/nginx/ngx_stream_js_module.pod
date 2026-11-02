@@ -12,8 +12,8 @@ ngx_stream_js_module - Module ngx_stream_js_module
 
 
 The C<ngx_stream_js_module> module is used to implement
-handlers in L<njs|index> —
-a subset of the JavaScript language.
+session and variable handlers in JavaScript
+with L<njs|index>.
 
 
 
@@ -884,7 +884,7 @@ This directive appeared in version 0.4.0.
 
 
 
-Imports a module that implements location and variable handlers in njs.
+Imports a module that implements session and variable handlers in njs.
 The C<export_name> is used as a namespace
 to access module functions.
 If the C<export_name> is not specified,
@@ -1140,7 +1140,8 @@ by default, there is no delay.
 
 
 
-By default, the C<js_handler> is executed on worker process 0.
+By default, the C<js_periodic> handler
+is executed on worker process 0.
 The optional C<worker_affinity> parameter
 allows specifying particular worker processes
 where the location content handler should be executed.
@@ -1382,7 +1383,7 @@ Since L<0.8.6|changes>, when
 optional argument C<nocache> is provided the handler
 is called every time it is referenced.
 Due to current limitations
-of the L<rewrite|ngx_stream_rewrite_module> module,
+of the L<ngx_stream_set_module|ngx_stream_set_module> module,
 when a C<nocache> variable is referenced by the
 L<set|ngx_stream_set_module> directive
 its handler should always return a fixed-length value.

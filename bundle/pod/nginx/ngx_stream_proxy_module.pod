@@ -451,7 +451,7 @@ L<ngx_stream_core_module>.
 =head2 proxy_protocol
 
 
-B<syntax:> proxy_protocol I<C<on> E<verbar> C<off>>
+B<syntax:> proxy_protocol I<C<on> E<verbar> C<off> E<verbar> C<v2>>
 
 
 B<default:> I<off>
@@ -473,6 +473,10 @@ This directive appeared in version 1.9.2.
 Enables the
 L<PROXY
 protocol|http://www.haproxy.org/download/1.8/doc/proxy-protocol.txt> for connections to a proxied server.
+The C<on> parameter enables
+version 1 of the PROXY protocol (text format).
+The C<v2> parameter (1.31.4) enables
+version 2 of the PROXY protocol (binary format).
 
 
 
@@ -639,6 +643,74 @@ for outgoing connections to a proxied server.
 By default, the operating system’s settings are in effect for the socket.
 If the directive is set to the value “C<on>”, the
 C<SO_KEEPALIVE> socket option is turned on for the socket.
+
+
+
+
+
+
+
+=head2 proxy_socket_rcvbuf
+
+
+B<syntax:> proxy_socket_rcvbuf I<I<C<size>>>
+
+
+
+B<context:> I<stream>
+
+
+B<context:> I<server>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Sets the receive buffer size
+(the C<SO_RCVBUF> option)
+for outgoing connections to a proxied server.
+The special value C<0> cancels the effect
+of the C<proxy_socket_rcvbuf> directive
+inherited from the previous configuration level, which allows
+keeping the operating system’s settings in effect for the socket.
+
+
+
+
+
+
+
+=head2 proxy_socket_sndbuf
+
+
+B<syntax:> proxy_socket_sndbuf I<I<C<size>>>
+
+
+
+B<context:> I<stream>
+
+
+B<context:> I<server>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Sets the send buffer size
+(the C<SO_SNDBUF> option)
+for outgoing connections to a proxied server.
+The special value C<0> cancels the effect
+of the C<proxy_socket_sndbuf> directive
+inherited from the previous configuration level, which allows
+keeping the operating system’s settings in effect for the socket.
 
 
 
@@ -1052,7 +1124,7 @@ This directive appeared in version 1.27.2.
 Enables logging of proxied server connection SSL keys
 and specifies the path to the key log file.
 Keys are logged in the
-L<SSLKEYLOGFILE|https://datatracker.ietf.org/doc/html/draft-ietf-tls-keylogfile>
+L<SSLKEYLOGFILE|https://datatracker.ietf.org/doc/html/rfc9850>
 format compatible with Wireshark.
 
 

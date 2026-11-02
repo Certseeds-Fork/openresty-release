@@ -1,5 +1,5 @@
 dist nginx
-  modules accept_failed beginners_guide chunked_encoding_from_backend configure configuring_https_servers contributing_changes control converting_rewrite_rules daemon_master_process_off debugging_log development_guide events example faq freebsd_tuning governance hash howto_build_on_win32 install license_copyright load_balancing nginx nginx nginx_dtrace_pid_provider ngx_core_module ngx_google_perftools_module ngx_http_access_module ngx_http_acme_module ngx_http_addition_module ngx_http_api_module_head ngx_http_auth_basic_module ngx_http_auth_jwt_module ngx_http_auth_request_module ngx_http_auth_require_module ngx_http_autoindex_module ngx_http_browser_module ngx_http_charset_module ngx_http_core_module ngx_http_dav_module ngx_http_empty_gif_module ngx_http_f4f_module ngx_http_fastcgi_module ngx_http_flv_module ngx_http_geo_module ngx_http_geoip_module ngx_http_grpc_module ngx_http_gunzip_module ngx_http_gzip_module ngx_http_gzip_static_module ngx_http_headers_module ngx_http_hls_module ngx_http_image_filter_module ngx_http_index_module ngx_http_internal_redirect_module ngx_http_js_module ngx_http_keyval_module ngx_http_limit_conn_module ngx_http_limit_req_module ngx_http_log_module ngx_http_map_module ngx_http_memcached_module ngx_http_mirror_module ngx_http_mp4_module ngx_http_num_map_module ngx_http_oidc_module ngx_http_perl_module ngx_http_proxy_module ngx_http_proxy_protocol_vendor_module ngx_http_random_index_module ngx_http_realip_module ngx_http_referer_module ngx_http_rewrite_module ngx_http_scgi_module ngx_http_secure_link_module ngx_http_session_log_module ngx_http_slice_module ngx_http_spdy_module ngx_http_split_clients_module ngx_http_ssi_module ngx_http_ssl_module ngx_http_status_module ngx_http_stub_status_module ngx_http_sub_module ngx_http_tunnel_module ngx_http_upstream_conf_module ngx_http_upstream_hc_module ngx_http_upstream_module ngx_http_userid_module ngx_http_uwsgi_module ngx_http_v2_module ngx_http_v3_module ngx_http_xslt_module ngx_mail_auth_http_module ngx_mail_core_module ngx_mail_imap_module ngx_mail_pop3_module ngx_mail_proxy_module ngx_mail_realip_module ngx_mail_smtp_module ngx_mail_ssl_module ngx_mgmt_module ngx_otel_module ngx_stream_access_module ngx_stream_core_module ngx_stream_geo_module ngx_stream_geoip_module ngx_stream_js_module ngx_stream_keyval_module ngx_stream_limit_conn_module ngx_stream_log_module ngx_stream_map_module ngx_stream_mqtt_filter_module ngx_stream_mqtt_preread_module ngx_stream_num_map_module ngx_stream_pass_module ngx_stream_proxy_module ngx_stream_proxy_protocol_vendor_module ngx_stream_realip_module ngx_stream_return_module ngx_stream_set_module ngx_stream_split_clients_module ngx_stream_ssl_module ngx_stream_ssl_preread_module ngx_stream_upstream_hc_module ngx_stream_upstream_module ngx_stream_zone_sync_module quic request_processing server_names stream_processing switches syntax sys_errlist syslog variables_in_config websocket welcome_nginx_facebook windows
+  modules accept_failed beginners_guide chunked_encoding_from_backend configure configuring_https_servers contributing_changes control converting_rewrite_rules daemon_master_process_off debugging_log development_guide events example faq freebsd_tuning governance hash howto_build_on_win32 install license_copyright load_balancing nginx nginx nginx_dtrace_pid_provider ngx_core_module ngx_google_perftools_module ngx_http_access_module ngx_http_acme_module ngx_http_addition_module ngx_http_api_module_head ngx_http_auth_basic_module ngx_http_auth_jwt_module ngx_http_auth_request_module ngx_http_auth_require_module ngx_http_autoindex_module ngx_http_browser_module ngx_http_charset_module ngx_http_core_module ngx_http_dav_module ngx_http_db_module ngx_http_empty_gif_module ngx_http_f4f_module ngx_http_fastcgi_module ngx_http_flv_module ngx_http_geo_module ngx_http_geoip_module ngx_http_grpc_module ngx_http_gunzip_module ngx_http_gzip_module ngx_http_gzip_static_module ngx_http_headers_module ngx_http_hls_module ngx_http_image_filter_module ngx_http_index_module ngx_http_internal_redirect_module ngx_http_js_module ngx_http_json_module ngx_http_keyval_module ngx_http_limit_conn_module ngx_http_limit_req_module ngx_http_log_module ngx_http_map_module ngx_http_memcached_module ngx_http_mirror_module ngx_http_mp4_module ngx_http_num_map_module ngx_http_oidc_module ngx_http_perl_module ngx_http_proxy_module ngx_http_proxy_protocol_vendor_module ngx_http_random_index_module ngx_http_realip_module ngx_http_referer_module ngx_http_rewrite_module ngx_http_scgi_module ngx_http_secure_link_module ngx_http_session_log_module ngx_http_slice_module ngx_http_spdy_module ngx_http_split_clients_module ngx_http_ssi_module ngx_http_ssl_module ngx_http_status_module ngx_http_stub_status_module ngx_http_sub_module ngx_http_tunnel_module ngx_http_upstream_conf_module ngx_http_upstream_hc_module ngx_http_upstream_module ngx_http_userid_module ngx_http_uwsgi_module ngx_http_v2_module ngx_http_v3_module ngx_http_xslt_module ngx_mail_auth_http_module ngx_mail_core_module ngx_mail_imap_module ngx_mail_pop3_module ngx_mail_proxy_module ngx_mail_realip_module ngx_mail_smtp_module ngx_mail_ssl_module ngx_mgmt_module ngx_otel_module ngx_stream_access_module ngx_stream_core_module ngx_stream_geo_module ngx_stream_geoip_module ngx_stream_js_module ngx_stream_keyval_module ngx_stream_limit_conn_module ngx_stream_log_module ngx_stream_map_module ngx_stream_mqtt_filter_module ngx_stream_mqtt_preread_module ngx_stream_num_map_module ngx_stream_pass_module ngx_stream_proxy_module ngx_stream_proxy_protocol_vendor_module ngx_stream_realip_module ngx_stream_return_module ngx_stream_set_module ngx_stream_split_clients_module ngx_stream_ssl_module ngx_stream_ssl_preread_module ngx_stream_upstream_hc_module ngx_stream_upstream_module ngx_stream_zone_sync_module quic regex_captures request_processing server_names stream_processing switches syntax sys_errlist syslog variables_in_config websocket welcome_nginx_facebook windows
 
 module accept_failed
   section 18 652 name
@@ -16,17 +16,18 @@ module chunked_encoding_from_backend
   section 18 883 name
 
 module configure
-  section 18 26515 name
+  section 18 27621 name
 
 module configuring_https_servers
   section 18 1722 name
   section 1722 3224 https server optimization
   section 3224 6727 ssl certificate chains
   section 6727 7585 a single http/https server
-  section 7585 11868 name-based https servers
+  section 7585 12968 name-based https servers
   section 8880 10213 an ssl certificate with several names
   section 10213 11868 server name indication
-  section 11868 13550 compatibility
+  section 11868 12968 client ssl certificates
+  section 12968 14650 compatibility
 
 module contributing_changes
   section 18 78 name
@@ -41,7 +42,7 @@ module control
   section 18 899 name
   section 899 3107 changing configuration
   section 3107 3731 rotating log-files
-  section 3731 7796 upgrading executable on the fly
+  section 3731 7923 upgrading executable on the fly
 
 module converting_rewrite_rules
   section 18 86 name
@@ -58,89 +59,90 @@ module debugging_log
 
 module development_guide
   section 18 72 name
-  section 72 3391 introduction
-  section 94 801 code layout
-  section 801 1206 include files
-  section 1206 1384 integers
-  section 1384 2060 common return codes
-  section 2060 3391 error handling
-  section 3391 11744 strings
-  section 3408 6020 overview
-  section 6020 7113 formatting
-  section 7113 8175 numeric conversion
-  section 8175 11744 regular expressions
-  section 11744 14118 time
-  section 14118 27846 containers
-  section 14138 15681 array
-  section 15681 18010 list
-  section 18010 19779 queue
-  section 19779 22802 red-black tree
-  section 22802 27846 hash
-  section 25604 27846 wildcard matching
-  section 27846 36805 memory management
-  section 27873 28688 heap
-  section 28688 32097 pool
-  section 32097 36805 shared memory
-  section 36805 39939 logging
-  section 39939 44126 cycle
-  section 44126 47861 buffer
-  section 47861 51113 networking
-  section 47881 51113 connection
-  section 51113 58489 events
-  section 51129 53078 event
-  section 53078 54162 i/o events
-  section 54162 54966 timer events
-  section 54966 56702 posted events
-  section 56702 58489 event loop
-  section 58489 63295 processes
-  section 63295 67569 threads
-  section 67569 85480 modules
-  section 67586 71017 adding new modules
-  section 71017 77444 core modules
-  section 77444 85480 configuration directives
-  section 85480 169439 http
-  section 85494 88414 connection
-  section 88414 98229 request
-  section 98229 103813 configuration
-  section 103813 111015 phases
-  section 111015 118675 variables
-  section 111034 113976 accessing existing variables
-  section 113976 118675 creating variables
-  section 118675 121071 complex values
-  section 121071 124506 request redirection
-  section 124506 131516 subrequests
-  section 131516 133493 request finalization
-  section 133493 138356 request body
-  section 138356 144078 request body filters
-  section 144078 149422 response
-  section 144453 145777 response header
-  section 145777 149422 header filters
-  section 149422 150911 response body
-  section 150911 156233 response body filters
-  section 156233 157366 building filter modules
-  section 157366 160918 buffer reuse
-  section 160918 169439 load balancing
-  section 169439 169576 examples
-  section 169576 183664 code style
-  section 169596 170521 general rules
-  section 170521 171781 files
-  section 171781 172242 comments
-  section 172242 173298 preprocessor
-  section 173298 175568 types
-  section 175568 177086 variables
-  section 177086 178868 functions
-  section 178868 180912 expressions
-  section 180912 183179 conditionals and loops
-  section 183179 183664 labels
-  section 183664 184904 debugging memory issues
-  section 184904 189679 common pitfalls
-  section 184929 185595 writing a c module
-  section 185595 186072 c strings
-  section 186072 186756 global variables
-  section 186756 187223 manual memory management
-  section 187223 187804 threads
-  section 187804 188281 blocking libraries
-  section 188281 189679 http requests to external services
+  section 72 4300 introduction
+  section 94 1003 public and private api
+  section 1003 1710 code layout
+  section 1710 2115 include files
+  section 2115 2293 integers
+  section 2293 2969 common return codes
+  section 2969 4300 error handling
+  section 4300 12653 strings
+  section 4317 6929 overview
+  section 6929 8022 formatting
+  section 8022 9084 numeric conversion
+  section 9084 12653 regular expressions
+  section 12653 15027 time
+  section 15027 28755 containers
+  section 15047 16590 array
+  section 16590 18919 list
+  section 18919 20688 queue
+  section 20688 23711 red-black tree
+  section 23711 28755 hash
+  section 26513 28755 wildcard matching
+  section 28755 37714 memory management
+  section 28782 29597 heap
+  section 29597 33006 pool
+  section 33006 37714 shared memory
+  section 37714 40848 logging
+  section 40848 45035 cycle
+  section 45035 48770 buffer
+  section 48770 52022 networking
+  section 48790 52022 connection
+  section 52022 59398 events
+  section 52038 53987 event
+  section 53987 55071 i/o events
+  section 55071 55875 timer events
+  section 55875 57611 posted events
+  section 57611 59398 event loop
+  section 59398 64204 processes
+  section 64204 68478 threads
+  section 68478 86389 modules
+  section 68495 71926 adding new modules
+  section 71926 78353 core modules
+  section 78353 86389 configuration directives
+  section 86389 170348 http
+  section 86403 89323 connection
+  section 89323 99138 request
+  section 99138 104722 configuration
+  section 104722 111924 phases
+  section 111924 119584 variables
+  section 111943 114885 accessing existing variables
+  section 114885 119584 creating variables
+  section 119584 121980 complex values
+  section 121980 125415 request redirection
+  section 125415 132425 subrequests
+  section 132425 134402 request finalization
+  section 134402 139265 request body
+  section 139265 144987 request body filters
+  section 144987 150331 response
+  section 145362 146686 response header
+  section 146686 150331 header filters
+  section 150331 151820 response body
+  section 151820 157142 response body filters
+  section 157142 158275 building filter modules
+  section 158275 161827 buffer reuse
+  section 161827 170348 load balancing
+  section 170348 170485 examples
+  section 170485 184573 code style
+  section 170505 171430 general rules
+  section 171430 172690 files
+  section 172690 173151 comments
+  section 173151 174207 preprocessor
+  section 174207 176477 types
+  section 176477 177995 variables
+  section 177995 179777 functions
+  section 179777 181821 expressions
+  section 181821 184088 conditionals and loops
+  section 184088 184573 labels
+  section 184573 185813 debugging memory issues
+  section 185813 190588 common pitfalls
+  section 185838 186504 writing a c module
+  section 186504 186981 c strings
+  section 186981 187665 global variables
+  section 187665 188132 manual memory management
+  section 188132 188713 threads
+  section 188713 189190 blocking libraries
+  section 189190 190588 http requests to external services
 
 module events
   section 18 1854 name
@@ -195,25 +197,25 @@ module load_balancing
   section 7510 8050 further reading
 
 module nginx
-  section 18 5755 nginx.org website
+  section 18 5693 nginx.org website
   section 323 1692 static site generation
   section 1692 2324 local development with docker
   section 2324 3420 local development with toolchain
   section 2366 3105 prerequisities
   section 3105 3286 building the site content
   section 3286 3420 running the website locally
-  section 3420 5755 authoring content
+  section 3420 5693 authoring content
   section 3447 3491 how pages are constructed
   section 3491 3684 making changes
   section 3684 4528 creating new pages
-  section 4528 5755 style guide
+  section 4528 5693 style guide
 
 module nginx
   section 18 62 name
-  section 62 878 introduction
-  section 878 1237 how-to
-  section 1237 1351 development
-  section 1351 7947 modules reference
+  section 62 908 introduction
+  section 908 1267 how-to
+  section 1267 1381 development
+  section 1381 8087 modules reference
 
 module nginx_dtrace_pid_provider
   section 18 5021 name
@@ -304,11 +306,11 @@ module ngx_http_addition_module
 
 module ngx_http_api_module_head
   section 17 840 name
-  section 840 3022 example configuration
-  section 3022 4572 directives
-  section 3041 3785 api
-  section 3785 4572 status_zone
-  section 4572 6211 compatibility
+  section 840 3038 example configuration
+  section 3038 4590 directives
+  section 3057 3803 api
+  section 3803 4590 status_zone
+  section 4590 6451 compatibility
 
 module ngx_http_auth_basic_module
   aliases ngx_auth_basic
@@ -390,155 +392,156 @@ module ngx_http_charset_module
 module ngx_http_core_module
   aliases ngx_core
   section 17 85 name
-  section 85 68833 directives
+  section 85 71633 directives
   section 104 472 absolute_redirect
   section 472 2923 aio
   section 2923 3347 aio_write
-  section 3347 4352 alias
-  section 4352 4817 auth_delay
-  section 4817 5197 chunked_transfer_encoding
-  section 5197 5716 client_body_buffer_size
-  section 5716 6441 client_body_in_file_only
-  section 6441 6857 client_body_in_single_buffer
-  section 6857 7489 client_body_temp_path
-  section 7489 7976 client_body_timeout
-  section 7976 8702 client_header_buffer_size
-  section 8702 9049 client_header_timeout
-  section 9049 9554 client_max_body_size
-  section 9554 10042 connection_pool_size
-  section 10042 10356 default_type
-  section 10356 10971 directio
-  section 10971 11347 directio_alignment
-  section 11347 13532 disable_symlinks
-  section 11732 11842 off
-  section 11842 11942 on
-  section 11942 12122 if_not_owner
-  section 12122 13532 from=part
-  section 13532 14319 early_hints
-  section 14319 15111 error_log_tag
-  section 15111 17266 error_page
-  section 17266 17571 etag
-  section 17571 17727 http
-  section 17727 18388 if_modified_since
-  section 18123 18196 off
-  section 18196 18231 exact
-  section 18231 18388 before
-  section 18388 18966 ignore_invalid_headers
-  section 18966 20315 internal
-  section 20315 21146 keepalive_disable
-  section 21146 21539 keepalive_min_timeout
-  section 21539 22203 keepalive_requests
-  section 22203 22614 keepalive_time
-  section 22614 23289 keepalive_timeout
-  section 23289 24236 large_client_header_buffers
-  section 24236 25076 limit_except
-  section 25076 26307 limit_rate
-  section 26307 26835 limit_rate_after
-  section 26835 27838 lingering_close
-  section 27838 28252 lingering_time
-  section 28252 28816 lingering_timeout
-  section 28816 38134 listen
-  section 38134 42300 location
-  section 42300 42563 log_not_found
-  section 42563 42816 log_subrequest
-  section 42816 43136 max_headers
-  section 43136 43588 max_ranges
-  section 43588 44622 merge_slashes
-  section 44622 44937 msie_padding
-  section 44937 45191 msie_refresh
-  section 45191 46448 open_file_cache
-  section 46448 46716 open_file_cache_errors
-  section 46716 47108 open_file_cache_min_uses
-  section 47108 47365 open_file_cache_valid
-  section 47365 47706 output_buffers
-  section 47706 48082 port_in_redirect
-  section 48082 48430 postpone_output
-  section 48430 48998 read_ahead
-  section 48998 49314 recursive_error_pages
-  section 49314 49603 request_pool_size
-  section 49603 50374 reset_timedout_connection
-  section 50374 52146 resolver
-  section 52146 52401 resolver_timeout
-  section 52401 53112 root
-  section 53112 53877 satisfy
-  section 53877 54363 send_lowat
-  section 54363 54783 send_timeout
-  section 54783 55797 sendfile
-  section 55797 56199 sendfile_max_chunk
-  section 56199 56711 server
-  section 56711 59305 server_name
-  section 59305 59909 server_name_in_redirect
-  section 59909 60289 server_names_hash_bucket_size
-  section 60289 60576 server_names_hash_max_size
-  section 60576 61308 server_tokens
-  section 61308 61957 subrequest_output_buffer_size
-  section 61957 62386 tcp_nodelay
-  section 62386 62937 tcp_nopush
-  section 62937 65986 try_files
-  section 65986 66857 types
-  section 66857 67280 types_hash_bucket_size
-  section 67280 67597 types_hash_max_size
-  section 67597 68216 underscores_in_headers
-  section 68216 68492 variables_hash_bucket_size
-  section 68492 68833 variables_hash_max_size
-  section 68833 78270 embedded variables
-  section 69150 69222 $arg_i<name>
-  section 69222 69274 $args
-  section 69274 69428 $binary_remote_addr
-  section 69428 69627 $body_bytes_sent
-  section 69627 69703 $bytes_sent
-  section 69703 69771 $connection
-  section 69771 69876 $connection_requests
-  section 69876 69977 $connection_time
-  section 69977 70048 $content_length
-  section 70048 70115 $content_type
-  section 70115 70172 $cookie_i<name>
-  section 70172 70269 $document_root
-  section 70269 70315 $document_uri
-  section 70315 70489 $host
-  section 70489 70525 $hostname
-  section 70525 70701 $http_i<name>
-  section 70701 70801 $https
-  section 70801 70899 $is_args
-  section 70899 71012 $is_request_port
-  section 71012 71113 $limit_rate
-  section 71113 71207 $msec
-  section 71207 71252 $nginx_version
-  section 71252 71299 $pid
-  section 71299 71395 $pipe
-  section 71395 71609 $proxy_protocol_addr
-  section 71609 71820 $proxy_protocol_port
-  section 71820 72041 $proxy_protocol_server_addr
-  section 72041 72259 $proxy_protocol_server_port
-  section 72259 73969 $proxy_protocol_tlv_i<name>
-  section 73969 74016 $query_string
-  section 74016 74203 $realpath_root
-  section 74203 74247 $remote_addr
-  section 74247 74288 $remote_port
-  section 74288 74366 $remote_user
-  section 74366 74418 $request
-  section 74418 74706 $request_body
-  section 74706 75362 $request_body_file
-  section 75362 75467 $request_completion
-  section 75467 75603 $request_filename
-  section 75603 75713 $request_id
-  section 75713 75827 $request_length
-  section 75827 75913 $request_method
-  section 75913 76143 $request_port
-  section 76143 76316 $request_time
-  section 76316 76388 $request_uri
-  section 76388 76460 $scheme
-  section 76460 76642 $sent_http_i<name>
-  section 76642 76852 $sent_trailer_i<name>
-  section 76852 77108 $server_addr
-  section 77108 77181 $server_name
-  section 77181 77254 $server_port
-  section 77254 77449 $server_protocol
-  section 77449 77709 $status
-  section 77709 77798 $time_iso8601
-  section 77798 77995 $time_iso8601_ms
-  section 77995 78075 $time_local
-  section 78075 78270 $uri
+  section 3347 4478 alias
+  section 4478 4943 auth_delay
+  section 4943 5323 chunked_transfer_encoding
+  section 5323 5842 client_body_buffer_size
+  section 5842 7026 client_body_early_read
+  section 7026 7751 client_body_in_file_only
+  section 7751 8167 client_body_in_single_buffer
+  section 8167 8799 client_body_temp_path
+  section 8799 9286 client_body_timeout
+  section 9286 10012 client_header_buffer_size
+  section 10012 10359 client_header_timeout
+  section 10359 10864 client_max_body_size
+  section 10864 11352 connection_pool_size
+  section 11352 11666 default_type
+  section 11666 12281 directio
+  section 12281 12657 directio_alignment
+  section 12657 14842 disable_symlinks
+  section 13042 13152 off
+  section 13152 13252 on
+  section 13252 13432 if_not_owner
+  section 13432 14842 from=part
+  section 14842 15629 early_hints
+  section 15629 16421 error_log_tag
+  section 16421 18576 error_page
+  section 18576 18881 etag
+  section 18881 19037 http
+  section 19037 19698 if_modified_since
+  section 19433 19506 off
+  section 19506 19541 exact
+  section 19541 19698 before
+  section 19698 20276 ignore_invalid_headers
+  section 20276 21625 internal
+  section 21625 22456 keepalive_disable
+  section 22456 22849 keepalive_min_timeout
+  section 22849 23513 keepalive_requests
+  section 23513 23924 keepalive_time
+  section 23924 24599 keepalive_timeout
+  section 24599 26036 large_client_header_buffers
+  section 26036 26876 limit_except
+  section 26876 28107 limit_rate
+  section 28107 28635 limit_rate_after
+  section 28635 29638 lingering_close
+  section 29638 30052 lingering_time
+  section 30052 30616 lingering_timeout
+  section 30616 39934 listen
+  section 39934 45076 location
+  section 45076 45339 log_not_found
+  section 45339 45592 log_subrequest
+  section 45592 45912 max_headers
+  section 45912 46364 max_ranges
+  section 46364 47398 merge_slashes
+  section 47398 47713 msie_padding
+  section 47713 47967 msie_refresh
+  section 47967 49224 open_file_cache
+  section 49224 49492 open_file_cache_errors
+  section 49492 49884 open_file_cache_min_uses
+  section 49884 50141 open_file_cache_valid
+  section 50141 50482 output_buffers
+  section 50482 50858 port_in_redirect
+  section 50858 51206 postpone_output
+  section 51206 51774 read_ahead
+  section 51774 52090 recursive_error_pages
+  section 52090 52379 request_pool_size
+  section 52379 53150 reset_timedout_connection
+  section 53150 54922 resolver
+  section 54922 55177 resolver_timeout
+  section 55177 55888 root
+  section 55888 56653 satisfy
+  section 56653 57139 send_lowat
+  section 57139 57559 send_timeout
+  section 57559 58573 sendfile
+  section 58573 58975 sendfile_max_chunk
+  section 58975 59487 server
+  section 59487 62105 server_name
+  section 62105 62709 server_name_in_redirect
+  section 62709 63089 server_names_hash_bucket_size
+  section 63089 63376 server_names_hash_max_size
+  section 63376 64108 server_tokens
+  section 64108 64757 subrequest_output_buffer_size
+  section 64757 65186 tcp_nodelay
+  section 65186 65737 tcp_nopush
+  section 65737 68786 try_files
+  section 68786 69657 types
+  section 69657 70080 types_hash_bucket_size
+  section 70080 70397 types_hash_max_size
+  section 70397 71016 underscores_in_headers
+  section 71016 71292 variables_hash_bucket_size
+  section 71292 71633 variables_hash_max_size
+  section 71633 81070 embedded variables
+  section 71950 72022 $arg_i<name>
+  section 72022 72074 $args
+  section 72074 72228 $binary_remote_addr
+  section 72228 72427 $body_bytes_sent
+  section 72427 72503 $bytes_sent
+  section 72503 72571 $connection
+  section 72571 72676 $connection_requests
+  section 72676 72777 $connection_time
+  section 72777 72848 $content_length
+  section 72848 72915 $content_type
+  section 72915 72972 $cookie_i<name>
+  section 72972 73069 $document_root
+  section 73069 73115 $document_uri
+  section 73115 73289 $host
+  section 73289 73325 $hostname
+  section 73325 73501 $http_i<name>
+  section 73501 73601 $https
+  section 73601 73699 $is_args
+  section 73699 73812 $is_request_port
+  section 73812 73913 $limit_rate
+  section 73913 74007 $msec
+  section 74007 74052 $nginx_version
+  section 74052 74099 $pid
+  section 74099 74195 $pipe
+  section 74195 74409 $proxy_protocol_addr
+  section 74409 74620 $proxy_protocol_port
+  section 74620 74841 $proxy_protocol_server_addr
+  section 74841 75059 $proxy_protocol_server_port
+  section 75059 76769 $proxy_protocol_tlv_i<name>
+  section 76769 76816 $query_string
+  section 76816 77003 $realpath_root
+  section 77003 77047 $remote_addr
+  section 77047 77088 $remote_port
+  section 77088 77166 $remote_user
+  section 77166 77218 $request
+  section 77218 77506 $request_body
+  section 77506 78162 $request_body_file
+  section 78162 78267 $request_completion
+  section 78267 78403 $request_filename
+  section 78403 78513 $request_id
+  section 78513 78627 $request_length
+  section 78627 78713 $request_method
+  section 78713 78943 $request_port
+  section 78943 79116 $request_time
+  section 79116 79188 $request_uri
+  section 79188 79260 $scheme
+  section 79260 79442 $sent_http_i<name>
+  section 79442 79652 $sent_trailer_i<name>
+  section 79652 79908 $server_addr
+  section 79908 79981 $server_name
+  section 79981 80054 $server_port
+  section 80054 80249 $server_protocol
+  section 80249 80509 $status
+  section 80509 80598 $time_iso8601
+  section 80598 80795 $time_iso8601_ms
+  section 80795 80875 $time_local
+  section 80875 81070 $uri
 
 module ngx_http_dav_module
   aliases ngx_dav
@@ -549,6 +552,49 @@ module ngx_http_dav_module
   section 1281 1731 dav_access
   section 1731 2783 dav_methods
   section 2783 3322 min_delete_depth
+
+module ngx_http_db_module
+  aliases ngx_db
+  section 17 647 name
+  section 647 2524 example configuration
+  section 2524 23095 directives
+  section 2543 3350 db_auth
+  section 3350 4550 db_bind
+  section 4550 5177 db_buffer_size
+  section 5177 8325 db_cache
+  section 8325 8645 db_connect_timeout
+  section 8645 9334 db_get
+  section 9334 9798 db_name
+  section 9798 11946 db_next_upstream
+  section 10222 10366 error
+  section 10366 10517 timeout
+  section 10517 10712 invalid_response
+  section 10712 10975 not_found
+  section 10975 11946 off
+  section 11946 12248 db_next_upstream_timeout
+  section 12248 12593 db_next_upstream_tries
+  section 12593 13357 db_pass
+  section 13357 13793 db_read_timeout
+  section 13793 14021 db_send_timeout
+  section 14021 14495 db_socket_keepalive
+  section 14495 14841 db_ssl
+  section 14841 15290 db_ssl_certificate
+  section 15290 16399 db_ssl_certificate_cache
+  section 16399 16815 db_ssl_certificate_key
+  section 16815 17133 db_ssl_ciphers
+  section 17133 17807 db_ssl_conf_command
+  section 17807 18163 db_ssl_crl
+  section 18163 18692 db_ssl_key_log
+  section 18692 19002 db_ssl_name
+  section 19002 19326 db_ssl_password_file
+  section 19326 19666 db_ssl_protocols
+  section 19666 20075 db_ssl_server_name
+  section 20075 20444 db_ssl_session_reuse
+  section 20444 20742 db_ssl_trusted_certificate
+  section 20742 21121 db_ssl_verify
+  section 21121 21431 db_ssl_verify_depth
+  section 21431 21751 db_type
+  section 21751 23095 db_var
 
 module ngx_http_empty_gif_module
   aliases ngx_empty_gif
@@ -569,7 +615,7 @@ module ngx_http_fastcgi_module
   aliases ngx_fastcgi
   section 17 188 name
   section 188 628 example configuration
-  section 628 42546 directives
+  section 628 43591 directives
   section 647 1556 fastcgi_allow_upstream
   section 1556 2821 fastcgi_bind
   section 2821 3211 fastcgi_bind_dynamic
@@ -629,15 +675,17 @@ module ngx_http_fastcgi_module
   section 36651 37163 fastcgi_send_lowat
   section 37163 37613 fastcgi_send_timeout
   section 37613 38139 fastcgi_socket_keepalive
-  section 38139 39041 fastcgi_split_path_info
-  section 39041 40711 fastcgi_store
-  section 40711 41201 fastcgi_store_access
-  section 41201 41774 fastcgi_temp_file_write_size
-  section 41774 42546 fastcgi_temp_path
-  section 42546 43014 parameters passed to a fastcgi server
-  section 43014 44174 embedded variables
-  section 43193 43984 $fastcgi_script_name
-  section 43984 44174 $fastcgi_path_info
+  section 38139 38663 fastcgi_socket_rcvbuf
+  section 38663 39184 fastcgi_socket_sndbuf
+  section 39184 40086 fastcgi_split_path_info
+  section 40086 41756 fastcgi_store
+  section 41756 42246 fastcgi_store_access
+  section 42246 42819 fastcgi_temp_file_write_size
+  section 42819 43591 fastcgi_temp_path
+  section 43591 44059 parameters passed to a fastcgi server
+  section 44059 45219 embedded variables
+  section 44238 45029 $fastcgi_script_name
+  section 45029 45219 $fastcgi_path_info
 
 module ngx_http_flv_module
   aliases ngx_flv
@@ -662,35 +710,35 @@ module ngx_http_geo_module
 
 module ngx_http_geoip_module
   aliases ngx_geoip
-  section 17 620 name
-  section 620 903 example configuration
-  section 903 4564 directives
-  section 922 1511 geoip_country
-  section 1173 1273 $geoip_country_code
-  section 1273 1379 $geoip_country_code3
-  section 1379 1511 $geoip_country_name
-  section 1511 3202 geoip_city
-  section 1774 2058 $geoip_area_code
-  section 2058 2164 $geoip_city_country_code
-  section 2164 2275 $geoip_city_country_code3
-  section 2275 2397 $geoip_city_country_name
-  section 2397 2615 $geoip_dma_code
-  section 2615 2655 $geoip_latitude
-  section 2655 2697 $geoip_longitude
-  section 2697 2862 $geoip_region
-  section 2862 3048 $geoip_region_name
-  section 3048 3138 $geoip_city
-  section 3138 3202 $geoip_postal_code
-  section 3202 3603 geoip_org
-  section 3493 3603 $geoip_org
-  section 3603 3964 geoip_proxy
-  section 3964 4564 geoip_proxy_recursive
+  section 17 938 name
+  section 938 1285 example configuration
+  section 1285 5008 directives
+  section 1304 1893 geoip_country
+  section 1555 1655 $geoip_country_code
+  section 1655 1761 $geoip_country_code3
+  section 1761 1893 $geoip_country_name
+  section 1893 3646 geoip_city
+  section 2156 2440 $geoip_area_code
+  section 2440 2546 $geoip_city_country_code
+  section 2546 2657 $geoip_city_country_code3
+  section 2657 2779 $geoip_city_country_name
+  section 2779 3109 $geoip_dma_code
+  section 3109 3149 $geoip_latitude
+  section 3149 3191 $geoip_longitude
+  section 3191 3306 $geoip_region
+  section 3306 3492 $geoip_region_name
+  section 3492 3582 $geoip_city
+  section 3582 3646 $geoip_postal_code
+  section 3646 4047 geoip_org
+  section 3937 4047 $geoip_org
+  section 4047 4408 geoip_proxy
+  section 4408 5008 geoip_proxy_recursive
 
 module ngx_http_grpc_module
   aliases ngx_grpc
   section 17 259 name
   section 259 440 example configuration
-  section 440 20296 directives
+  section 440 21299 directives
   section 459 1365 grpc_allow_upstream
   section 1365 2519 grpc_bind
   section 2519 2903 grpc_bind_dynamic
@@ -722,21 +770,23 @@ module ngx_http_grpc_module
   section 11420 11858 grpc_send_timeout
   section 11858 12538 grpc_set_header
   section 12538 13055 grpc_socket_keepalive
-  section 13055 13397 grpc_ssl_certificate
-  section 13397 14670 grpc_ssl_certificate_cache
-  section 14670 15473 grpc_ssl_certificate_key
-  section 15473 15870 grpc_ssl_ciphers
-  section 15870 16672 grpc_ssl_conf_command
-  section 16672 17032 grpc_ssl_crl
-  section 17032 17546 grpc_ssl_key_log
-  section 17546 17962 grpc_ssl_name
-  section 17962 18290 grpc_ssl_password_file
-  section 18290 18706 grpc_ssl_protocols
-  section 18706 19119 grpc_ssl_server_name
-  section 19119 19488 grpc_ssl_session_reuse
-  section 19488 19790 grpc_ssl_trusted_certificate
-  section 19790 20042 grpc_ssl_verify
-  section 20042 20296 grpc_ssl_verify_depth
+  section 13055 13567 grpc_socket_rcvbuf
+  section 13567 14076 grpc_socket_sndbuf
+  section 14076 14418 grpc_ssl_certificate
+  section 14418 15691 grpc_ssl_certificate_cache
+  section 15691 16494 grpc_ssl_certificate_key
+  section 16494 16891 grpc_ssl_ciphers
+  section 16891 17693 grpc_ssl_conf_command
+  section 17693 18053 grpc_ssl_crl
+  section 18053 18549 grpc_ssl_key_log
+  section 18549 18965 grpc_ssl_name
+  section 18965 19293 grpc_ssl_password_file
+  section 19293 19709 grpc_ssl_protocols
+  section 19709 20122 grpc_ssl_server_name
+  section 20122 20491 grpc_ssl_session_reuse
+  section 20491 20793 grpc_ssl_trusted_certificate
+  section 20793 21045 grpc_ssl_verify
+  section 21045 21299 grpc_ssl_verify_depth
 
 module ngx_http_gunzip_module
   aliases ngx_gunzip
@@ -837,42 +887,50 @@ module ngx_http_internal_redirect_module
 
 module ngx_http_js_module
   aliases ngx_js
-  section 17 308 name
-  section 308 3051 example configuration
-  section 3051 25960 directives
-  section 3070 5539 js_body_filter
-  section 3497 3552 r
-  section 3552 3859 data
-  section 3859 3928 flags
-  section 3928 5539 last
-  section 5539 6856 js_access
-  section 6856 7255 js_content
-  section 7255 7706 js_context_reuse
-  section 7706 8237 js_engine
-  section 8237 8555 js_fetch_buffer_size
-  section 8555 9019 js_fetch_ciphers
-  section 9019 9352 js_fetch_max_response_buffer_size
-  section 9352 9728 js_fetch_protocols
-  section 9728 10189 js_fetch_timeout
-  section 10189 10560 js_fetch_trusted_certificate
-  section 10560 10881 js_fetch_verify
-  section 10881 11207 js_fetch_verify_depth
-  section 11207 11947 js_fetch_proxy
-  section 11947 13136 js_fetch_keepalive
-  section 13136 13775 js_fetch_keepalive_requests
-  section 13775 14229 js_fetch_keepalive_time
-  section 14229 14592 js_fetch_keepalive_timeout
-  section 14592 15299 js_header_filter
-  section 15299 16948 js_import
-  section 16948 17467 js_include
-  section 17467 18771 js_load_http_native_module
-  section 18771 19103 js_path
-  section 19103 20959 js_periodic
-  section 20959 21621 js_preload_object
-  section 21621 23102 js_set
-  section 23102 25427 js_shared_dict_zone
-  section 25427 25960 js_var
-  section 25960 26067 request argument
+  section 17 292 name
+  section 292 3024 example configuration
+  section 3024 25951 directives
+  section 3043 5512 js_body_filter
+  section 3470 3525 r
+  section 3525 3832 data
+  section 3832 3901 flags
+  section 3901 5512 last
+  section 5512 6829 js_access
+  section 6829 7228 js_content
+  section 7228 7679 js_context_reuse
+  section 7679 8210 js_engine
+  section 8210 8528 js_fetch_buffer_size
+  section 8528 8992 js_fetch_ciphers
+  section 8992 9325 js_fetch_max_response_buffer_size
+  section 9325 9701 js_fetch_protocols
+  section 9701 10162 js_fetch_timeout
+  section 10162 10533 js_fetch_trusted_certificate
+  section 10533 10854 js_fetch_verify
+  section 10854 11180 js_fetch_verify_depth
+  section 11180 11920 js_fetch_proxy
+  section 11920 13109 js_fetch_keepalive
+  section 13109 13748 js_fetch_keepalive_requests
+  section 13748 14202 js_fetch_keepalive_time
+  section 14202 14565 js_fetch_keepalive_timeout
+  section 14565 15272 js_header_filter
+  section 15272 16930 js_import
+  section 16930 17449 js_include
+  section 17449 18753 js_load_http_native_module
+  section 18753 19085 js_path
+  section 19085 20950 js_periodic
+  section 20950 21612 js_preload_object
+  section 21612 23093 js_set
+  section 23093 25418 js_shared_dict_zone
+  section 25418 25951 js_var
+  section 25951 26058 request argument
+
+module ngx_http_json_module
+  aliases ngx_json
+  section 17 533 name
+  section 533 912 example configuration
+  section 912 2637 directives
+  section 931 1199 json_max_depth
+  section 1199 2637 json_set
 
 module ngx_http_keyval_module
   aliases ngx_keyval
@@ -903,14 +961,14 @@ module ngx_http_limit_req_module
   aliases ngx_limit_req
   section 17 362 name
   section 362 639 example configuration
-  section 639 5935 directives
+  section 639 6247 directives
   section 658 2580 limit_req
   section 2580 2986 limit_req_dry_run
   section 2986 3576 limit_req_log_level
   section 3576 3860 limit_req_status
-  section 3860 5935 limit_req_zone
-  section 5935 6167 embedded variables
-  section 5974 6167 $limit_req_status
+  section 3860 6247 limit_req_zone
+  section 6247 6479 embedded variables
+  section 6286 6479 $limit_req_status
 
 module ngx_http_log_module
   aliases ngx_log
@@ -940,14 +998,14 @@ module ngx_http_map_module
   aliases ngx_map
   section 17 199 name
   section 199 576 example configuration
-  section 576 3789 directives
-  section 595 3158 map
-  section 1949 2157 default value
-  section 2157 2493 hostnames
-  section 2493 2590 include file
-  section 2590 3158 volatile
-  section 3158 3514 map_hash_bucket_size
-  section 3514 3789 map_hash_max_size
+  section 576 4019 directives
+  section 595 3388 map
+  section 2179 2387 default value
+  section 2387 2723 hostnames
+  section 2723 2820 include file
+  section 2820 3388 volatile
+  section 3388 3744 map_hash_bucket_size
+  section 3744 4019 map_hash_max_size
 
 module ngx_http_memcached_module
   aliases ngx_memcached
@@ -1010,7 +1068,7 @@ module ngx_http_oidc_module
   aliases ngx_oidc
   section 17 851 name
   section 851 1559 example configuration
-  section 1559 8633 directives
+  section 1559 9226 directives
   section 1578 1756 oidc_provider
   section 1756 2181 auth_oidc
   section 2181 2475 issuer
@@ -1027,15 +1085,16 @@ module ngx_http_oidc_module
   section 6251 6753 logout_token_hint
   section 6753 6942 scope
   section 6942 7385 session_store
-  section 7385 7661 session_timeout
-  section 7661 7981 ssl_crl
-  section 7981 8276 ssl_trusted_certificate
-  section 8276 8633 userinfo
-  section 8633 9437 embedded variables
-  section 8741 8781 $oidc_id_token
-  section 8781 8829 $oidc_access_token
-  section 8829 9351 $oidc_claim_i<name>
-  section 9351 9437 $oidc_userinfo
+  section 7385 7978 session_sync_leeway
+  section 7978 8254 session_timeout
+  section 8254 8574 ssl_crl
+  section 8574 8869 ssl_trusted_certificate
+  section 8869 9226 userinfo
+  section 9226 10030 embedded variables
+  section 9334 9374 $oidc_id_token
+  section 9374 9422 $oidc_access_token
+  section 9422 9944 $oidc_claim_i<name>
+  section 9944 10030 $oidc_userinfo
 
 module ngx_http_perl_module
   aliases ngx_perl
@@ -1070,7 +1129,7 @@ module ngx_http_proxy_module
   aliases ngx_proxy
   section 17 180 name
   section 180 386 example configuration
-  section 386 61932 directives
+  section 386 62947 directives
   section 405 1306 proxy_allow_upstream
   section 1306 2563 proxy_bind
   section 2563 2949 proxy_bind_dynamic
@@ -1140,28 +1199,30 @@ module ngx_http_proxy_module
   section 47433 47716 proxy_set_body
   section 47716 49725 proxy_set_header
   section 49725 50247 proxy_socket_keepalive
-  section 50247 50641 proxy_ssl_certificate
-  section 50641 51922 proxy_ssl_certificate_cache
-  section 51922 52785 proxy_ssl_certificate_key
-  section 52785 53234 proxy_ssl_ciphers
-  section 53234 54045 proxy_ssl_conf_command
-  section 54045 54457 proxy_ssl_crl
-  section 54457 54978 proxy_ssl_key_log
-  section 54978 55450 proxy_ssl_name
-  section 55450 55825 proxy_ssl_password_file
-  section 55825 56293 proxy_ssl_protocols
-  section 56293 56758 proxy_ssl_server_name
-  section 56758 57132 proxy_ssl_session_reuse
-  section 57132 57486 proxy_ssl_trusted_certificate
-  section 57486 57790 proxy_ssl_verify
-  section 57790 58096 proxy_ssl_verify_depth
-  section 58096 60129 proxy_store
-  section 60129 60611 proxy_store_access
-  section 60611 61174 proxy_temp_file_write_size
-  section 61174 61932 proxy_temp_path
-  section 61932 62689 embedded variables
-  section 62113 62219 $proxy_host
-  section 62219 62689 $proxy_port
+  section 50247 50765 proxy_socket_rcvbuf
+  section 50765 51280 proxy_socket_sndbuf
+  section 51280 51674 proxy_ssl_certificate
+  section 51674 52955 proxy_ssl_certificate_cache
+  section 52955 53818 proxy_ssl_certificate_key
+  section 53818 54267 proxy_ssl_ciphers
+  section 54267 55078 proxy_ssl_conf_command
+  section 55078 55490 proxy_ssl_crl
+  section 55490 55993 proxy_ssl_key_log
+  section 55993 56465 proxy_ssl_name
+  section 56465 56840 proxy_ssl_password_file
+  section 56840 57308 proxy_ssl_protocols
+  section 57308 57773 proxy_ssl_server_name
+  section 57773 58147 proxy_ssl_session_reuse
+  section 58147 58501 proxy_ssl_trusted_certificate
+  section 58501 58805 proxy_ssl_verify
+  section 58805 59111 proxy_ssl_verify_depth
+  section 59111 61144 proxy_store
+  section 61144 61626 proxy_store_access
+  section 61626 62189 proxy_temp_file_write_size
+  section 62189 62947 proxy_temp_path
+  section 62947 63704 embedded variables
+  section 63128 63234 $proxy_host
+  section 63234 63704 $proxy_port
 
 module ngx_http_proxy_protocol_vendor_module
   aliases ngx_proxy_protocol_vendor
@@ -1210,25 +1271,25 @@ module ngx_http_referer_module
 module ngx_http_rewrite_module
   aliases ngx_rewrite
   section 17 852 name
-  section 852 8301 directives
+  section 852 8325 directives
   section 871 1258 break
-  section 1258 3394 if
-  section 3394 4881 return
-  section 4881 7402 rewrite
-  section 5598 5758 last
-  section 5758 5887 break
-  section 5887 6087 redirect
-  section 6087 7402 permanent
-  section 7402 7744 rewrite_log
-  section 7744 8007 set
-  section 8007 8301 uninitialized_variable_warn
-  section 8301 9968 internal implementation
+  section 1258 3418 if
+  section 3418 4905 return
+  section 4905 7426 rewrite
+  section 5622 5782 last
+  section 5782 5911 break
+  section 5911 6111 redirect
+  section 6111 7426 permanent
+  section 7426 7768 rewrite_log
+  section 7768 8031 set
+  section 8031 8325 uninitialized_variable_warn
+  section 8325 9992 internal implementation
 
 module ngx_http_scgi_module
   aliases ngx_scgi
   section 17 177 name
   section 177 309 example configuration
-  section 309 37753 directives
+  section 309 38776 directives
   section 328 1221 scgi_allow_upstream
   section 1221 2421 scgi_bind
   section 2421 2805 scgi_bind_dynamic
@@ -1284,10 +1345,12 @@ module ngx_http_scgi_module
   section 32820 33379 scgi_request_dynamic
   section 33379 33817 scgi_send_timeout
   section 33817 34335 scgi_socket_keepalive
-  section 34335 35972 scgi_store
-  section 35972 36450 scgi_store_access
-  section 36450 37005 scgi_temp_file_write_size
-  section 37005 37753 scgi_temp_path
+  section 34335 34848 scgi_socket_rcvbuf
+  section 34848 35358 scgi_socket_sndbuf
+  section 35358 36995 scgi_store
+  section 36995 37473 scgi_store_access
+  section 37473 38028 scgi_temp_file_write_size
+  section 38028 38776 scgi_temp_path
 
 module ngx_http_secure_link_module
   aliases ngx_secure_link
@@ -1373,73 +1436,74 @@ module ngx_http_ssl_module
   aliases ngx_ssl
   section 17 375 name
   section 375 1456 example configuration
-  section 1456 23780 directives
+  section 1456 25048 directives
   section 1475 1780 ssl
   section 1780 2248 ssl_buffer_size
-  section 2248 4403 ssl_certificate
-  section 4403 5610 ssl_certificate_cache
-  section 5610 6215 ssl_certificate_compression
-  section 6215 7321 ssl_certificate_key
-  section 7321 7866 ssl_ciphers
-  section 7866 8295 ssl_client_certificate
-  section 8295 9114 ssl_conf_command
-  section 9114 9464 ssl_crl
-  section 9464 9845 ssl_dhparam
-  section 9845 10784 ssl_early_data
-  section 10784 11705 ssl_ecdh_curve
-  section 11705 12286 ssl_ech_file
-  section 12286 12755 ssl_key_log
-  section 12755 13437 ssl_ocsp
-  section 13437 13948 ssl_ocsp_cache
-  section 13948 14467 ssl_ocsp_responder
-  section 14467 15270 ssl_password_file
-  section 15270 15560 ssl_prefer_server_ciphers
-  section 15560 16321 ssl_protocols
-  section 16321 17044 ssl_reject_handshake
-  section 17044 18631 ssl_session_cache
-  section 17410 17546 off
-  section 17546 17727 none
-  section 17727 17962 builtin
-  section 17962 18631 shared
-  section 18631 19542 ssl_session_ticket_key
-  section 19542 19868 ssl_session_tickets
-  section 19868 20093 ssl_session_timeout
-  section 20093 20876 ssl_stapling
-  section 20876 21298 ssl_stapling_file
-  section 21298 21790 ssl_stapling_responder
-  section 21790 22284 ssl_stapling_verify
-  section 22284 22757 ssl_trusted_certificate
-  section 22757 23571 ssl_verify_client
-  section 23571 23780 ssl_verify_depth
-  section 23780 24352 error processing
-  section 24352 30312 embedded variables
-  section 24454 24592 $ssl_alpn_protocol
-  section 24592 24691 $ssl_cipher
-  section 24691 25096 $ssl_ciphers
-  section 25096 25243 $ssl_client_escaped_cert
-  section 25243 25602 $ssl_client_cert
-  section 25602 25740 $ssl_client_fingerprint
-  section 25740 25950 $ssl_client_i_dn
-  section 25950 26166 $ssl_client_i_dn_legacy
-  section 26166 26288 $ssl_client_raw_cert
-  section 26288 26499 $ssl_client_s_dn
-  section 26499 26716 $ssl_client_s_dn_legacy
-  section 26716 26838 $ssl_client_serial
-  section 26838 27275 $ssl_client_sigalg
-  section 27275 27366 $ssl_client_v_end
-  section 27366 27477 $ssl_client_v_remain
-  section 27477 27572 $ssl_client_v_start
-  section 27572 27866 $ssl_client_verify
-  section 27866 28229 $ssl_curve
-  section 28229 28660 $ssl_curves
-  section 28660 28803 $ssl_early_data
-  section 28803 29010 $ssl_ech_outer_server_name
-  section 29010 29425 $ssl_ech_status
-  section 29425 29510 $ssl_protocol
-  section 29510 29653 $ssl_server_name
-  section 29653 29750 $ssl_session_id
-  section 29750 29869 $ssl_session_reused
-  section 29869 30312 $ssl_sigalg
+  section 2248 4866 ssl_certificate
+  section 4866 5977 ssl_certificate_cache
+  section 5977 6582 ssl_certificate_compression
+  section 6582 7688 ssl_certificate_key
+  section 7688 8233 ssl_ciphers
+  section 8233 8662 ssl_client_certificate
+  section 8662 9481 ssl_conf_command
+  section 9481 9831 ssl_crl
+  section 9831 10212 ssl_dhparam
+  section 10212 11355 ssl_early_data
+  section 11355 12276 ssl_ecdh_curve
+  section 12276 12756 ssl_ech_file
+  section 12756 13207 ssl_key_log
+  section 13207 13889 ssl_ocsp
+  section 13889 14400 ssl_ocsp_cache
+  section 14400 14919 ssl_ocsp_responder
+  section 14919 15722 ssl_password_file
+  section 15722 16012 ssl_prefer_server_ciphers
+  section 16012 16773 ssl_protocols
+  section 16773 17496 ssl_reject_handshake
+  section 17496 19287 ssl_session_cache
+  section 17862 17998 off
+  section 17998 18179 none
+  section 18179 18414 builtin
+  section 18414 19287 shared
+  section 19287 20402 ssl_session_ticket_key
+  section 20402 20932 ssl_session_tickets
+  section 20932 21361 ssl_session_timeout
+  section 21361 22144 ssl_stapling
+  section 22144 22566 ssl_stapling_file
+  section 22566 23058 ssl_stapling_responder
+  section 23058 23552 ssl_stapling_verify
+  section 23552 24025 ssl_trusted_certificate
+  section 24025 24839 ssl_verify_client
+  section 24839 25048 ssl_verify_depth
+  section 25048 25620 error processing
+  section 25620 32136 embedded variables
+  section 25722 25860 $ssl_alpn_protocol
+  section 25860 25959 $ssl_cipher
+  section 25959 26364 $ssl_ciphers
+  section 26364 26511 $ssl_client_escaped_cert
+  section 26511 26870 $ssl_client_cert
+  section 26870 27008 $ssl_client_fingerprint
+  section 27008 27218 $ssl_client_i_dn
+  section 27218 27434 $ssl_client_i_dn_legacy
+  section 27434 27556 $ssl_client_raw_cert
+  section 27556 27767 $ssl_client_s_dn
+  section 27767 27984 $ssl_client_s_dn_legacy
+  section 27984 28106 $ssl_client_serial
+  section 28106 28543 $ssl_client_sigalg
+  section 28543 28634 $ssl_client_v_end
+  section 28634 28745 $ssl_client_v_remain
+  section 28745 28840 $ssl_client_v_start
+  section 28840 29134 $ssl_client_verify
+  section 29134 29497 $ssl_curve
+  section 29497 29928 $ssl_curves
+  section 29928 30071 $ssl_early_data
+  section 30071 30278 $ssl_ech_outer_server_name
+  section 30278 30607 $ssl_ech_status
+  section 30607 30692 $ssl_protocol
+  section 30692 30835 $ssl_server_name
+  section 30835 30932 $ssl_session_id
+  section 30932 31051 $ssl_session_reused
+  section 31051 31481 $ssl_sigalg
+  section 31481 32136 $ssl_sigalgs
 
 module ngx_http_status_module
   aliases ngx_status
@@ -1609,7 +1673,7 @@ module ngx_http_tunnel_module
   aliases ngx_tunnel
   section 17 294 name
   section 294 871 example configuration
-  section 871 8341 directives
+  section 871 9380 directives
   section 890 1671 tunnel_allow_upstream
   section 1671 2193 tunnel_bind
   section 2193 2758 tunnel_bind_dynamic
@@ -1627,6 +1691,8 @@ module ngx_http_tunnel_module
   section 6905 7415 tunnel_send_lowat
   section 7415 7863 tunnel_send_timeout
   section 7863 8341 tunnel_socket_keepalive
+  section 8341 8862 tunnel_socket_rcvbuf
+  section 8862 9380 tunnel_socket_sndbuf
 
 module ngx_http_upstream_conf_module
   aliases ngx_upstream_conf
@@ -1736,7 +1802,7 @@ module ngx_http_uwsgi_module
   aliases ngx_uwsgi
   section 17 180 name
   section 180 315 example configuration
-  section 315 46805 directives
+  section 315 47816 directives
   section 334 1231 uwsgi_allow_upstream
   section 1231 2436 uwsgi_bind
   section 2436 2822 uwsgi_bind_dynamic
@@ -1794,25 +1860,27 @@ module ngx_http_uwsgi_module
   section 33932 34495 uwsgi_request_dynamic
   section 34495 34937 uwsgi_send_timeout
   section 34937 35457 uwsgi_socket_keepalive
-  section 35457 35851 uwsgi_ssl_certificate
-  section 35851 37132 uwsgi_ssl_certificate_cache
-  section 37132 37995 uwsgi_ssl_certificate_key
-  section 37995 38444 uwsgi_ssl_ciphers
-  section 38444 39255 uwsgi_ssl_conf_command
-  section 39255 39667 uwsgi_ssl_crl
-  section 39667 40188 uwsgi_ssl_key_log
-  section 40188 40663 uwsgi_ssl_name
-  section 40663 41038 uwsgi_ssl_password_file
-  section 41038 41506 uwsgi_ssl_protocols
-  section 41506 41971 uwsgi_ssl_server_name
-  section 41971 42394 uwsgi_ssl_session_reuse
-  section 42394 42748 uwsgi_ssl_trusted_certificate
-  section 42748 43052 uwsgi_ssl_verify
-  section 43052 43358 uwsgi_ssl_verify_depth
-  section 43358 45006 uwsgi_store
-  section 45006 45488 uwsgi_store_access
-  section 45488 46049 uwsgi_temp_file_write_size
-  section 46049 46805 uwsgi_temp_path
+  section 35457 35973 uwsgi_socket_rcvbuf
+  section 35973 36486 uwsgi_socket_sndbuf
+  section 36486 36880 uwsgi_ssl_certificate
+  section 36880 38161 uwsgi_ssl_certificate_cache
+  section 38161 39024 uwsgi_ssl_certificate_key
+  section 39024 39473 uwsgi_ssl_ciphers
+  section 39473 40284 uwsgi_ssl_conf_command
+  section 40284 40696 uwsgi_ssl_crl
+  section 40696 41199 uwsgi_ssl_key_log
+  section 41199 41674 uwsgi_ssl_name
+  section 41674 42049 uwsgi_ssl_password_file
+  section 42049 42517 uwsgi_ssl_protocols
+  section 42517 42982 uwsgi_ssl_server_name
+  section 42982 43405 uwsgi_ssl_session_reuse
+  section 43405 43759 uwsgi_ssl_trusted_certificate
+  section 43759 44063 uwsgi_ssl_verify
+  section 44063 44369 uwsgi_ssl_verify_depth
+  section 44369 46017 uwsgi_store
+  section 46017 46499 uwsgi_store_access
+  section 46499 47060 uwsgi_temp_file_write_size
+  section 47060 47816 uwsgi_temp_path
 
 module ngx_http_v2_module
   aliases ngx_v2
@@ -1841,29 +1909,30 @@ module ngx_http_v3_module
   section 17 776 name
   section 776 1043 known issues
   section 1043 1847 example configuration
-  section 1847 4544 directives
+  section 1847 4959 directives
   section 1866 2374 http3
   section 2374 2630 http3_max_concurrent_streams
   section 2630 2871 http3_stream_buffer_size
   section 2871 3206 quic_active_connection_id_limit
-  section 3206 3516 quic_bpf
-  section 3516 3817 quic_gso
-  section 3817 4142 quic_host_key
-  section 4142 4544 quic_retry
-  section 4544 4830 embedded variables
-  section 4659 4830 $http3
+  section 3206 3931 quic_bpf
+  section 3931 4232 quic_gso
+  section 4232 4557 quic_host_key
+  section 4557 4959 quic_retry
+  section 4959 5245 embedded variables
+  section 5074 5245 $http3
 
 module ngx_http_xslt_module
   aliases ngx_xslt
   section 17 455 name
   section 455 672 example configuration
-  section 672 4689 directives
+  section 672 5268 directives
   section 691 1268 xml_entities
-  section 1268 1863 xslt_last_modified
-  section 1863 2523 xslt_param
-  section 2523 3129 xslt_string_param
-  section 3129 4239 xslt_stylesheet
-  section 4239 4689 xslt_types
+  section 1268 1847 xml_external_entities
+  section 1847 2442 xslt_last_modified
+  section 2442 3102 xslt_param
+  section 3102 3708 xslt_string_param
+  section 3708 4818 xslt_stylesheet
+  section 4818 5268 xslt_types
 
 module ngx_mail_auth_http_module
   section 17 95 name
@@ -1911,13 +1980,13 @@ module ngx_mail_pop3_module
 
 module ngx_mail_proxy_module
   section 17 87 name
-  section 87 3735 directives
+  section 87 3912 directives
   section 106 407 proxy_buffer
   section 407 1363 proxy_pass_error_message
-  section 1363 1683 proxy_protocol
-  section 1683 2072 proxy_smtp_auth
-  section 2072 2398 proxy_timeout
-  section 2398 3735 xclient
+  section 1363 1860 proxy_protocol
+  section 1860 2249 proxy_smtp_auth
+  section 2249 2575 proxy_timeout
+  section 2575 3912 xclient
 
 module ngx_mail_realip_module
   section 17 365 name
@@ -1974,47 +2043,48 @@ module ngx_mail_ssl_module
 module ngx_mgmt_module
   section 17 1508 name
   section 1508 1768 example configuration
-  section 1768 6287 directives
+  section 1768 7137 directives
   section 1787 1966 mgmt
   section 1966 2637 enforce_initial_report
   section 2637 3013 license_token
-  section 3013 3214 proxy
-  section 3214 3418 proxy_username
-  section 3418 4229 proxy_password
-  section 4229 4614 resolver
-  section 4614 4923 ssl_crl
-  section 4923 5207 ssl_trusted_certificate
-  section 5207 5468 ssl_verify
-  section 5468 5848 state_path
-  section 5848 6287 usage_report
+  section 3013 3863 license_pending_token
+  section 3863 4064 proxy
+  section 4064 4268 proxy_username
+  section 4268 5079 proxy_password
+  section 5079 5464 resolver
+  section 5464 5773 ssl_crl
+  section 5773 6057 ssl_trusted_certificate
+  section 6057 6318 ssl_verify
+  section 6318 6698 state_path
+  section 6698 7137 usage_report
 
 module ngx_otel_module
-  section 17 732 name
-  section 732 1183 example configuration
-  section 1183 4830 directives
-  section 1202 2283 otel_exporter
-  section 1328 1491 c<
-  section 1491 1655 c<
-  section 1655 1761 header name value;
-  section 1761 1862 interval time;
-  section 1862 1983 batch_size number;
-  section 1983 2283 batch_count number;
-  section 2283 2585 otel_service_name
-  section 2585 2788 otel_resource_attr
-  section 2788 3436 otel_trace
-  section 3436 4259 otel_trace_context
-  section 3827 3996 extract
-  section 3996 4092 inject
-  section 4092 4186 propagate
-  section 4186 4259 ignore
-  section 4259 4601 otel_span_name
-  section 4601 4830 otel_span_attr
-  section 4830 5426 default span attributes
-  section 5426 5929 embedded variables
-  section 5465 5602 $otel_trace_id
-  section 5602 5701 $otel_span_id
-  section 5701 5801 $otel_parent_id
-  section 5801 5929 $otel_parent_sampled
+  section 17 726 name
+  section 726 1177 example configuration
+  section 1177 4824 directives
+  section 1196 2277 otel_exporter
+  section 1322 1485 c<
+  section 1485 1649 c<
+  section 1649 1755 header name value;
+  section 1755 1856 interval time;
+  section 1856 1977 batch_size number;
+  section 1977 2277 batch_count number;
+  section 2277 2579 otel_service_name
+  section 2579 2782 otel_resource_attr
+  section 2782 3430 otel_trace
+  section 3430 4253 otel_trace_context
+  section 3821 3990 extract
+  section 3990 4086 inject
+  section 4086 4180 propagate
+  section 4180 4253 ignore
+  section 4253 4595 otel_span_name
+  section 4595 4824 otel_span_attr
+  section 4824 5420 default span attributes
+  section 5420 5923 embedded variables
+  section 5459 5596 $otel_trace_id
+  section 5596 5695 $otel_span_id
+  section 5695 5795 $otel_parent_id
+  section 5795 5923 $otel_parent_sampled
 
 module ngx_stream_access_module
   section 17 206 name
@@ -2026,7 +2096,7 @@ module ngx_stream_access_module
 module ngx_stream_core_module
   section 17 283 name
   section 283 1262 example configuration
-  section 1262 15806 directives
+  section 1262 16221 directives
   section 1281 8770 listen
   section 8770 9038 preread_buffer_size
   section 9038 9303 preread_timeout
@@ -2034,37 +2104,37 @@ module ngx_stream_core_module
   section 9669 11150 resolver
   section 11150 11530 resolver_timeout
   section 11530 12055 server
-  section 12055 13908 server_name
-  section 13908 14336 server_names_hash_bucket_size
-  section 14336 14671 server_names_hash_max_size
-  section 14671 14833 stream
-  section 14833 15156 tcp_nodelay
-  section 15156 15480 variables_hash_bucket_size
-  section 15480 15806 variables_hash_max_size
-  section 15806 20664 embedded variables
-  section 15915 16069 $binary_remote_addr
-  section 16069 16149 $bytes_received
-  section 16149 16210 $bytes_sent
-  section 16210 16263 $connection
-  section 16263 16299 $hostname
-  section 16299 16378 $msec
-  section 16378 16423 $nginx_version
-  section 16423 16470 $pid
-  section 16470 16568 $protocol
-  section 16568 16782 $proxy_protocol_addr
-  section 16782 16993 $proxy_protocol_port
-  section 16993 17214 $proxy_protocol_server_addr
-  section 17214 17432 $proxy_protocol_server_port
-  section 17432 19145 $proxy_protocol_tlv_i<name>
-  section 19145 19189 $remote_addr
-  section 19189 19230 $remote_port
-  section 19230 19489 $server_addr
-  section 19489 19565 $server_port
-  section 19565 19664 $session_time
-  section 19664 20317 $status
-  section 20317 20390 $time_iso8601
-  section 20390 20587 $time_iso8601_ms
-  section 20587 20664 $time_local
+  section 12055 14323 server_name
+  section 14323 14751 server_names_hash_bucket_size
+  section 14751 15086 server_names_hash_max_size
+  section 15086 15248 stream
+  section 15248 15571 tcp_nodelay
+  section 15571 15895 variables_hash_bucket_size
+  section 15895 16221 variables_hash_max_size
+  section 16221 21079 embedded variables
+  section 16330 16484 $binary_remote_addr
+  section 16484 16564 $bytes_received
+  section 16564 16625 $bytes_sent
+  section 16625 16678 $connection
+  section 16678 16714 $hostname
+  section 16714 16793 $msec
+  section 16793 16838 $nginx_version
+  section 16838 16885 $pid
+  section 16885 16983 $protocol
+  section 16983 17197 $proxy_protocol_addr
+  section 17197 17408 $proxy_protocol_port
+  section 17408 17629 $proxy_protocol_server_addr
+  section 17629 17847 $proxy_protocol_server_port
+  section 17847 19560 $proxy_protocol_tlv_i<name>
+  section 19560 19604 $remote_addr
+  section 19604 19645 $remote_port
+  section 19645 19904 $server_addr
+  section 19904 19980 $server_port
+  section 19980 20079 $session_time
+  section 20079 20732 $status
+  section 20732 20805 $time_iso8601
+  section 20805 21002 $time_iso8601_ms
+  section 21002 21079 $time_local
 
 module ngx_stream_geo_module
   section 17 212 name
@@ -2078,63 +2148,63 @@ module ngx_stream_geo_module
   section 2010 2939 volatile
 
 module ngx_stream_geoip_module
-  section 17 612 name
-  section 612 1006 example configuration
-  section 1006 3667 directives
-  section 1025 1616 geoip_country
-  section 1278 1378 $geoip_country_code
-  section 1378 1484 $geoip_country_code3
-  section 1484 1616 $geoip_country_name
-  section 1616 3309 geoip_city
-  section 1881 2165 $geoip_area_code
-  section 2165 2271 $geoip_city_country_code
-  section 2271 2382 $geoip_city_country_code3
-  section 2382 2504 $geoip_city_country_name
-  section 2504 2722 $geoip_dma_code
-  section 2722 2762 $geoip_latitude
-  section 2762 2804 $geoip_longitude
-  section 2804 2969 $geoip_region
-  section 2969 3155 $geoip_region_name
-  section 3155 3245 $geoip_city
-  section 3245 3309 $geoip_postal_code
-  section 3309 3667 geoip_org
-  section 3557 3667 $geoip_org
+  section 17 930 name
+  section 930 1339 example configuration
+  section 1339 4062 directives
+  section 1358 1949 geoip_country
+  section 1611 1711 $geoip_country_code
+  section 1711 1817 $geoip_country_code3
+  section 1817 1949 $geoip_country_name
+  section 1949 3704 geoip_city
+  section 2214 2498 $geoip_area_code
+  section 2498 2604 $geoip_city_country_code
+  section 2604 2715 $geoip_city_country_code3
+  section 2715 2837 $geoip_city_country_name
+  section 2837 3167 $geoip_dma_code
+  section 3167 3207 $geoip_latitude
+  section 3207 3249 $geoip_longitude
+  section 3249 3364 $geoip_region
+  section 3364 3550 $geoip_region_name
+  section 3550 3640 $geoip_city
+  section 3640 3704 $geoip_postal_code
+  section 3704 4062 geoip_org
+  section 3952 4062 $geoip_org
 
 module ngx_stream_js_module
-  section 17 292 name
-  section 292 2388 example configuration
-  section 2388 22434 directives
-  section 2407 3408 js_access
-  section 2871 3408 s
-  section 3408 3842 js_context_reuse
-  section 3842 4349 js_engine
-  section 4349 4643 js_fetch_buffer_size
-  section 4643 5086 js_fetch_ciphers
-  section 5086 5395 js_fetch_max_response_buffer_size
-  section 5395 5750 js_fetch_protocols
-  section 5750 6187 js_fetch_timeout
-  section 6187 6534 js_fetch_trusted_certificate
-  section 6534 6831 js_fetch_verify
-  section 6831 7133 js_fetch_verify_depth
-  section 7133 7862 js_fetch_proxy
-  section 7862 9015 js_fetch_keepalive
-  section 9015 9630 js_fetch_keepalive_requests
-  section 9630 10060 js_fetch_keepalive_time
-  section 10060 10399 js_fetch_keepalive_timeout
-  section 10399 11346 js_filter
-  section 10794 11346 s
-  section 11346 12122 js_import
-  section 12122 12690 js_include
-  section 12690 14008 js_load_stream_native_module
-  section 14008 14300 js_path
-  section 14300 16154 js_periodic
-  section 16154 16792 js_preload_object
-  section 16792 18300 js_preread
-  section 17260 18300 s
-  section 18300 19735 js_set
-  section 19735 22062 js_shared_dict_zone
-  section 22062 22434 js_var
-  section 22434 22559 session object properties
+  section 17 288 name
+  section 288 2384 example configuration
+  section 2384 22448 directives
+  section 2403 3404 js_access
+  section 2867 3404 s
+  section 3404 3838 js_context_reuse
+  section 3838 4345 js_engine
+  section 4345 4639 js_fetch_buffer_size
+  section 4639 5082 js_fetch_ciphers
+  section 5082 5391 js_fetch_max_response_buffer_size
+  section 5391 5746 js_fetch_protocols
+  section 5746 6183 js_fetch_timeout
+  section 6183 6530 js_fetch_trusted_certificate
+  section 6530 6827 js_fetch_verify
+  section 6827 7129 js_fetch_verify_depth
+  section 7129 7858 js_fetch_proxy
+  section 7858 9011 js_fetch_keepalive
+  section 9011 9626 js_fetch_keepalive_requests
+  section 9626 10056 js_fetch_keepalive_time
+  section 10056 10395 js_fetch_keepalive_timeout
+  section 10395 11342 js_filter
+  section 10790 11342 s
+  section 11342 12117 js_import
+  section 12117 12685 js_include
+  section 12685 14003 js_load_stream_native_module
+  section 14003 14295 js_path
+  section 14295 16158 js_periodic
+  section 16158 16796 js_preload_object
+  section 16796 18304 js_preread
+  section 17264 18304 s
+  section 18304 19749 js_set
+  section 19749 22076 js_shared_dict_zone
+  section 22076 22448 js_var
+  section 22448 22573 session object properties
 
 module ngx_stream_keyval_module
   section 17 422 name
@@ -2173,14 +2243,14 @@ module ngx_stream_log_module
 module ngx_stream_map_module
   section 17 214 name
   section 214 431 example configuration
-  section 431 3522 directives
-  section 450 2887 map
-  section 1678 1886 default value
-  section 1886 2222 hostnames
-  section 2222 2319 include file
-  section 2319 2887 volatile
-  section 2887 3245 map_hash_bucket_size
-  section 3245 3522 map_hash_max_size
+  section 431 3752 directives
+  section 450 3117 map
+  section 1908 2116 default value
+  section 2116 2452 hostnames
+  section 2452 2549 include file
+  section 2549 3117 volatile
+  section 3117 3475 map_hash_bucket_size
+  section 3475 3752 map_hash_max_size
 
 module ngx_stream_mqtt_filter_module
   section 17 474 name
@@ -2212,13 +2282,13 @@ module ngx_stream_num_map_module
 module ngx_stream_pass_module
   section 17 291 name
   section 291 806 example configuration
-  section 806 1210 directives
-  section 825 1210 pass
+  section 806 1582 directives
+  section 825 1582 pass
 
 module ngx_stream_proxy_module
   section 17 229 name
   section 229 722 example configuration
-  section 722 17207 directives
+  section 722 18351 directives
   section 741 1930 proxy_bind
   section 1930 2292 proxy_bind_dynamic
   section 2292 2647 proxy_buffer_size
@@ -2229,30 +2299,32 @@ module ngx_stream_proxy_module
   section 4434 4710 proxy_next_upstream_timeout
   section 4710 5000 proxy_next_upstream_tries
   section 5000 5796 proxy_pass
-  section 5796 6124 proxy_protocol
-  section 6124 6702 proxy_requests
-  section 6702 7294 proxy_responses
-  section 7294 8115 proxy_session_drop
-  section 8115 8613 proxy_socket_keepalive
-  section 8613 8831 proxy_ssl
-  section 8831 9327 proxy_ssl_alpn
-  section 9327 9646 proxy_ssl_certificate
-  section 9646 10903 proxy_ssl_certificate_cache
-  section 10903 11507 proxy_ssl_certificate_key
-  section 11507 11884 proxy_ssl_ciphers
-  section 11884 12665 proxy_ssl_conf_command
-  section 12665 13002 proxy_ssl_crl
-  section 13002 13493 proxy_ssl_key_log
-  section 13493 13961 proxy_ssl_name
-  section 13961 14267 proxy_ssl_password_file
-  section 14267 14663 proxy_ssl_protocols
-  section 14663 15053 proxy_ssl_server_name
-  section 15053 15403 proxy_ssl_session_reuse
-  section 15403 15682 proxy_ssl_trusted_certificate
-  section 15682 15911 proxy_ssl_verify
-  section 15911 16142 proxy_ssl_verify_depth
-  section 16142 16470 proxy_timeout
-  section 16470 17207 proxy_upload_rate
+  section 5796 6301 proxy_protocol
+  section 6301 6879 proxy_requests
+  section 6879 7471 proxy_responses
+  section 7471 8292 proxy_session_drop
+  section 8292 8790 proxy_socket_keepalive
+  section 8790 9284 proxy_socket_rcvbuf
+  section 9284 9775 proxy_socket_sndbuf
+  section 9775 9993 proxy_ssl
+  section 9993 10489 proxy_ssl_alpn
+  section 10489 10808 proxy_ssl_certificate
+  section 10808 12065 proxy_ssl_certificate_cache
+  section 12065 12669 proxy_ssl_certificate_key
+  section 12669 13046 proxy_ssl_ciphers
+  section 13046 13827 proxy_ssl_conf_command
+  section 13827 14164 proxy_ssl_crl
+  section 14164 14637 proxy_ssl_key_log
+  section 14637 15105 proxy_ssl_name
+  section 15105 15411 proxy_ssl_password_file
+  section 15411 15807 proxy_ssl_protocols
+  section 15807 16197 proxy_ssl_server_name
+  section 16197 16547 proxy_ssl_session_reuse
+  section 16547 16826 proxy_ssl_trusted_certificate
+  section 16826 17055 proxy_ssl_verify
+  section 17055 17286 proxy_ssl_verify_depth
+  section 17286 17614 proxy_timeout
+  section 17614 18351 proxy_upload_rate
 
 module ngx_stream_proxy_protocol_vendor_module
   section 17 765 name
@@ -2292,67 +2364,68 @@ module ngx_stream_split_clients_module
 module ngx_stream_ssl_module
   section 17 446 name
   section 446 1407 example configuration
-  section 1407 22691 directives
+  section 1407 23763 directives
   section 1426 2001 ssl_alpn
-  section 2001 4119 ssl_certificate
-  section 4119 5328 ssl_certificate_cache
-  section 5328 5935 ssl_certificate_compression
-  section 5935 7035 ssl_certificate_key
-  section 7035 7471 ssl_ciphers
-  section 7471 7948 ssl_client_certificate
-  section 7948 8769 ssl_conf_command
-  section 8769 9122 ssl_crl
-  section 9122 9460 ssl_dhparam
-  section 9460 10293 ssl_ecdh_curve
-  section 10293 10876 ssl_ech_file
-  section 10876 11090 ssl_handshake_timeout
-  section 11090 11561 ssl_key_log
-  section 11561 12247 ssl_ocsp
-  section 12247 12760 ssl_ocsp_cache
-  section 12760 13281 ssl_ocsp_responder
-  section 13281 14031 ssl_password_file
-  section 14031 14323 ssl_prefer_server_ciphers
-  section 14323 15071 ssl_protocols
-  section 15071 15798 ssl_reject_handshake
-  section 15798 17387 ssl_session_cache
-  section 16166 16302 off
-  section 16302 16483 none
-  section 16483 16718 builtin
-  section 16718 17387 shared
-  section 17387 18255 ssl_session_ticket_key
-  section 18255 18538 ssl_session_tickets
-  section 18538 18765 ssl_session_timeout
-  section 18765 19553 ssl_stapling
-  section 19553 19978 ssl_stapling_file
-  section 19978 20473 ssl_stapling_responder
-  section 20473 20970 ssl_stapling_verify
-  section 20970 21446 ssl_trusted_certificate
-  section 21446 22434 ssl_verify_client
-  section 22434 22691 ssl_verify_depth
-  section 22691 27674 embedded variables
-  section 22799 22937 $ssl_alpn_protocol
-  section 22937 23036 $ssl_cipher
-  section 23036 23441 $ssl_ciphers
-  section 23441 23633 $ssl_client_cert
-  section 23633 23772 $ssl_client_fingerprint
-  section 23772 23982 $ssl_client_i_dn
-  section 23982 24113 $ssl_client_raw_cert
-  section 24113 24324 $ssl_client_s_dn
-  section 24324 24455 $ssl_client_serial
-  section 24455 24892 $ssl_client_sigalg
-  section 24892 24983 $ssl_client_v_end
-  section 24983 25094 $ssl_client_v_remain
-  section 25094 25189 $ssl_client_v_start
-  section 25189 25388 $ssl_client_verify
-  section 25388 25751 $ssl_curve
-  section 25751 26182 $ssl_curves
-  section 26182 26389 $ssl_ech_outer_server_name
-  section 26389 26804 $ssl_ech_status
-  section 26804 26889 $ssl_protocol
-  section 26889 27024 $ssl_server_name
-  section 27024 27121 $ssl_session_id
-  section 27121 27231 $ssl_session_reused
-  section 27231 27674 $ssl_sigalg
+  section 2001 4582 ssl_certificate
+  section 4582 5695 ssl_certificate_cache
+  section 5695 6302 ssl_certificate_compression
+  section 6302 7402 ssl_certificate_key
+  section 7402 7838 ssl_ciphers
+  section 7838 8315 ssl_client_certificate
+  section 8315 9136 ssl_conf_command
+  section 9136 9489 ssl_crl
+  section 9489 9827 ssl_dhparam
+  section 9827 10660 ssl_ecdh_curve
+  section 10660 11142 ssl_ech_file
+  section 11142 11356 ssl_handshake_timeout
+  section 11356 11809 ssl_key_log
+  section 11809 12495 ssl_ocsp
+  section 12495 13008 ssl_ocsp_cache
+  section 13008 13529 ssl_ocsp_responder
+  section 13529 14279 ssl_password_file
+  section 14279 14571 ssl_prefer_server_ciphers
+  section 14571 15319 ssl_protocols
+  section 15319 16046 ssl_reject_handshake
+  section 16046 17841 ssl_session_cache
+  section 16414 16550 off
+  section 16550 16731 none
+  section 16731 16966 builtin
+  section 16966 17841 shared
+  section 17841 18915 ssl_session_ticket_key
+  section 18915 19404 ssl_session_tickets
+  section 19404 19837 ssl_session_timeout
+  section 19837 20625 ssl_stapling
+  section 20625 21050 ssl_stapling_file
+  section 21050 21545 ssl_stapling_responder
+  section 21545 22042 ssl_stapling_verify
+  section 22042 22518 ssl_trusted_certificate
+  section 22518 23506 ssl_verify_client
+  section 23506 23763 ssl_verify_depth
+  section 23763 29302 embedded variables
+  section 23871 24009 $ssl_alpn_protocol
+  section 24009 24108 $ssl_cipher
+  section 24108 24513 $ssl_ciphers
+  section 24513 24705 $ssl_client_cert
+  section 24705 24844 $ssl_client_fingerprint
+  section 24844 25054 $ssl_client_i_dn
+  section 25054 25185 $ssl_client_raw_cert
+  section 25185 25396 $ssl_client_s_dn
+  section 25396 25527 $ssl_client_serial
+  section 25527 25964 $ssl_client_sigalg
+  section 25964 26055 $ssl_client_v_end
+  section 26055 26166 $ssl_client_v_remain
+  section 26166 26261 $ssl_client_v_start
+  section 26261 26460 $ssl_client_verify
+  section 26460 26823 $ssl_curve
+  section 26823 27254 $ssl_curves
+  section 27254 27461 $ssl_ech_outer_server_name
+  section 27461 27790 $ssl_ech_status
+  section 27790 27875 $ssl_protocol
+  section 27875 28010 $ssl_server_name
+  section 28010 28107 $ssl_session_id
+  section 28107 28217 $ssl_session_reused
+  section 28217 28647 $ssl_sigalg
+  section 28647 29302 $ssl_sigalgs
 
 module ngx_stream_ssl_preread_module
   section 17 648 name
@@ -2429,6 +2502,12 @@ module quic
   section 1864 2962 configuration tips
   section 2962 4125 troubleshooting
 
+module regex_captures
+  section 18 586 name
+  section 586 1761 positional captures
+  section 1761 2309 named captures
+  section 2309 2667 preserving a positional capture
+
 module request_processing
   section 18 85 name
   section 85 1590 name-based virtual servers
@@ -2439,18 +2518,18 @@ module request_processing
 module server_names
   section 18 1194 name
   section 1194 1866 wildcard names
-  section 1866 3645 regular expressions names
-  section 3645 6328 miscellaneous names
-  section 6328 6721 internationalized names
-  section 6721 8425 virtual server selection
-  section 8425 11493 optimization
-  section 11493 12381 compatibility
+  section 1866 3470 regular expressions names
+  section 3470 6153 miscellaneous names
+  section 6153 6546 internationalized names
+  section 6546 8681 virtual server selection
+  section 8681 11749 optimization
+  section 11749 12637 compatibility
 
 module stream_processing
   section 18 1794 name
 
 module switches
-  section 18 2105 name
+  section 18 2178 name
 
 module syntax
   section 18 213 name
@@ -4336,11 +4415,11 @@ module array-var-nginx-module-0.06
   section 10938 12390 copyright & license
   section 12390 12626 see also
 
-dist drizzle-nginx-module-0.1.13
+dist drizzle-nginx-module-0.1.14
   aliases ngx_drizzle ngx_http_drizzle_module
-  modules drizzle-nginx-module-0.1.13
+  modules drizzle-nginx-module-0.1.14
 
-module drizzle-nginx-module-0.1.13
+module drizzle-nginx-module-0.1.14
   aliases ngx_drizzle
   section 18 210 name
   section 210 268 status
@@ -4389,11 +4468,11 @@ module drizzle-nginx-module-0.1.13
   section 28360 30031 copyright & license
   section 30031 30780 see also
 
-dist echo-nginx-module-0.64
+dist echo-nginx-module-0.65
   aliases ngx_echo ngx_http_echo_module
-  modules echo-nginx-module-0.64
+  modules echo-nginx-module-0.65
 
-module echo-nginx-module-0.64
+module echo-nginx-module-0.65
   aliases ngx_echo
   section 18 233 name
   section 233 283 status
@@ -4447,11 +4526,11 @@ module echo-nginx-module-0.64
   section 49051 50514 copyright & license
   section 50514 50960 see also
 
-dist encrypted-session-nginx-module-0.09
+dist encrypted-session-nginx-module-0.10
   aliases ngx_encrypted_session ngx_http_encrypted_session_module
-  modules encrypted-session-nginx-module-0.09
+  modules encrypted-session-nginx-module-0.10
 
-module encrypted-session-nginx-module-0.09
+module encrypted-session-nginx-module-0.10
   aliases ngx_encrypted_session
   section 18 201 name
   section 201 251 status
@@ -4488,36 +4567,36 @@ module form-input-nginx-module-0.12
   section 3175 3602 compatibility
   section 3602 5128 copyright & license
 
-dist headers-more-nginx-module-0.39
+dist headers-more-nginx-module-0.40
   aliases ngx_headers_more ngx_http_headers_more_filter_module
-  modules headers-more-nginx-module-0.39
+  modules headers-more-nginx-module-0.40
 
-module headers-more-nginx-module-0.39
+module headers-more-nginx-module-0.40
   aliases ngx_headers_more
   section 18 209 name
   section 209 372 version
   section 372 1398 synopsis
   section 1398 3011 description
-  section 3011 8669 directives
+  section 3011 8670 directives
   section 3033 5796 more_set_headers
-  section 5796 6675 more_clear_headers
-  section 6675 7709 more_set_input_headers
-  section 7709 8669 more_clear_input_headers
-  section 8669 9579 limitations
-  section 9579 10821 installation
-  section 10821 12353 compatibility
-  section 12353 12640 community
-  section 12374 12510 english mailing list
-  section 12510 12640 chinese mailing list
-  section 12640 12907 bugs and patches
-  section 12907 13060 source repository
-  section 13060 13222 changes
-  section 13222 14503 test suite
-  section 14503 14586 todo
-  section 14586 14742 getting involved
-  section 14742 15051 authors
-  section 15051 15530 copyright & license
-  section 15530 16318 see also
+  section 5796 6676 more_clear_headers
+  section 6676 7710 more_set_input_headers
+  section 7710 8670 more_clear_input_headers
+  section 8670 9580 limitations
+  section 9580 10822 installation
+  section 10822 12543 compatibility
+  section 12543 12830 community
+  section 12564 12700 english mailing list
+  section 12700 12830 chinese mailing list
+  section 12830 13097 bugs and patches
+  section 13097 13250 source repository
+  section 13250 13412 changes
+  section 13412 14693 test suite
+  section 14693 14776 todo
+  section 14776 14932 getting involved
+  section 14932 15241 authors
+  section 15241 15720 copyright & license
+  section 15720 16508 see also
 
 dist iconv-nginx-module-0.14
   aliases ngx_iconv ngx_http_iconv_module
@@ -4538,15 +4617,15 @@ module iconv-nginx-module-0.14
   section 4410 4561 changelog
   section 4561 4654 see also
 
-dist lua-cjson-2.1.0.17
+dist lua-cjson-2.1.0.20
   aliases cjson
-  modules lua-cjson-2.1.0.17
+  modules lua-cjson-2.1.0.20
 
-module lua-cjson-2.1.0.17
+module lua-cjson-2.1.0.20
   aliases cjson
   section 18 72 name
   section 72 680 description
-  section 680 5770 additions
+  section 680 5974 additions
   section 699 1115 encode_empty_table_as_object
   section 1115 1632 empty_array
   section 1632 2379 array_mt
@@ -4555,13 +4634,14 @@ module lua-cjson-2.1.0.17
   section 3235 3486 encode_escape_forward_slash
   section 3486 3984 encode_skip_unsupported_value_types
   section 3984 4481 encode_indent
-  section 4481 5413 decode_array_with_array_mt
-  section 5413 5770 decode_allow_comment
+  section 4481 4685 encode_sort_keys
+  section 4685 5617 decode_array_with_array_mt
+  section 5617 5974 decode_allow_comment
 
-dist luajit-2.1-20260415
-  modules luajit-2.1-20260415
+dist luajit-2.1-20261023
+  modules luajit-2.1-20261023
 
-module luajit-2.1-20260415
+module luajit-2.1-20261023
   section 18 95 name
   section 95 316 description
   section 316 8828 openresty extensions
@@ -4627,15 +4707,15 @@ module lua-redis-parser-0.13
   section 7070 8562 copyright & license
   section 8562 8905 see also
 
-dist lua-resty-core-0.1.34rc3
+dist lua-resty-core-0.1.35rc2
   aliases resty.core
-  modules .github.issue_template .github.pull_request_template lua-resty-core-0.1.34rc3 ngx.balancer ngx.base64 ngx.errlog ngx.ocsp ngx.pipe ngx.process ngx.proxyssl ngx.re ngx.req ngx.resp ngx.semaphore ngx.ssl ngx.ssl.clienthello ngx.ssl.proxysslcert ngx.ssl.proxysslverify ngx.ssl.session resty.core.time t.cert.ocsp.cfssl.readme
+  modules .github.issue_template .github.pull_request_template lua-resty-core-0.1.35rc2 ngx.balancer ngx.base64 ngx.errlog ngx.ocsp ngx.pipe ngx.process ngx.proxyssl ngx.re ngx.req ngx.resp ngx.semaphore ngx.ssl ngx.ssl.clienthello ngx.ssl.proxysslcert ngx.ssl.proxysslverify ngx.ssl.session resty.core.time t.cert.ocsp.cfssl.readme
 
 module .github.issue_template
 
 module .github.pull_request_template
 
-module lua-resty-core-0.1.34rc3
+module lua-resty-core-0.1.35rc2
   aliases resty.core
   section 18 125 name
   section 125 176 status
@@ -4886,41 +4966,42 @@ module ngx.ssl
   section 99 153 status
   section 153 2581 synopsis
   section 2581 3379 description
-  section 3379 23347 methods
+  section 3379 25829 methods
   section 3396 3691 clear_certs
-  section 3691 4527 cert_pem_to_der
-  section 4527 5092 set_der_cert
-  section 5092 5753 priv_key_pem_to_der
-  section 5753 6314 set_der_priv_key
-  section 6314 7119 server_name
-  section 7119 7437 server_port
-  section 7437 8988 raw_server_addr
-  section 8988 10457 export_keying_material
-  section 10457 11998 export_keying_material_early
-  section 11998 13581 raw_client_addr
-  section 13581 14072 get_tls1_version
-  section 14072 14683 get_tls1_version_str
-  section 14683 15248 parse_pem_cert
-  section 15248 15676 parse_pem_priv_key
-  section 15676 16189 parse_der_cert
-  section 16189 16565 parse_der_priv_key
-  section 16565 17260 set_cert
-  section 17260 17972 set_priv_key
-  section 17972 19006 verify_client
-  section 19006 19716 get_client_random
-  section 19716 20270 get_server_random
-  section 20270 20970 get_session_master_key
-  section 20970 21517 get_req_ssl_pointer
-  section 21517 22072 get_upstream_ssl_pointer
-  section 22072 22401 ssl_session_reused
-  section 22401 23347 get_req_shared_ssl_ciphers
-  section 23347 23634 community
-  section 23368 23504 english mailing list
-  section 23504 23634 chinese mailing list
-  section 23634 23885 bugs and patches
-  section 23885 23971 author
-  section 23971 25425 copyright and license
-  section 25425 25834 see also
+  section 3691 6173 compress_certs
+  section 6173 7009 cert_pem_to_der
+  section 7009 7574 set_der_cert
+  section 7574 8235 priv_key_pem_to_der
+  section 8235 8796 set_der_priv_key
+  section 8796 9601 server_name
+  section 9601 9919 server_port
+  section 9919 11470 raw_server_addr
+  section 11470 12939 export_keying_material
+  section 12939 14480 export_keying_material_early
+  section 14480 16063 raw_client_addr
+  section 16063 16554 get_tls1_version
+  section 16554 17165 get_tls1_version_str
+  section 17165 17730 parse_pem_cert
+  section 17730 18158 parse_pem_priv_key
+  section 18158 18671 parse_der_cert
+  section 18671 19047 parse_der_priv_key
+  section 19047 19742 set_cert
+  section 19742 20454 set_priv_key
+  section 20454 21488 verify_client
+  section 21488 22198 get_client_random
+  section 22198 22752 get_server_random
+  section 22752 23452 get_session_master_key
+  section 23452 23999 get_req_ssl_pointer
+  section 23999 24554 get_upstream_ssl_pointer
+  section 24554 24883 ssl_session_reused
+  section 24883 25829 get_req_shared_ssl_ciphers
+  section 25829 26116 community
+  section 25850 25986 english mailing list
+  section 25986 26116 chinese mailing list
+  section 26116 26367 bugs and patches
+  section 26367 26453 author
+  section 26453 27907 copyright and license
+  section 27907 28316 see also
 
 module ngx.ssl.clienthello
   section 18 146 name
@@ -5012,11 +5093,11 @@ module resty.core.time
 
 module t.cert.ocsp.cfssl.readme
 
-dist lua-resty-dns-0.23
+dist lua-resty-dns-0.24
   aliases resty.dns
-  modules lua-resty-dns-0.23
+  modules lua-resty-dns-0.24
 
-module lua-resty-dns-0.23
+module lua-resty-dns-0.24
   aliases resty.dns
   section 18 108 name
   section 108 170 status
@@ -5209,11 +5290,11 @@ module lua-resty-lrucache-0.15
   section 9853 11349 copyright and license
   section 11349 11680 see also
 
-dist lua-resty-memcached-0.17
+dist lua-resty-memcached-0.18
   aliases resty.memcached
-  modules lua-resty-memcached-0.17
+  modules lua-resty-memcached-0.18
 
-module lua-resty-memcached-0.17
+module lua-resty-memcached-0.18
   aliases resty.memcached
   section 18 125 name
   section 125 187 status
@@ -5255,13 +5336,13 @@ module lua-resty-memcached-0.17
   section 17315 18809 copyright and license
   section 18809 19204 see also
 
-dist lua-resty-mysql-0.30
+dist lua-resty-mysql-0.31
   aliases resty.mysql
-  modules .github.issue_template lua-resty-mysql-0.30
+  modules .github.issue_template lua-resty-mysql-0.31
 
 module .github.issue_template
 
-module lua-resty-mysql-0.30
+module lua-resty-mysql-0.31
   aliases resty.mysql
   section 18 113 name
   section 113 175 status
@@ -5295,9 +5376,9 @@ module lua-resty-mysql-0.30
   section 22770 24264 copyright and license
   section 24264 24752 see also
 
-dist lua-resty-openssl-1.7.1
+dist lua-resty-openssl-1.9.0
   aliases resty.openssl
-  modules .chglog.changelog.tpl changelog lua-resty-openssl-1.7.1
+  modules .chglog.changelog.tpl changelog lua-resty-openssl-1.9.0
 
 module .chglog.changelog.tpl
   section 76 429 [unreleased]
@@ -5307,461 +5388,471 @@ module .chglog.changelog.tpl
   section 875 1280 {{ .title }}
 
 module changelog
-  section 56 38035 [unreleased]
-  section 142 431 features
-  section 431 682 features
-  section 682 931 bug fixes
-  section 931 1202 bug fixes
-  section 1202 1600 bug fixes
-  section 1600 1879 bug fixes
-  section 1879 2303 bug fixes
-  section 2303 2581 features
-  section 2581 3018 bug fixes
-  section 3018 3406 features
-  section 3406 5675 bug fixes
-  section 5675 5868 bug fixes
-  section 5868 6276 features
-  section 6276 6921 bug fixes
-  section 6921 7269 features
-  section 7269 7534 bug fixes
-  section 7534 7727 bug fixes
-  section 7727 8384 features
-  section 8384 8804 performance improvements
-  section 8804 9254 features
-  section 9254 9570 bug fixes
-  section 9570 9913 bug fixes
-  section 9913 10280 code refactoring
-  section 10280 10530 features
-  section 10530 10953 bug fixes
-  section 10953 11287 bug fixes
-  section 11287 11533 bug fixes
-  section 11533 11803 bug fixes
-  section 11803 12381 features
-  section 12381 12705 bug fixes
-  section 12705 13041 features
-  section 13041 13410 bug fixes
-  section 13410 13760 bug fixes
-  section 13760 14209 features
-  section 14209 14617 bug fixes
-  section 14617 14954 features
-  section 14954 15290 bug fixes
-  section 15290 15622 bug fixes
-  section 15622 15927 bug fixes
-  section 15927 16466 features
-  section 16466 16740 performance improvements
-  section 16740 16992 features
-  section 16992 17275 bug fixes
-  section 17275 17652 bug fixes
-  section 17652 18100 features
-  section 18100 18380 features
-  section 18380 18913 bug fixes
-  section 18913 19341 features
-  section 19341 20040 bug fixes
-  section 20040 20303 features
-  section 20303 20514 bug fixes
-  section 20514 20769 features
-  section 20769 21015 bug fixes
-  section 21015 21259 bug fixes
-  section 21259 21465 bug fixes
-  section 21465 21733 features
-  section 21733 22524 bug fixes
-  section 22524 23838 features
-  section 23838 24246 bug fixes
-  section 24246 24562 bug fixes
-  section 24562 24955 bug fixes
-  section 24955 25240 features
-  section 25240 25523 bug fixes
-  section 25523 25959 bug fixes
-  section 25959 26657 bug fixes
-  section 26657 27391 features
-  section 27391 28009 bug fixes
-  section 28009 28364 bug fixes
-  section 28364 29283 features
-  section 29283 29972 bug fixes
-  section 29972 30395 features
-  section 30395 30790 bug fixes
-  section 30790 31523 features
-  section 31523 31773 features
-  section 31773 32483 bug fixes
-  section 32483 32762 features
-  section 32762 33025 bug fixes
-  section 33025 33464 features
-  section 33464 34738 bug fixes
-  section 34738 35649 features
-  section 35649 35841 bug fixes
-  section 35841 37227 features
-  section 37227 37480 bug fixes
-  section 37480 38035 features
-  section 38035 55256 [0.6.0-rc.0] - 2020-03-02
-  section 38070 38477 features
-  section 38477 38923 bug fixes
-  section 38923 39170 features
-  section 39170 39369 bug fixes
-  section 39369 39637 features
-  section 39637 39833 bug fixes
-  section 39833 40248 features
-  section 40248 41288 bug fixes
-  section 41288 43231 features
-  section 43231 43500 bug fixes
-  section 43500 43761 bug fixes
-  section 43761 45008 bug fixes
-  section 45008 45207 bug fixes
-  section 45207 45490 features
-  section 45490 45848 bug fixes
-  section 45848 46922 features
-  section 46922 47267 bug fixes
-  section 47267 47667 features
-  section 47667 47930 bug fixes
-  section 47930 48607 bug fixes
-  section 48607 55256 features
+  section 56 39303 [unreleased]
+  section 142 646 bug fixes
+  section 646 904 features
+  section 904 1177 bug fixes
+  section 1177 1410 features
+  section 1410 1699 features
+  section 1699 1950 features
+  section 1950 2199 bug fixes
+  section 2199 2470 bug fixes
+  section 2470 2868 bug fixes
+  section 2868 3147 bug fixes
+  section 3147 3571 bug fixes
+  section 3571 3849 features
+  section 3849 4286 bug fixes
+  section 4286 4674 features
+  section 4674 6943 bug fixes
+  section 6943 7136 bug fixes
+  section 7136 7544 features
+  section 7544 8189 bug fixes
+  section 8189 8537 features
+  section 8537 8802 bug fixes
+  section 8802 8995 bug fixes
+  section 8995 9652 features
+  section 9652 10072 performance improvements
+  section 10072 10522 features
+  section 10522 10838 bug fixes
+  section 10838 11181 bug fixes
+  section 11181 11548 code refactoring
+  section 11548 11798 features
+  section 11798 12221 bug fixes
+  section 12221 12555 bug fixes
+  section 12555 12801 bug fixes
+  section 12801 13071 bug fixes
+  section 13071 13649 features
+  section 13649 13973 bug fixes
+  section 13973 14309 features
+  section 14309 14678 bug fixes
+  section 14678 15028 bug fixes
+  section 15028 15477 features
+  section 15477 15885 bug fixes
+  section 15885 16222 features
+  section 16222 16558 bug fixes
+  section 16558 16890 bug fixes
+  section 16890 17195 bug fixes
+  section 17195 17734 features
+  section 17734 18008 performance improvements
+  section 18008 18260 features
+  section 18260 18543 bug fixes
+  section 18543 18920 bug fixes
+  section 18920 19368 features
+  section 19368 19648 features
+  section 19648 20181 bug fixes
+  section 20181 20609 features
+  section 20609 21308 bug fixes
+  section 21308 21571 features
+  section 21571 21782 bug fixes
+  section 21782 22037 features
+  section 22037 22283 bug fixes
+  section 22283 22527 bug fixes
+  section 22527 22733 bug fixes
+  section 22733 23001 features
+  section 23001 23792 bug fixes
+  section 23792 25106 features
+  section 25106 25514 bug fixes
+  section 25514 25830 bug fixes
+  section 25830 26223 bug fixes
+  section 26223 26508 features
+  section 26508 26791 bug fixes
+  section 26791 27227 bug fixes
+  section 27227 27925 bug fixes
+  section 27925 28659 features
+  section 28659 29277 bug fixes
+  section 29277 29632 bug fixes
+  section 29632 30551 features
+  section 30551 31240 bug fixes
+  section 31240 31663 features
+  section 31663 32058 bug fixes
+  section 32058 32791 features
+  section 32791 33041 features
+  section 33041 33751 bug fixes
+  section 33751 34030 features
+  section 34030 34293 bug fixes
+  section 34293 34732 features
+  section 34732 36006 bug fixes
+  section 36006 36917 features
+  section 36917 37109 bug fixes
+  section 37109 38495 features
+  section 38495 38748 bug fixes
+  section 38748 39303 features
+  section 39303 56678 [0.6.0-rc.0] - 2020-03-02
+  section 39338 39745 features
+  section 39745 40191 bug fixes
+  section 40191 40438 features
+  section 40438 40637 bug fixes
+  section 40637 40905 features
+  section 40905 41101 bug fixes
+  section 41101 41516 features
+  section 41516 42556 bug fixes
+  section 42556 44499 features
+  section 44499 44768 bug fixes
+  section 44768 45029 bug fixes
+  section 45029 46276 bug fixes
+  section 46276 46475 bug fixes
+  section 46475 46758 features
+  section 46758 47116 bug fixes
+  section 47116 48190 features
+  section 48190 48535 bug fixes
+  section 48535 48935 features
+  section 48935 49198 bug fixes
+  section 49198 49875 bug fixes
+  section 49875 56678 features
 
-module lua-resty-openssl-1.7.1
+module lua-resty-openssl-1.9.0
   aliases resty.openssl
-  section 18 544 lua-resty-openssl
-  section 544 684 description
-  section 684 713 status
-  section 713 125881 synopsis
-  section 1470 6914 resty.openssl
-  section 1578 1970 openssl.load_library
-  section 1970 3140 openssl.load_modules
-  section 3140 3488 openssl.luaossl_compat
-  section 3488 3626 openssl.get_fips_mode
-  section 3626 4975 openssl.set_fips_mode
-  section 4975 5153 openssl.get_fips_version_text
-  section 5153 5448 openssl.set_default_properties
-  section 5448 5679 openssl.list_cipher_algorithms
-  section 5679 5910 openssl.list_digest_algorithms
-  section 5910 6132 openssl.list_mac_algorithms
-  section 6132 6354 openssl.list_kdf_algorithms
-  section 6354 6914 openssl.list_ssl_ciphers
-  section 6914 8673 resty.openssl.ctx
-  section 7597 8544 ctx.new
-  section 8544 8673 ctx.free
-  section 8673 10455 resty.openssl.err
-  section 8740 9841 err.format_error
-  section 9841 9954 err.get_last_error_code
-  section 9954 10206 err.get_lib_error_string
-  section 10206 10455 err.get_reason_error_string
-  section 10455 12068 resty.openssl.version
-  section 10524 10577 version_num
-  section 10577 10629 version_text
-  section 10629 11226 version.version
-  section 11226 11877 version.info
-  section 11877 11971 version.openssl_3x
-  section 11971 12068 version.openssl_111
-  section 12068 14169 resty.openssl.provider
-  section 12186 12762 provider.load
-  section 12762 12916 provider.istype
-  section 12916 13053 provider.is_available
-  section 13053 13243 provider.set_default_search_path
-  section 13243 13379 provider:unload
-  section 13379 13595 provider:self_test
-  section 13595 14169 provider:get_params
-  section 14169 21144 resty.openssl.pkey
-  section 14870 19250 pkey.new
-  section 14889 17187 load existing key
-  section 17187 18602 key generation
-  section 18602 19250 key composition
-  section 19250 19394 pkey.istype
-  section 19394 20976 pkey.paramgen
-  section 20976 21144 pkey:get_provider_name
-  section 21144 36145 pkey:gettable_params, pkey:settable_params, pkey:get_param, pkey:set_params
-  section 21339 21488 pkey:get_parameters
-  section 21488 23578 pkey:set_parameters
-  section 23578 23754 pkey:is_private
-  section 23754 24307 pkey:get_key_type
-  section 24307 24653 pkey:get_size
-  section 24653 25178 pkey:get_default_digest_type
-  section 25178 28287 pkey:sign
-  section 28287 31209 pkey:verify
-  section 31209 31608 pkey:encrypt
-  section 31608 32386 pkey:decrypt
-  section 32386 33270 pkey:sign_raw
-  section 33270 34180 pkey:verify_raw
-  section 34180 34942 pkey:verify_recover
-  section 34942 35295 pkey:derive
-  section 35295 35985 pkey:tostring
-  section 35985 36145 pkey:to_pem
-  section 36145 45031 resty.openssl.bn
-  section 36294 37284 bn.new
-  section 37284 37405 bn.dup
-  section 37405 37543 bn.istype
-  section 37543 37784 bn.set
-  section 37784 38346 bn.from_binary, bn:to_binary
-  section 38346 38800 bn.from_mpi, bn:to_mpi
-  section 38800 39271 bn.from_hex, bn:to_hex
-  section 39271 39684 bn.from_dec, bn:to_dec
-  section 39684 40135 bn:to_number
-  section 40135 40506 bn.generate_prime
-  section 40506 41134 bn:__metamethods
-  section 41134 42097 bn:add, bn:sub, bn:mul, bn:div, bn:exp, bn:mod, bn:gcd
-  section 42097 42249 bn:sqr
-  section 42249 43237 bn:mod_add, bn:mod_sub, bn:mod_mul, bn:mod_exp
-  section 43237 43367 bn:mod_sqr
-  section 43367 43574 bn:lshift, bn:rshift
-  section 43574 43845 bn:is_zero, bn:is_one, bn:is_odd, bn:is_word
-  section 43845 45031 bn:is_prime
-  section 45031 46406 resty.openssl.cipher
-  section 45126 45568 cipher.new
-  section 45568 45718 cipher.istype
-  section 45718 46232 cipher.set_buffer_size
-  section 46232 46406 cipher:get_provider_name
-  section 46406 52691 cipher:gettable_params, cipher:settable_params, cipher:get_param, cipher:set_params
-  section 46609 47341 cipher:encrypt
-  section 47341 48224 cipher:decrypt
-  section 48224 48892 cipher:init
-  section 48892 49232 cipher:update
-  section 49232 49403 cipher:update_aead_aad
-  section 49403 49736 cipher:get_aead_tag
-  section 49736 49929 cipher:set_aead_tag
-  section 49929 51681 cipher:final
-  section 51681 52691 cipher:derive
-  section 52691 53738 resty.openssl.digest
-  section 52778 53414 digest.new
-  section 53414 53564 digest.istype
-  section 53564 53738 digest:get_provider_name
-  section 53738 54992 digest:gettable_params, digest:settable_params, digest:get_param, digest:set_params
-  section 53941 54066 digest:update
-  section 54066 54662 digest:final
-  section 54662 54992 digest:reset
-  section 54992 56713 resty.openssl.hmac
-  section 55193 55544 hmac.new
-  section 55544 55688 hmac.istype
-  section 55688 55807 hmac:update
-  section 55807 56403 hmac:final
-  section 56403 56713 hmac:reset
-  section 56713 57938 resty.openssl.mac
-  section 56807 57632 mac.new
-  section 57632 57773 mac.istype
-  section 57773 57938 mac:get_provider_name
-  section 57938 59162 mac:gettable_params, mac:settable_params, mac:get_param, mac:set_params
-  section 58129 58245 mac:update
-  section 58245 58859 mac:final
-  section 58859 59162 mac:reset
-  section 59162 62968 resty.openssl.kdf
-  section 59248 62177 kdf.derive (legacy)
-  section 62177 62615 kdf.new
-  section 62615 62803 kdf.istype
-  section 62803 62968 kdf:get_provider_name
-  section 62968 65004 kdf:gettable_params, kdf:settable_params, kdf:get_param, kdf:set_params
-  section 63206 64802 kdf:derive
-  section 64802 65004 kdf:reset
-  section 65004 65618 resty.openssl.objects
-  section 65070 65341 objects.obj2table
-  section 65341 65501 objects.nid2table
-  section 65501 65618 objects.txt2nid
-  section 65618 67851 resty.openssl.pkcs12
-  section 65692 67343 pkcs12.encode
-  section 67343 67851 pkcs12.decode
-  section 67851 68317 resty.openssl.rand
-  section 67932 68317 rand.bytes
-  section 68317 78554 resty.openssl.x509
-  section 68393 68841 x509.new
-  section 68841 68971 x509.dup
-  section 68971 69115 x509.istype
-  section 69115 69685 x509:digest
-  section 69685 70271 x509:pubkey_digest
-  section 70271 70607 x509:check_private_key
-  section 70607 74085 x509:get_\, x509:set_\
-  section 74085 74244 x509:get_lifetime
-  section 74244 74406 x509:set_lifetime
-  section 74406 74848 x509:get_signature_name, x509:get_signature_nid, x509:get_signature_digest_name
-  section 74848 75531 x509:get_extension
-  section 75531 75969 x509:add_extension
-  section 75969 76549 x509:set_extension
-  section 76549 76742 x509:get_extension_critical
-  section 76742 76940 x509:set_extension_critical
-  section 76940 77248 x509:get_ocsp_url
-  section 77248 77551 x509:get_crl_url
-  section 77551 77934 x509:sign
-  section 77934 78194 x509:verify
-  section 78194 78442 x509:tostring
-  section 78442 78554 x509:to_pem
-  section 78554 84744 resty.openssl.x509.csr
-  section 78791 79241 csr.new
-  section 79241 79382 csr.istype
-  section 79382 79715 csr:check_private_key
-  section 79715 81626 csr:get_\, csr:set_\
-  section 81626 81778 csr:set_subject_alt
-  section 81778 82221 csr:get_signature_name, csr:get_signature_nid, csr:get_signature_digest_name
-  section 82221 82652 csr:get_extension
-  section 82652 82808 csr:get_extensions
-  section 82808 82999 csr:add_extension
-  section 82999 83381 csr:set_extension
-  section 83381 83564 csr:get_extension_critical
-  section 83564 83752 csr:set_extension_critical
-  section 83752 84141 csr:sign
-  section 84141 84391 csr:verify
-  section 84391 84645 csr:tostring
-  section 84645 84744 csr:to_pem
-  section 84744 91862 resty.openssl.x509.crl
-  section 84843 85287 crl.new
-  section 85287 85416 crl.dup
-  section 85416 85557 crl.istype
-  section 85557 87341 crl:get_\, crl:set_\
-  section 87341 87768 crl:get_signature_name, crl:get_signature_nid, crl:get_signature_digest_name
-  section 87768 88285 crl:get_by_serial
-  section 88285 88647 crl:get_extension
-  section 88647 88838 crl:add_extension
-  section 88838 89407 crl:set_extension
-  section 89407 89590 crl:get_extension_critical
-  section 89590 89778 crl:set_extension_critical
-  section 89778 89915 crl:add_revoked
-  section 89915 90288 crl:sign
-  section 90288 90538 crl:verify
-  section 90538 90776 crl:tostring
-  section 90776 90875 crl:text
-  section 90875 90977 crl:to_pem
-  section 90977 91862 crl:__metamethods
-  section 91862 94989 resty.openssl.x509.name
-  section 91936 92031 name.new
-  section 92031 92166 name.dup
-  section 92166 92310 name.istype
-  section 92310 92915 name:add
-  section 92915 93749 name:find
-  section 93749 94099 name:tostring
-  section 94099 94989 name:__metamethods
-  section 94989 96840 resty.openssl.x509.altname
-  section 95097 95204 altname.new
-  section 95204 95444 altname.dup
-  section 95444 95601 altname.istype
-  section 95601 95945 altname:add
-  section 95945 96318 altname:tostring
-  section 96318 96840 altname:__metamethods
-  section 96840 102623 resty.openssl.x509.extension
-  section 97042 99543 extension.new
-  section 99543 99700 extension.dup
-  section 99700 100188 extension.from_der
-  section 100188 100492 extension:to_der
-  section 100492 100895 extension.from_data
-  section 100895 101169 extension.to_data
-  section 101169 101328 extension.istype
-  section 101328 101506 extension:get_extension_critical
-  section 101506 101656 extension:set_extension_critical
-  section 101656 101878 extension:get_object
-  section 101878 102517 extension:text
-  section 102517 102623 extension:tostring
-  section 102623 104074 resty.openssl.x509.extension.dist_points
-  section 102744 102855 dist_points.new
-  section 102855 103103 dist_points.dup
-  section 103103 103268 dist_points.istype
-  section 103268 104074 dist_points:__metamethods
-  section 104074 105819 resty.openssl.x509.extension.info_access
-  section 104237 104349 info_access.new
-  section 104349 104599 info_access.dup
-  section 104599 104764 info_access.istype
-  section 104764 104942 info_access:add
-  section 104942 105819 info_access:__metamethods
-  section 105819 106989 resty.openssl.x509.extensions
-  section 105909 106017 extensions.new
-  section 106017 106265 extensions.dup
-  section 106265 106427 extensions.istype
-  section 106427 106602 extensions:add
-  section 106602 106989 extensions:__metamethods
-  section 106989 108106 resty.openssl.x509.chain
-  section 107064 107157 chain.new
-  section 107157 107432 chain.dup
-  section 107432 107579 chain.istype
-  section 107579 107739 chain:add
-  section 107739 108106 chain:__metamethods
-  section 108106 114672 resty.openssl.x509.store
-  section 108206 108445 store.new
-  section 108445 108592 store.istype
-  section 108592 109057 store:use_default
-  section 109057 109469 store:add
-  section 109469 109746 store:load_file
-  section 109746 110220 store:load_directory
-  section 110220 110831 store:set_purpose
-  section 110831 110928 store:set_depth
-  section 110928 112871 store:set_flags
-  section 112871 114002 store:verify
-  section 114002 114672 store:check_revocation
-  section 114672 115143 resty.openssl.x509.revoked
-  section 114750 114990 revoked.new
-  section 114990 115143 revoked.istype
-  section 115143 123035 resty.openssl.ssl
-  section 115432 115568 ssl.from_request
-  section 115568 115754 ssl.from_socket
-  section 115754 116087 ssl:get_peer_certificate
-  section 116087 116438 ssl:get_peer_cert_chain
-  section 116438 116901 ssl:set_ciphersuites, ssl:set_cipher_list
-  section 116901 117036 ssl:get_ciphers
-  section 117036 117222 ssl:get_cipher_name
-  section 117222 117356 ssl:set_timeout
-  section 117356 117484 ssl:get_timeout
-  section 117484 118038 ssl:set_verify
-  section 118038 118507 ssl:add_client_ca
-  section 118507 121425 ssl:set_options
-  section 121425 121755 ssl:get_options
-  section 121755 122398 ssl:clear_options
-  section 122398 123035 ssl:set_protocols
-  section 123035 123875 resty.openssl.ssl_ctx
-  section 123329 123476 ssl_ctx.from_request
-  section 123476 123674 ssl_ctx.from_socket
-  section 123674 123875 ssl_ctx:set_alpns
-  section 123875 124320 resty.openssl.crypto
-  section 123960 124320 crypto.memcmp
-  section 124320 125881 functions for stack-like objects
-  section 124365 125029 metamethods
-  section 125029 125424 each
-  section 125424 125570 all
-  section 125570 125719 count
-  section 125719 125881 index
-  section 125881 288230 general rules on garbage collection
-  section 284607 288230 generic evp parameter getter/setter
-  section 285337 285560 gettable_params
-  section 285560 286571 settable_params
-  section 286571 287718 get_param
-  section 287718 288230 set_params
-  section 288230 288721 code generation
-  section 288721 289562 compatibility
-  section 289562 289777 credits
-  section 289777 291231 copyright and license
-  section 291231 292029 see also
+  section 18 554 lua-resty-openssl
+  section 554 706 description
+  section 706 735 status
+  section 735 129614 synopsis
+  section 1477 7014 resty.openssl
+  section 1585 1970 openssl.load_library
+  section 1970 3148 openssl.load_modules
+  section 3148 3499 openssl.luaossl_compat
+  section 3499 3637 openssl.get_fips_mode
+  section 3637 5000 openssl.set_fips_mode
+  section 5000 5182 openssl.get_fips_version_text
+  section 5182 5477 openssl.set_default_properties
+  section 5477 5708 openssl.list_cipher_algorithms
+  section 5708 5939 openssl.list_digest_algorithms
+  section 5939 6161 openssl.list_mac_algorithms
+  section 6161 6383 openssl.list_kdf_algorithms
+  section 6383 7014 openssl.list_ssl_ciphers
+  section 7014 8768 resty.openssl.ctx
+  section 7692 8639 ctx.new
+  section 8639 8768 ctx.free
+  section 8768 10560 resty.openssl.err
+  section 8835 9946 err.format_error
+  section 9946 10059 err.get_last_error_code
+  section 10059 10311 err.get_lib_error_string
+  section 10311 10560 err.get_reason_error_string
+  section 10560 12696 resty.openssl.version
+  section 10629 10682 version_num
+  section 10682 10734 version_text
+  section 10734 11331 version.version
+  section 11331 12163 version.info
+  section 12163 12257 version.openssl_3x
+  section 12257 12351 version.openssl_4x
+  section 12351 12599 version.openssl_3_up
+  section 12599 12696 version.openssl_111
+  section 12696 14768 resty.openssl.provider
+  section 12815 13390 provider.load
+  section 13390 13544 provider.istype
+  section 13544 13681 provider.is_available
+  section 13681 13871 provider.set_default_search_path
+  section 13871 14007 provider:unload
+  section 14007 14223 provider:self_test
+  section 14223 14768 provider:get_params
+  section 14768 22567 resty.openssl.pkey
+  section 15828 20668 pkey.new
+  section 15847 18139 load existing key
+  section 18139 20020 key generation
+  section 20020 20668 key composition
+  section 20668 20812 pkey.istype
+  section 20812 22393 pkey.paramgen
+  section 22393 22567 pkey:get_provider_name
+  section 22567 39541 pkey:gettable_params, pkey:settable_params, pkey:get_param, pkey:set_params
+  section 22762 23213 pkey:get_parameters
+  section 23213 25536 pkey:set_parameters
+  section 25536 25712 pkey:is_private
+  section 25712 26619 pkey:get_key_type
+  section 26619 26965 pkey:get_size
+  section 26965 27490 pkey:get_default_digest_type
+  section 27490 30602 pkey:sign
+  section 30602 33527 pkey:verify
+  section 33527 33927 pkey:encrypt
+  section 33927 34706 pkey:decrypt
+  section 34706 35591 pkey:sign_raw
+  section 35591 36520 pkey:verify_raw
+  section 36520 37285 pkey:verify_recover
+  section 37285 37638 pkey:derive
+  section 37638 38221 pkey:encapsulate
+  section 38221 38687 pkey:decapsulate
+  section 38687 39381 pkey:tostring
+  section 39381 39541 pkey:to_pem
+  section 39541 48430 resty.openssl.bn
+  section 39690 40680 bn.new
+  section 40680 40801 bn.dup
+  section 40801 40939 bn.istype
+  section 40939 41180 bn.set
+  section 41180 41742 bn.from_binary, bn:to_binary
+  section 41742 42196 bn.from_mpi, bn:to_mpi
+  section 42196 42667 bn.from_hex, bn:to_hex
+  section 42667 43080 bn.from_dec, bn:to_dec
+  section 43080 43531 bn:to_number
+  section 43531 43902 bn.generate_prime
+  section 43902 44533 bn:__metamethods
+  section 44533 45496 bn:add, bn:sub, bn:mul, bn:div, bn:exp, bn:mod, bn:gcd
+  section 45496 45648 bn:sqr
+  section 45648 46636 bn:mod_add, bn:mod_sub, bn:mod_mul, bn:mod_exp
+  section 46636 46766 bn:mod_sqr
+  section 46766 46973 bn:lshift, bn:rshift
+  section 46973 47244 bn:is_zero, bn:is_one, bn:is_odd, bn:is_word
+  section 47244 48430 bn:is_prime
+  section 48430 49822 resty.openssl.cipher
+  section 48525 48969 cipher.new
+  section 48969 49119 cipher.istype
+  section 49119 49642 cipher.set_buffer_size
+  section 49642 49822 cipher:get_provider_name
+  section 49822 56118 cipher:gettable_params, cipher:settable_params, cipher:get_param, cipher:set_params
+  section 50025 50758 cipher:encrypt
+  section 50758 51644 cipher:decrypt
+  section 51644 52312 cipher:init
+  section 52312 52652 cipher:update
+  section 52652 52823 cipher:update_aead_aad
+  section 52823 53156 cipher:get_aead_tag
+  section 53156 53349 cipher:set_aead_tag
+  section 53349 55103 cipher:final
+  section 55103 56118 cipher:derive
+  section 56118 57175 resty.openssl.digest
+  section 56205 56845 digest.new
+  section 56845 56995 digest.istype
+  section 56995 57175 digest:get_provider_name
+  section 57175 58441 digest:gettable_params, digest:settable_params, digest:get_param, digest:set_params
+  section 57378 57503 digest:update
+  section 57503 58099 digest:final
+  section 58099 58441 digest:reset
+  section 58441 60168 resty.openssl.hmac
+  section 58636 58986 hmac.new
+  section 58986 59130 hmac.istype
+  section 59130 59249 hmac:update
+  section 59249 59845 hmac:final
+  section 59845 60168 hmac:reset
+  section 60168 61400 resty.openssl.mac
+  section 60262 61088 mac.new
+  section 61088 61229 mac.istype
+  section 61229 61400 mac:get_provider_name
+  section 61400 62636 mac:gettable_params, mac:settable_params, mac:get_param, mac:set_params
+  section 61591 61707 mac:update
+  section 61707 62321 mac:final
+  section 62321 62636 mac:reset
+  section 62636 66458 resty.openssl.kdf
+  section 62722 65648 kdf.derive (legacy)
+  section 65648 66093 kdf.new
+  section 66093 66287 kdf.istype
+  section 66287 66458 kdf:get_provider_name
+  section 66458 68524 kdf:gettable_params, kdf:settable_params, kdf:get_param, kdf:set_params
+  section 66702 68310 kdf:derive
+  section 68310 68524 kdf:reset
+  section 68524 69138 resty.openssl.objects
+  section 68590 68861 objects.obj2table
+  section 68861 69021 objects.nid2table
+  section 69021 69138 objects.txt2nid
+  section 69138 71391 resty.openssl.pkcs12
+  section 69212 70872 pkcs12.encode
+  section 70872 71391 pkcs12.decode
+  section 71391 71857 resty.openssl.rand
+  section 71472 71857 rand.bytes
+  section 71857 82135 resty.openssl.x509
+  section 71933 72383 x509.new
+  section 72383 72513 x509.dup
+  section 72513 72657 x509.istype
+  section 72657 73228 x509:digest
+  section 73228 73815 x509:pubkey_digest
+  section 73815 74163 x509:check_private_key
+  section 74163 77649 x509:get_\, x509:set_\
+  section 77649 77808 x509:get_lifetime
+  section 77808 77970 x509:set_lifetime
+  section 77970 78412 x509:get_signature_name, x509:get_signature_nid, x509:get_signature_digest_name
+  section 78412 79096 x509:get_extension
+  section 79096 79534 x509:add_extension
+  section 79534 80114 x509:set_extension
+  section 80114 80307 x509:get_extension_critical
+  section 80307 80505 x509:set_extension_critical
+  section 80505 80813 x509:get_ocsp_url
+  section 80813 81116 x509:get_crl_url
+  section 81116 81510 x509:sign
+  section 81510 81775 x509:verify
+  section 81775 82023 x509:tostring
+  section 82023 82135 x509:to_pem
+  section 82135 88361 resty.openssl.x509.csr
+  section 82372 82824 csr.new
+  section 82824 82965 csr.istype
+  section 82965 83310 csr:check_private_key
+  section 83310 85226 csr:get_\, csr:set_\
+  section 85226 85378 csr:set_subject_alt
+  section 85378 85821 csr:get_signature_name, csr:get_signature_nid, csr:get_signature_digest_name
+  section 85821 86253 csr:get_extension
+  section 86253 86409 csr:get_extensions
+  section 86409 86600 csr:add_extension
+  section 86600 86982 csr:set_extension
+  section 86982 87165 csr:get_extension_critical
+  section 87165 87353 csr:set_extension_critical
+  section 87353 87753 csr:sign
+  section 87753 88008 csr:verify
+  section 88008 88262 csr:tostring
+  section 88262 88361 csr:to_pem
+  section 88361 95501 resty.openssl.x509.crl
+  section 88460 88906 crl.new
+  section 88906 89035 crl.dup
+  section 89035 89176 crl.istype
+  section 89176 90965 crl:get_\, crl:set_\
+  section 90965 91392 crl:get_signature_name, crl:get_signature_nid, crl:get_signature_digest_name
+  section 91392 91909 crl:get_by_serial
+  section 91909 92272 crl:get_extension
+  section 92272 92463 crl:add_extension
+  section 92463 93032 crl:set_extension
+  section 93032 93215 crl:get_extension_critical
+  section 93215 93403 crl:set_extension_critical
+  section 93403 93540 crl:add_revoked
+  section 93540 93924 crl:sign
+  section 93924 94179 crl:verify
+  section 94179 94417 crl:tostring
+  section 94417 94516 crl:text
+  section 94516 94618 crl:to_pem
+  section 94618 95501 crl:__metamethods
+  section 95501 98626 resty.openssl.x509.name
+  section 95575 95670 name.new
+  section 95670 95805 name.dup
+  section 95805 95949 name.istype
+  section 95949 96554 name:add
+  section 96554 97388 name:find
+  section 97388 97738 name:tostring
+  section 97738 98626 name:__metamethods
+  section 98626 100475 resty.openssl.x509.altname
+  section 98734 98841 altname.new
+  section 98841 99081 altname.dup
+  section 99081 99238 altname.istype
+  section 99238 99582 altname:add
+  section 99582 99955 altname:tostring
+  section 99955 100475 altname:__metamethods
+  section 100475 106273 resty.openssl.x509.extension
+  section 100677 103193 extension.new
+  section 103193 103350 extension.dup
+  section 103350 103838 extension.from_der
+  section 103838 104142 extension:to_der
+  section 104142 104545 extension.from_data
+  section 104545 104819 extension.to_data
+  section 104819 104978 extension.istype
+  section 104978 105156 extension:get_extension_critical
+  section 105156 105306 extension:set_extension_critical
+  section 105306 105528 extension:get_object
+  section 105528 106167 extension:text
+  section 106167 106273 extension:tostring
+  section 106273 107721 resty.openssl.x509.extension.dist_points
+  section 106394 106505 dist_points.new
+  section 106505 106753 dist_points.dup
+  section 106753 106918 dist_points.istype
+  section 106918 107721 dist_points:__metamethods
+  section 107721 109463 resty.openssl.x509.extension.info_access
+  section 107884 107996 info_access.new
+  section 107996 108246 info_access.dup
+  section 108246 108411 info_access.istype
+  section 108411 108589 info_access:add
+  section 108589 109463 info_access:__metamethods
+  section 109463 110631 resty.openssl.x509.extensions
+  section 109553 109661 extensions.new
+  section 109661 109909 extensions.dup
+  section 109909 110071 extensions.istype
+  section 110071 110246 extensions:add
+  section 110246 110631 extensions:__metamethods
+  section 110631 111746 resty.openssl.x509.chain
+  section 110706 110799 chain.new
+  section 110799 111074 chain.dup
+  section 111074 111221 chain.istype
+  section 111221 111381 chain:add
+  section 111381 111746 chain:__metamethods
+  section 111746 118334 resty.openssl.x509.store
+  section 111846 112087 store.new
+  section 112087 112234 store.istype
+  section 112234 112701 store:use_default
+  section 112701 113112 store:add
+  section 113112 113391 store:load_file
+  section 113391 113867 store:load_directory
+  section 113867 114483 store:set_purpose
+  section 114483 114580 store:set_depth
+  section 114580 116523 store:set_flags
+  section 116523 117659 store:verify
+  section 117659 118334 store:check_revocation
+  section 118334 118805 resty.openssl.x509.revoked
+  section 118412 118652 revoked.new
+  section 118652 118805 revoked.istype
+  section 118805 126767 resty.openssl.ssl
+  section 119096 119232 ssl.from_request
+  section 119232 119418 ssl.from_socket
+  section 119418 119751 ssl:get_peer_certificate
+  section 119751 120102 ssl:get_peer_cert_chain
+  section 120102 120565 ssl:set_ciphersuites, ssl:set_cipher_list
+  section 120565 120700 ssl:get_ciphers
+  section 120700 120886 ssl:get_cipher_name
+  section 120886 121020 ssl:set_timeout
+  section 121020 121148 ssl:get_timeout
+  section 121148 121702 ssl:set_verify
+  section 121702 122171 ssl:add_client_ca
+  section 122171 125088 ssl:set_options
+  section 125088 125418 ssl:get_options
+  section 125418 126060 ssl:clear_options
+  section 126060 126767 ssl:set_protocols
+  section 126767 127609 resty.openssl.ssl_ctx
+  section 127063 127210 ssl_ctx.from_request
+  section 127210 127408 ssl_ctx.from_socket
+  section 127408 127609 ssl_ctx:set_alpns
+  section 127609 128054 resty.openssl.crypto
+  section 127694 128054 crypto.memcmp
+  section 128054 129614 functions for stack-like objects
+  section 128099 128761 metamethods
+  section 128761 129156 each
+  section 129156 129302 all
+  section 129302 129451 count
+  section 129451 129614 index
+  section 129614 296612 general rules on garbage collection
+  section 292975 296612 generic evp parameter getter/setter
+  section 293707 293930 gettable_params
+  section 293930 294941 settable_params
+  section 294941 296091 get_param
+  section 296091 296612 set_params
+  section 296612 297103 code generation
+  section 297103 298520 compatibility
+  section 298520 298735 credits
+  section 298735 300189 copyright and license
+  section 300189 300987 see also
 
-dist lua-resty-redis-0.33
+dist lua-resty-redis-0.34
   aliases resty.redis
-  modules lua-resty-redis-0.33
+  modules lua-resty-redis-0.34
 
-module lua-resty-redis-0.33
+module lua-resty-redis-0.34
   aliases resty.redis
   section 18 117 name
   section 117 179 status
   section 179 590 description
-  section 590 4092 synopsis
-  section 4092 16767 methods
-  section 6239 6385 new
-  section 6385 10027 connect
-  section 10027 10289 set_timeout
-  section 10289 10702 set_timeouts
-  section 10702 11418 set_keepalive
-  section 11418 11997 get_reused_times
-  section 11997 12214 close
-  section 12214 12873 init_pipeline
-  section 12873 13272 commit_pipeline
-  section 13272 13578 cancel_pipeline
-  section 13578 13957 hmset
-  section 13957 14167 array_to_hash
-  section 14167 15844 read_reply
-  section 15844 16767 add_commands
-  section 16767 17828 redis authentication
-  section 17828 19182 redis transactions
-  section 19182 20108 redis module
-  section 20108 20695 load balancing and failover
-  section 20695 21087 debugging
-  section 21087 21634 automatic error logging
-  section 21634 24121 check list for issues
-  section 24121 25008 limitations
-  section 25008 25504 installation - build from source
-  section 25504 26262 installation notes
-  section 26262 26278 todo
-  section 26278 26565 community
-  section 26299 26435 english mailing list
-  section 26435 26565 chinese mailing list
-  section 26565 26814 bugs and patches
-  section 26814 26912 author
-  section 26912 28394 copyright and license
-  section 28394 28772 see also
+  section 590 4287 synopsis
+  section 4287 21026 methods
+  section 6817 6963 new
+  section 6963 13222 connect
+  section 13222 13484 set_timeout
+  section 13484 13897 set_timeouts
+  section 13897 15233 set_keepalive
+  section 15233 15812 get_reused_times
+  section 15812 16029 close
+  section 16029 16688 init_pipeline
+  section 16688 17087 commit_pipeline
+  section 17087 17393 cancel_pipeline
+  section 17393 17772 hmset
+  section 17772 18216 hmget
+  section 18216 18426 array_to_hash
+  section 18426 20103 read_reply
+  section 20103 21026 add_commands
+  section 21026 22542 redis authentication
+  section 22542 24005 redis transactions
+  section 24005 24931 redis module
+  section 24931 25518 load balancing and failover
+  section 25518 25910 debugging
+  section 25910 26457 automatic error logging
+  section 26457 28535 error handling and connection lifecycle
+  section 28535 31022 check list for issues
+  section 31022 31909 limitations
+  section 31909 32405 installation - build from source
+  section 32405 33163 installation notes
+  section 33163 33179 todo
+  section 33179 33466 community
+  section 33200 33336 english mailing list
+  section 33336 33466 chinese mailing list
+  section 33466 33715 bugs and patches
+  section 33715 33813 author
+  section 33813 35295 copyright and license
+  section 35295 35673 see also
 
 dist lua-resty-rsa-1.1.1
   aliases resty.rsa
@@ -5800,11 +5891,11 @@ module lua-resty-shell-0.03
   section 2863 2936 author
   section 2936 4601 copyright & licenses
 
-dist lua-resty-signal-0.04
+dist lua-resty-signal-0.05
   aliases resty.signal
-  modules lua-resty-signal-0.04
+  modules lua-resty-signal-0.05
 
-module lua-resty-signal-0.04
+module lua-resty-signal-0.05
   aliases resty.signal
   section 18 114 name
   section 114 605 synopsis
@@ -5814,11 +5905,11 @@ module lua-resty-signal-0.04
   section 1580 1653 author
   section 1653 3317 copyright & licenses
 
-dist lua-resty-string-0.17
+dist lua-resty-string-0.19
   aliases resty.string
-  modules lua-resty-string-0.17
+  modules lua-resty-string-0.19
 
-module lua-resty-string-0.17
+module lua-resty-string-0.19
   aliases resty.string
   section 18 118 name
   section 118 268 status
@@ -5843,11 +5934,11 @@ module lua-resty-upload-0.11
   section 6309 7803 copyright and license
   section 7803 8253 see also
 
-dist lua-resty-upstream-healthcheck-0.09
+dist lua-resty-upstream-healthcheck-0.10
   aliases resty.upstream.healthcheck
-  modules lua-resty-upstream-healthcheck-0.09
+  modules lua-resty-upstream-healthcheck-0.10
 
-module lua-resty-upstream-healthcheck-0.09
+module lua-resty-upstream-healthcheck-0.10
   aliases resty.upstream.healthcheck
   section 18 108 name
   section 108 204 status
@@ -5868,58 +5959,58 @@ module lua-resty-upstream-healthcheck-0.09
   section 8409 9863 copyright and license
   section 9863 10111 see also
 
-dist lua-resty-websocket-0.13
+dist lua-resty-websocket-0.16
   aliases resty.websocket
-  modules lua-resty-websocket-0.13
+  modules lua-resty-websocket-0.16
 
-module lua-resty-websocket-0.13
+module lua-resty-websocket-0.16
   aliases resty.websocket
   section 18 107 name
   section 107 169 status
   section 169 610 description
   section 610 2874 synopsis
-  section 2874 18792 modules
-  section 2893 7709 resty.websocket.server
-  section 3020 7709 methods
-  section 3040 4408 new
-  section 4408 4540 set_timeout
-  section 4540 4833 send_text
-  section 4833 5132 send_binary
-  section 5132 5542 send_ping
-  section 5542 5877 send_pong
-  section 5877 6323 send_close
-  section 6323 6950 send_frame
-  section 6950 7709 recv_frame
-  section 7709 18166 resty.websocket.client
-  section 8750 18166 methods
-  section 8770 10002 client:new
-  section 10002 15720 client:connect
-  section 15720 15905 client:close
-  section 15905 16637 client:set_keepalive
-  section 16637 16780 client:set_timeout
-  section 16780 16932 client:send_text
-  section 16932 17090 client:send_binary
-  section 17090 17281 client:send_ping
-  section 17281 17472 client:send_pong
-  section 17472 17673 client:send_close
-  section 17673 18011 client:send_frame
-  section 18011 18166 client:recv_frame
-  section 18166 18792 resty.websocket.protocol
-  section 18299 18792 methods
-  section 18319 18482 protocol.recv_frame
-  section 18482 18630 protocol.build_frame
-  section 18630 18792 protocol.send_frame
-  section 18792 19292 automatic error logging
-  section 19292 20086 limitations
-  section 20086 21141 installation
-  section 21141 21157 todo
-  section 21157 21444 community
-  section 21178 21314 english mailing list
-  section 21314 21444 chinese mailing list
-  section 21444 21743 bugs and patches
-  section 21743 21841 author
-  section 21841 23323 copyright and license
-  section 23323 23944 see also
+  section 2874 19986 modules
+  section 2893 8021 resty.websocket.server
+  section 3020 8021 methods
+  section 3040 4590 new
+  section 4590 4722 set_timeout
+  section 4722 5015 send_text
+  section 5015 5314 send_binary
+  section 5314 5724 send_ping
+  section 5724 6059 send_pong
+  section 6059 6505 send_close
+  section 6505 7132 send_frame
+  section 7132 8021 recv_frame
+  section 8021 19112 resty.websocket.client
+  section 9062 19112 methods
+  section 9082 10314 client:new
+  section 10314 16567 client:connect
+  section 16567 16752 client:close
+  section 16752 17583 client:set_keepalive
+  section 17583 17726 client:set_timeout
+  section 17726 17878 client:send_text
+  section 17878 18036 client:send_binary
+  section 18036 18227 client:send_ping
+  section 18227 18418 client:send_pong
+  section 18418 18619 client:send_close
+  section 18619 18957 client:send_frame
+  section 18957 19112 client:recv_frame
+  section 19112 19986 resty.websocket.protocol
+  section 19245 19986 methods
+  section 19265 19676 protocol.recv_frame
+  section 19676 19824 protocol.build_frame
+  section 19824 19986 protocol.send_frame
+  section 19986 20486 automatic error logging
+  section 20486 21280 limitations
+  section 21280 22335 installation
+  section 22335 22351 todo
+  section 22351 22638 community
+  section 22372 22508 english mailing list
+  section 22508 22638 chinese mailing list
+  section 22638 22937 bugs and patches
+  section 22937 23035 author
+  section 23035 24517 copyright and license
+  section 24517 25138 see also
 
 dist lua-tablepool-0.03
   aliases tablepool
@@ -5943,11 +6034,11 @@ module lua-tablepool-0.03
   section 3591 3689 author
   section 3689 5141 copyright and license
 
-dist memc-nginx-module-0.20
+dist memc-nginx-module-0.21
   aliases ngx_memc ngx_http_memc_module
-  modules memc-nginx-module-0.20
+  modules memc-nginx-module-0.21
 
-module memc-nginx-module-0.20
+module memc-nginx-module-0.21
   aliases ngx_memc
   section 18 262 name
   section 262 400 version
@@ -5998,11 +6089,11 @@ module memc-nginx-module-0.20
 dist ngx_coolkit-0.2
   aliases ngx_coolkit_module
 
-dist ngx_devel_kit-0.3.4
+dist ngx_devel_kit-0.3.6
   aliases ngx_devel_kit
-  modules ngx_devel_kit-0.3.4 readme_auto_lib
+  modules ngx_devel_kit-0.3.6 readme_auto_lib
 
-module ngx_devel_kit-0.3.4
+module ngx_devel_kit-0.3.6
   section 18 61 name
   section 61 1008 synopsis
   section 1008 1145 status
@@ -6015,11 +6106,12 @@ module ngx_devel_kit-0.3.4
   section 3004 4267 usage for developers
   section 3825 4267 warning: using ndk_all
   section 4267 5011 modules using ndk
-  section 5011 5336 todo
-  section 5336 6883 license
-  section 6883 7138 contributing / feedback
-  section 7138 7199 author
-  section 7199 7329 special thanks
+  section 5011 5703 tests
+  section 5703 6028 todo
+  section 6028 7575 license
+  section 7575 7830 contributing / feedback
+  section 7830 7891 author
+  section 7891 8021 special thanks
 
 module readme_auto_lib
   section 18 701 nginx auto lib core
@@ -6046,15 +6138,15 @@ module readme_auto_lib
   section 16888 16914 license
   section 16914 16987 copyright
 
-dist ngx_lua-0.10.31rc5
+dist ngx_lua-0.10.32rc7
   aliases ngx_http_lua_module
-  modules .github.issue_template .github.pull_request_template ngx_lua-0.10.31rc5
+  modules .github.issue_template .github.pull_request_template ngx_lua-0.10.32rc7
 
 module .github.issue_template
 
 module .github.pull_request_template
 
-module ngx_lua-0.10.31rc5
+module ngx_lua-0.10.32rc7
   section 18 345 name
   section 345 380 status
   section 380 530 version
@@ -6062,289 +6154,289 @@ module ngx_lua-0.10.31rc5
   section 2043 5760 synopsis
   section 5760 9224 description
   section 9224 10629 typical uses
-  section 10629 11387 nginx compatibility
-  section 11387 16306 installation
-  section 14654 15235 building as a dynamic module
-  section 15235 16306 c macro configurations
-  section 16306 16593 community
-  section 16327 16463 english mailing list
-  section 16463 16593 chinese mailing list
-  section 16593 16762 code repository
-  section 16762 17027 bugs and patches
-  section 17027 18472 luajit bytecode support
-  section 18472 18881 system environment variable support
-  section 18881 19973 http 1.0 support
-  section 19973 23077 statically linking pure lua modules
-  section 23077 26078 data sharing within an nginx worker
-  section 26078 36665 known issues
-  section 26102 26526 tcp socket connect operation issues
-  section 26526 27120 lua coroutine yielding/resuming
-  section 27120 29832 lua variable scope
-  section 29832 30967 locations configured by subrequest directives of other modules
-  section 30967 31765 cosockets not available everywhere
-  section 31765 35525 special escaping sequences
-  section 35525 35784 mixing with ssi not supported
-  section 35784 35980 spdy mode not fully supported
-  section 35980 36665 missing data on short circuited requests
-  section 36665 37645 todo
-  section 37645 37811 changes
-  section 37811 38252 build and test
-  section 38252 41256 test suite
-  section 41256 42839 copyright and license
-  section 42839 45703 see also
-  section 45703 154767 directives
-  section 49218 49744 lua_load_resty_core
-  section 49744 52153 lua_capture_error_log
-  section 52153 52753 lua_use_default_type
-  section 52753 54087 lua_malloc_trim
-  section 54087 55968 lua_code_cache
-  section 55968 56516 lua_thread_cache_max_entries
-  section 56516 57804 lua_regex_cache_max_entries
-  section 57804 58495 lua_regex_match_limit
-  section 58495 59169 lua_package_path
-  section 59169 59844 lua_package_cpath
-  section 59844 60433 init_by_lua
-  section 60433 64784 init_by_lua_block
-  section 64784 65370 init_by_lua_file
-  section 65370 66101 init_worker_by_lua
-  section 66101 67615 init_worker_by_lua_block
-  section 67615 68042 init_worker_by_lua_file
-  section 68042 68835 exit_worker_by_lua_block
-  section 68835 69168 exit_worker_by_lua_file
-  section 69168 70148 set_by_lua
-  section 70148 72983 set_by_lua_block
-  section 72983 74207 set_by_lua_file
-  section 74207 75936 precontent_by_lua_block
-  section 75936 77301 precontent_by_lua_file
-  section 77301 77855 content_by_lua
-  section 77855 78683 content_by_lua_block
-  section 78683 80429 content_by_lua_file
-  section 80429 82325 server_rewrite_by_lua_block
-  section 82325 83433 server_rewrite_by_lua_file
-  section 83433 83980 rewrite_by_lua
-  section 83980 88306 rewrite_by_lua_block
-  section 88306 89674 rewrite_by_lua_file
-  section 89674 90215 access_by_lua
-  section 90215 92828 access_by_lua_block
-  section 92828 94049 access_by_lua_file
-  section 94049 94698 header_filter_by_lua
-  section 94698 95709 header_filter_by_lua_block
-  section 95709 96403 header_filter_by_lua_file
-  section 96403 97046 body_filter_by_lua
-  section 97046 100568 body_filter_by_lua_block
-  section 100568 101255 body_filter_by_lua_file
-  section 101255 101864 log_by_lua
-  section 101864 104106 log_by_lua_block
-  section 104106 104754 log_by_lua_file
-  section 104754 107098 balancer_by_lua_block
-  section 107098 107735 balancer_by_lua_file
-  section 107735 108489 balancer_keepalive
-  section 108489 110446 lua_need_request_body
-  section 110446 115106 ssl_client_hello_by_lua_block
-  section 115106 116415 ssl_client_hello_by_lua_file
-  section 116415 120805 ssl_certificate_by_lua_block
-  section 120805 122084 ssl_certificate_by_lua_file
-  section 122084 125282 ssl_session_fetch_by_lua_block
-  section 125282 126101 ssl_session_fetch_by_lua_file
-  section 126101 127742 ssl_session_store_by_lua_block
-  section 127742 128560 ssl_session_store_by_lua_file
-  section 128560 133548 proxy_ssl_certificate_by_lua_block
-  section 133548 134213 proxy_ssl_certificate_by_lua_file
-  section 134213 136369 proxy_ssl_verify_by_lua_block
-  section 136369 137011 proxy_ssl_verify_by_lua_file
-  section 137011 137782 lua_shared_dict
-  section 137782 138417 lua_socket_connect_timeout
-  section 138417 139025 lua_socket_send_timeout
-  section 139025 139260 lua_socket_send_lowat
-  section 139260 139989 lua_socket_read_timeout
-  section 139989 140531 lua_socket_buffer_size
-  section 140531 141380 lua_socket_pool_size
-  section 141380 142120 lua_socket_keepalive_timeout
-  section 142120 142664 lua_socket_log_errors
-  section 142664 143131 lua_ssl_ciphers
-  section 143131 143478 lua_ssl_crl
-  section 143478 144080 lua_ssl_protocols
-  section 144080 144596 lua_ssl_certificate
-  section 144596 145206 lua_ssl_certificate_key
-  section 145206 145624 lua_ssl_trusted_certificate
-  section 145624 146011 lua_ssl_verify_depth
-  section 146011 146344 lua_ssl_key_log
-  section 146344 147330 lua_ssl_conf_command
-  section 147330 147810 lua_upstream_skip_openssl_default_verify
-  section 147810 148751 lua_http10_buffering
-  section 148751 149226 rewrite_by_lua_no_postpone
-  section 149226 149692 access_by_lua_no_postpone
-  section 149692 150118 precontent_by_lua_no_postpone
-  section 150118 150567 lua_transform_underscores_in_response_headers
-  section 150567 152577 lua_check_client_abort
-  section 152577 153041 lua_max_pending_timers
-  section 153041 153670 lua_max_running_timers
-  section 153670 154044 lua_sa_restart
-  section 154044 154767 lua_worker_thread_vm_pool_size
-  section 154767 394135 nginx api for lua
-  section 159699 161357 introduction
-  section 161357 162490 ngx.arg
-  section 162490 164521 ngx.var.variable
-  section 164521 165561 core constants
-  section 165561 166699 http method constants
-  section 166699 169359 http status constants
-  section 169359 169999 nginx log level constants
-  section 169999 171183 print
-  section 171183 175548 ngx.ctx
-  section 175548 187709 ngx.location.capture
-  section 187709 189665 ngx.location.capture_multi
-  section 189665 190232 ngx.status
-  section 190232 193120 ngx.header.header
-  section 193120 194227 ngx.resp.get_headers
-  section 194227 194795 ngx.req.is_internal
-  section 194795 195515 ngx.req.start_time
-  section 195515 195962 ngx.req.http_version
-  section 195962 196883 ngx.req.raw_header
-  section 196883 197486 ngx.req.get_method
-  section 197486 198055 ngx.req.set_method
-  section 198055 201215 ngx.req.set_uri
-  section 201215 202665 ngx.req.set_uri_args
-  section 202665 205553 ngx.req.get_uri_args
-  section 205553 208580 ngx.req.get_post_args
-  section 208580 211182 ngx.req.get_headers
-  section 211182 213153 ngx.req.set_header
-  section 213153 213590 ngx.req.clear_header
-  section 213590 215319 ngx.req.read_body
-  section 215319 215877 ngx.req.discard_body
-  section 215877 217446 ngx.req.get_body_data
-  section 217446 218738 ngx.req.get_body_file
-  section 218738 219855 ngx.req.set_body_data
-  section 219855 221154 ngx.req.set_body_file
-  section 221154 223154 ngx.req.init_body
-  section 223154 224337 ngx.req.append_body
-  section 224337 225183 ngx.req.finish_body
-  section 225183 227913 ngx.req.socket
-  section 227913 230237 ngx.exec
-  section 230237 232494 ngx.redirect
-  section 232494 233027 ngx.send_headers
-  section 233027 233336 ngx.headers_sent
-  section 233336 234906 ngx.print
-  section 234906 235096 ngx.say
-  section 235096 236359 ngx.log
-  section 236359 237720 ngx.flush
-  section 237720 239927 ngx.exit
-  section 239927 241803 ngx.eof
-  section 241803 242366 ngx.sleep
-  section 242366 243297 ngx.escape_uri
-  section 243297 244232 ngx.unescape_uri
-  section 244232 245323 ngx.encode_args
-  section 245323 246531 ngx.decode_args
-  section 246531 247355 ngx.encode_base64
-  section 247355 248180 ngx.decode_base64
-  section 248180 249064 ngx.decode_base64mime
-  section 249064 249893 ngx.crc32_short
-  section 249893 250723 ngx.crc32_long
-  section 250723 251909 ngx.hmac_sha1
-  section 251909 252617 ngx.md5
-  section 252617 253142 ngx.md5_bin
-  section 253142 253791 ngx.sha1_bin
-  section 253791 254277 ngx.quote_sql_str
-  section 254277 254857 ngx.today
-  section 254857 255514 ngx.time
-  section 255514 256298 ngx.now
-  section 256298 256905 ngx.update_time
-  section 256905 257572 ngx.localtime
-  section 257572 258233 ngx.utctime
-  section 258233 258929 ngx.cookie_time
-  section 258929 259668 ngx.http_time
-  section 259668 260381 ngx.parse_http_time
-  section 260381 260701 ngx.is_subrequest
-  section 260701 267521 ngx.re.match
-  section 267521 269929 ngx.re.find
-  section 269929 272390 ngx.re.gmatch
-  section 272390 275215 ngx.re.sub
-  section 275215 276416 ngx.re.gsub
-  section 276416 279052 ngx.shared.dict
-  section 279052 280359 ngx.shared.dict.get
-  section 280359 281180 ngx.shared.dict.get_stale
-  section 281180 284697 ngx.shared.dict.set
-  section 284697 285483 ngx.shared.dict.safe_set
-  section 285483 286353 ngx.shared.dict.add
-  section 286353 287139 ngx.shared.dict.safe_add
-  section 287139 288013 ngx.shared.dict.replace
-  section 288013 288675 ngx.shared.dict.delete
-  section 288675 291748 ngx.shared.dict.incr
-  section 291748 292894 ngx.shared.dict.lpush
-  section 292894 293551 ngx.shared.dict.rpush
-  section 293551 294337 ngx.shared.dict.lpop
-  section 294337 295122 ngx.shared.dict.rpop
-  section 295122 295929 ngx.shared.dict.llen
-  section 295929 297468 ngx.shared.dict.ttl
-  section 297468 298930 ngx.shared.dict.expire
-  section 298930 299657 ngx.shared.dict.flush_all
-  section 299657 300607 ngx.shared.dict.flush_expired
-  section 300607 301602 ngx.shared.dict.get_keys
-  section 301602 302662 ngx.shared.dict.capacity
-  section 302662 304466 ngx.shared.dict.free_space
-  section 304466 305299 ngx.socket.udp
-  section 305299 306307 udpsock:bind
-  section 306307 308913 udpsock:setpeername
-  section 308913 309722 udpsock:send
-  section 309722 311115 udpsock:receive
-  section 311115 311805 udpsock:close
-  section 311805 312319 udpsock:settimeout
-  section 312319 312551 ngx.socket.stream
-  section 312551 315169 ngx.socket.tcp
-  section 315169 316483 tcpsock:bind
-  section 316483 321900 tcpsock:connect
-  section 321900 322264 tcpsock:getfd
-  section 322264 323899 tcpsock:setclientcert
-  section 323899 325341 tcpsock:settrustedstore
-  section 325341 327796 tcpsock:sslhandshake
-  section 327796 328625 tcpsock:getsslpointer
-  section 328625 329442 tcpsock:getsslctx
-  section 329442 330436 tcpsock:getsslsession
-  section 330436 331913 tcpsock:send
-  section 331913 334260 tcpsock:receive
-  section 334260 335750 tcpsock:receiveany
-  section 335750 340232 tcpsock:receiveuntil
-  section 340232 341151 tcpsock:close
-  section 341151 341979 tcpsock:settimeout
-  section 341979 342967 tcpsock:settimeouts
-  section 342967 346457 tcpsock:setoption
-  section 346457 349277 tcpsock:setkeepalive
-  section 349277 350115 tcpsock:getreusedtimes
-  section 350115 350935 ngx.socket.connect
-  section 350935 352596 ngx.get_phase
-  section 352596 358818 ngx.thread.spawn
-  section 358818 361798 ngx.thread.wait
-  section 361798 362544 ngx.thread.kill
-  section 362544 364336 ngx.on_abort
-  section 364336 372057 ngx.timer.at
-  section 372057 373173 ngx.timer.every
-  section 373173 373743 ngx.timer.running_count
-  section 373743 374303 ngx.timer.pending_count
-  section 374303 374980 ngx.config.subsystem
-  section 374980 375484 ngx.config.debug
-  section 375484 376094 ngx.config.prefix
-  section 376094 376659 ngx.config.nginx_version
-  section 376659 377090 ngx.config.nginx_configure
-  section 377090 377613 ngx.config.ngx_lua_version
-  section 377613 378208 ngx.worker.exiting
-  section 378208 378828 ngx.worker.pid
-  section 378828 379419 ngx.worker.pids
-  section 379419 379998 ngx.worker.count
-  section 379998 380708 ngx.worker.id
-  section 380708 381635 ngx.semaphore
-  section 381635 382274 ngx.balancer
-  section 382274 382834 ngx.ssl
-  section 382834 383570 ngx.ocsp
-  section 383570 386252 ndk.set_var.directive
-  section 386252 387012 coroutine.create
-  section 387012 387789 coroutine.resume
-  section 387789 388521 coroutine.yield
-  section 388521 389189 coroutine.wrap
-  section 389189 389800 coroutine.running
-  section 389800 390413 coroutine.status
-  section 390413 394135 ngx.run_worker_thread
-  section 394135 394643 obsolete sections
-  section 394320 394419 special pcre sequences
-  section 394419 394643 lua/luajit bytecode support
+  section 10629 11467 nginx compatibility
+  section 11467 16386 installation
+  section 14734 15315 building as a dynamic module
+  section 15315 16386 c macro configurations
+  section 16386 16673 community
+  section 16407 16543 english mailing list
+  section 16543 16673 chinese mailing list
+  section 16673 16842 code repository
+  section 16842 17107 bugs and patches
+  section 17107 18552 luajit bytecode support
+  section 18552 18961 system environment variable support
+  section 18961 20053 http 1.0 support
+  section 20053 23157 statically linking pure lua modules
+  section 23157 26158 data sharing within an nginx worker
+  section 26158 36745 known issues
+  section 26182 26606 tcp socket connect operation issues
+  section 26606 27200 lua coroutine yielding/resuming
+  section 27200 29912 lua variable scope
+  section 29912 31047 locations configured by subrequest directives of other modules
+  section 31047 31845 cosockets not available everywhere
+  section 31845 35605 special escaping sequences
+  section 35605 35864 mixing with ssi not supported
+  section 35864 36060 spdy mode not fully supported
+  section 36060 36745 missing data on short circuited requests
+  section 36745 37725 todo
+  section 37725 37891 changes
+  section 37891 38332 build and test
+  section 38332 41336 test suite
+  section 41336 42919 copyright and license
+  section 42919 45783 see also
+  section 45783 154847 directives
+  section 49298 49824 lua_load_resty_core
+  section 49824 52233 lua_capture_error_log
+  section 52233 52833 lua_use_default_type
+  section 52833 54167 lua_malloc_trim
+  section 54167 56048 lua_code_cache
+  section 56048 56596 lua_thread_cache_max_entries
+  section 56596 57884 lua_regex_cache_max_entries
+  section 57884 58575 lua_regex_match_limit
+  section 58575 59249 lua_package_path
+  section 59249 59924 lua_package_cpath
+  section 59924 60513 init_by_lua
+  section 60513 64864 init_by_lua_block
+  section 64864 65450 init_by_lua_file
+  section 65450 66181 init_worker_by_lua
+  section 66181 67695 init_worker_by_lua_block
+  section 67695 68122 init_worker_by_lua_file
+  section 68122 68915 exit_worker_by_lua_block
+  section 68915 69248 exit_worker_by_lua_file
+  section 69248 70228 set_by_lua
+  section 70228 73063 set_by_lua_block
+  section 73063 74287 set_by_lua_file
+  section 74287 76016 precontent_by_lua_block
+  section 76016 77381 precontent_by_lua_file
+  section 77381 77935 content_by_lua
+  section 77935 78763 content_by_lua_block
+  section 78763 80509 content_by_lua_file
+  section 80509 82405 server_rewrite_by_lua_block
+  section 82405 83513 server_rewrite_by_lua_file
+  section 83513 84060 rewrite_by_lua
+  section 84060 88386 rewrite_by_lua_block
+  section 88386 89754 rewrite_by_lua_file
+  section 89754 90295 access_by_lua
+  section 90295 92908 access_by_lua_block
+  section 92908 94129 access_by_lua_file
+  section 94129 94778 header_filter_by_lua
+  section 94778 95789 header_filter_by_lua_block
+  section 95789 96483 header_filter_by_lua_file
+  section 96483 97126 body_filter_by_lua
+  section 97126 100648 body_filter_by_lua_block
+  section 100648 101335 body_filter_by_lua_file
+  section 101335 101944 log_by_lua
+  section 101944 104186 log_by_lua_block
+  section 104186 104834 log_by_lua_file
+  section 104834 107178 balancer_by_lua_block
+  section 107178 107815 balancer_by_lua_file
+  section 107815 108569 balancer_keepalive
+  section 108569 110526 lua_need_request_body
+  section 110526 115186 ssl_client_hello_by_lua_block
+  section 115186 116495 ssl_client_hello_by_lua_file
+  section 116495 120885 ssl_certificate_by_lua_block
+  section 120885 122164 ssl_certificate_by_lua_file
+  section 122164 125362 ssl_session_fetch_by_lua_block
+  section 125362 126181 ssl_session_fetch_by_lua_file
+  section 126181 127822 ssl_session_store_by_lua_block
+  section 127822 128640 ssl_session_store_by_lua_file
+  section 128640 133628 proxy_ssl_certificate_by_lua_block
+  section 133628 134293 proxy_ssl_certificate_by_lua_file
+  section 134293 136449 proxy_ssl_verify_by_lua_block
+  section 136449 137091 proxy_ssl_verify_by_lua_file
+  section 137091 137862 lua_shared_dict
+  section 137862 138497 lua_socket_connect_timeout
+  section 138497 139105 lua_socket_send_timeout
+  section 139105 139340 lua_socket_send_lowat
+  section 139340 140069 lua_socket_read_timeout
+  section 140069 140611 lua_socket_buffer_size
+  section 140611 141460 lua_socket_pool_size
+  section 141460 142200 lua_socket_keepalive_timeout
+  section 142200 142744 lua_socket_log_errors
+  section 142744 143211 lua_ssl_ciphers
+  section 143211 143558 lua_ssl_crl
+  section 143558 144160 lua_ssl_protocols
+  section 144160 144676 lua_ssl_certificate
+  section 144676 145286 lua_ssl_certificate_key
+  section 145286 145704 lua_ssl_trusted_certificate
+  section 145704 146091 lua_ssl_verify_depth
+  section 146091 146424 lua_ssl_key_log
+  section 146424 147410 lua_ssl_conf_command
+  section 147410 147890 lua_upstream_skip_openssl_default_verify
+  section 147890 148831 lua_http10_buffering
+  section 148831 149306 rewrite_by_lua_no_postpone
+  section 149306 149772 access_by_lua_no_postpone
+  section 149772 150198 precontent_by_lua_no_postpone
+  section 150198 150647 lua_transform_underscores_in_response_headers
+  section 150647 152657 lua_check_client_abort
+  section 152657 153121 lua_max_pending_timers
+  section 153121 153750 lua_max_running_timers
+  section 153750 154124 lua_sa_restart
+  section 154124 154847 lua_worker_thread_vm_pool_size
+  section 154847 394340 nginx api for lua
+  section 159779 161437 introduction
+  section 161437 162570 ngx.arg
+  section 162570 164601 ngx.var.variable
+  section 164601 165641 core constants
+  section 165641 166779 http method constants
+  section 166779 169439 http status constants
+  section 169439 170079 nginx log level constants
+  section 170079 171263 print
+  section 171263 175628 ngx.ctx
+  section 175628 187789 ngx.location.capture
+  section 187789 189745 ngx.location.capture_multi
+  section 189745 190312 ngx.status
+  section 190312 193200 ngx.header.header
+  section 193200 194307 ngx.resp.get_headers
+  section 194307 194875 ngx.req.is_internal
+  section 194875 195595 ngx.req.start_time
+  section 195595 196042 ngx.req.http_version
+  section 196042 196963 ngx.req.raw_header
+  section 196963 197566 ngx.req.get_method
+  section 197566 198135 ngx.req.set_method
+  section 198135 201420 ngx.req.set_uri
+  section 201420 202870 ngx.req.set_uri_args
+  section 202870 205758 ngx.req.get_uri_args
+  section 205758 208785 ngx.req.get_post_args
+  section 208785 211387 ngx.req.get_headers
+  section 211387 213358 ngx.req.set_header
+  section 213358 213795 ngx.req.clear_header
+  section 213795 215524 ngx.req.read_body
+  section 215524 216082 ngx.req.discard_body
+  section 216082 217651 ngx.req.get_body_data
+  section 217651 218943 ngx.req.get_body_file
+  section 218943 220060 ngx.req.set_body_data
+  section 220060 221359 ngx.req.set_body_file
+  section 221359 223359 ngx.req.init_body
+  section 223359 224542 ngx.req.append_body
+  section 224542 225388 ngx.req.finish_body
+  section 225388 228118 ngx.req.socket
+  section 228118 230442 ngx.exec
+  section 230442 232699 ngx.redirect
+  section 232699 233232 ngx.send_headers
+  section 233232 233541 ngx.headers_sent
+  section 233541 235111 ngx.print
+  section 235111 235301 ngx.say
+  section 235301 236564 ngx.log
+  section 236564 237925 ngx.flush
+  section 237925 240132 ngx.exit
+  section 240132 242008 ngx.eof
+  section 242008 242571 ngx.sleep
+  section 242571 243502 ngx.escape_uri
+  section 243502 244437 ngx.unescape_uri
+  section 244437 245528 ngx.encode_args
+  section 245528 246736 ngx.decode_args
+  section 246736 247560 ngx.encode_base64
+  section 247560 248385 ngx.decode_base64
+  section 248385 249269 ngx.decode_base64mime
+  section 249269 250098 ngx.crc32_short
+  section 250098 250928 ngx.crc32_long
+  section 250928 252114 ngx.hmac_sha1
+  section 252114 252822 ngx.md5
+  section 252822 253347 ngx.md5_bin
+  section 253347 253996 ngx.sha1_bin
+  section 253996 254482 ngx.quote_sql_str
+  section 254482 255062 ngx.today
+  section 255062 255719 ngx.time
+  section 255719 256503 ngx.now
+  section 256503 257110 ngx.update_time
+  section 257110 257777 ngx.localtime
+  section 257777 258438 ngx.utctime
+  section 258438 259134 ngx.cookie_time
+  section 259134 259873 ngx.http_time
+  section 259873 260586 ngx.parse_http_time
+  section 260586 260906 ngx.is_subrequest
+  section 260906 267726 ngx.re.match
+  section 267726 270134 ngx.re.find
+  section 270134 272595 ngx.re.gmatch
+  section 272595 275420 ngx.re.sub
+  section 275420 276621 ngx.re.gsub
+  section 276621 279257 ngx.shared.dict
+  section 279257 280564 ngx.shared.dict.get
+  section 280564 281385 ngx.shared.dict.get_stale
+  section 281385 284902 ngx.shared.dict.set
+  section 284902 285688 ngx.shared.dict.safe_set
+  section 285688 286558 ngx.shared.dict.add
+  section 286558 287344 ngx.shared.dict.safe_add
+  section 287344 288218 ngx.shared.dict.replace
+  section 288218 288880 ngx.shared.dict.delete
+  section 288880 291953 ngx.shared.dict.incr
+  section 291953 293099 ngx.shared.dict.lpush
+  section 293099 293756 ngx.shared.dict.rpush
+  section 293756 294542 ngx.shared.dict.lpop
+  section 294542 295327 ngx.shared.dict.rpop
+  section 295327 296134 ngx.shared.dict.llen
+  section 296134 297673 ngx.shared.dict.ttl
+  section 297673 299135 ngx.shared.dict.expire
+  section 299135 299862 ngx.shared.dict.flush_all
+  section 299862 300812 ngx.shared.dict.flush_expired
+  section 300812 301807 ngx.shared.dict.get_keys
+  section 301807 302867 ngx.shared.dict.capacity
+  section 302867 304671 ngx.shared.dict.free_space
+  section 304671 305504 ngx.socket.udp
+  section 305504 306512 udpsock:bind
+  section 306512 309118 udpsock:setpeername
+  section 309118 309927 udpsock:send
+  section 309927 311320 udpsock:receive
+  section 311320 312010 udpsock:close
+  section 312010 312524 udpsock:settimeout
+  section 312524 312756 ngx.socket.stream
+  section 312756 315374 ngx.socket.tcp
+  section 315374 316688 tcpsock:bind
+  section 316688 322105 tcpsock:connect
+  section 322105 322469 tcpsock:getfd
+  section 322469 324104 tcpsock:setclientcert
+  section 324104 325546 tcpsock:settrustedstore
+  section 325546 328001 tcpsock:sslhandshake
+  section 328001 328830 tcpsock:getsslpointer
+  section 328830 329647 tcpsock:getsslctx
+  section 329647 330641 tcpsock:getsslsession
+  section 330641 332118 tcpsock:send
+  section 332118 334465 tcpsock:receive
+  section 334465 335955 tcpsock:receiveany
+  section 335955 340437 tcpsock:receiveuntil
+  section 340437 341356 tcpsock:close
+  section 341356 342184 tcpsock:settimeout
+  section 342184 343172 tcpsock:settimeouts
+  section 343172 346662 tcpsock:setoption
+  section 346662 349482 tcpsock:setkeepalive
+  section 349482 350320 tcpsock:getreusedtimes
+  section 350320 351140 ngx.socket.connect
+  section 351140 352801 ngx.get_phase
+  section 352801 359023 ngx.thread.spawn
+  section 359023 362003 ngx.thread.wait
+  section 362003 362749 ngx.thread.kill
+  section 362749 364541 ngx.on_abort
+  section 364541 372262 ngx.timer.at
+  section 372262 373378 ngx.timer.every
+  section 373378 373948 ngx.timer.running_count
+  section 373948 374508 ngx.timer.pending_count
+  section 374508 375185 ngx.config.subsystem
+  section 375185 375689 ngx.config.debug
+  section 375689 376299 ngx.config.prefix
+  section 376299 376864 ngx.config.nginx_version
+  section 376864 377295 ngx.config.nginx_configure
+  section 377295 377818 ngx.config.ngx_lua_version
+  section 377818 378413 ngx.worker.exiting
+  section 378413 379033 ngx.worker.pid
+  section 379033 379624 ngx.worker.pids
+  section 379624 380203 ngx.worker.count
+  section 380203 380913 ngx.worker.id
+  section 380913 381840 ngx.semaphore
+  section 381840 382479 ngx.balancer
+  section 382479 383039 ngx.ssl
+  section 383039 383775 ngx.ocsp
+  section 383775 386457 ndk.set_var.directive
+  section 386457 387217 coroutine.create
+  section 387217 387994 coroutine.resume
+  section 387994 388726 coroutine.yield
+  section 388726 389394 coroutine.wrap
+  section 389394 390005 coroutine.running
+  section 390005 390618 coroutine.status
+  section 390618 394340 ngx.run_worker_thread
+  section 394340 394848 obsolete sections
+  section 394525 394624 special pcre sequences
+  section 394624 394848 lua/luajit bytecode support
 
 dist ngx_lua_upstream-0.08
   aliases ngx_http_lua_upstream_module
@@ -6368,11 +6460,11 @@ module ngx_lua_upstream-0.08
   section 8942 10396 copyright and license
   section 10396 10686 see also
 
-dist ngx_postgres-1.0
+dist ngx_postgres-1.1
   aliases ngx_postgres
-  modules ngx_postgres-1.0 todo
+  modules ngx_postgres-1.1 todo
 
-module ngx_postgres-1.0
+module ngx_postgres-1.1
   section 18 255 about
   section 255 699 status
   section 699 5823 configuration directives
@@ -6404,15 +6496,15 @@ module ngx_postgres-1.0
 
 module todo
 
-dist ngx_stream_lua-0.0.19rc4
+dist ngx_stream_lua-0.0.20rc3
   aliases ngx_stream_lua_module
-  modules dev_notes ngx_stream_lua-0.0.19rc4
+  modules dev_notes ngx_stream_lua-0.0.20rc3
 
 module dev_notes
   section 102 806 install
   section 806 1299 status
 
-module ngx_stream_lua-0.0.19rc4
+module ngx_stream_lua-0.0.20rc3
   section 19 341 name
   section 341 376 status
   section 376 539 version
@@ -6441,10 +6533,10 @@ module ngx_stream_lua-0.0.19rc4
   section 29196 30779 copyright and license
   section 30779 31030 see also
 
-dist opm-0.0.9
-  modules opm-0.0.9 web.docs.md.docs
+dist opm-0.0.12
+  modules opm-0.0.12 web.docs.md.docs
 
-module opm-0.0.9
+module opm-0.0.12
   section 18 65 name
   section 65 96 status
   section 96 1895 synopsis
@@ -6613,10 +6705,10 @@ module redis2-nginx-module-0.15
 dist redis-nginx-module-0.41
   aliases ngx_redis ngx_http_redis_module
 
-dist resty-cli-0.32
-  modules resty-cli-0.32
+dist resty-cli-0.36
+  modules resty-cli-0.36
 
-module resty-cli-0.32
+module resty-cli-0.36
   section 18 89 name
   section 89 1304 description
   section 1304 1699 videos
@@ -6627,17 +6719,17 @@ module resty-cli-0.32
   section 9186 9389 authors
   section 9389 10926 copyright and license
 
-dist set-misc-nginx-module-0.33
+dist set-misc-nginx-module-0.34
   aliases ngx_set_misc ngx_http_set_misc_module
-  modules set-misc-nginx-module-0.33
+  modules set-misc-nginx-module-0.34
 
-module set-misc-nginx-module-0.33
+module set-misc-nginx-module-0.34
   aliases ngx_set_misc
   section 19 251 name
   section 251 398 version
   section 398 3507 synopsis
   section 3507 4173 description
-  section 4173 33970 directives
+  section 4173 33971 directives
   section 4195 4755 set_if_empty
   section 4755 6412 set_quote_sql_str
   section 6412 6748 set_quote_pgsql_str
@@ -6663,28 +6755,28 @@ module set-misc-nginx-module-0.33
   section 27518 28482 set_random
   section 28482 29275 set_secure_random_alphanum
   section 29275 30060 set_secure_random_lcalpha
-  section 30060 31576 set_rotate
-  section 31576 32209 set_local_today
-  section 32209 33087 set_formatted_gmt_time
-  section 33087 33970 set_formatted_local_time
-  section 33970 34471 caveats
-  section 34471 36283 installation
-  section 35596 36283 building as a dynamic module
-  section 36283 37352 compatibility
-  section 37352 37863 report bugs
-  section 37863 38007 source repository
-  section 38007 38174 changes
-  section 38174 38965 test suite
-  section 38965 39121 getting involved
-  section 39121 39326 author
-  section 39326 40779 copyright & license
-  section 40779 40938 see also
+  section 30060 31577 set_rotate
+  section 31577 32210 set_local_today
+  section 32210 33088 set_formatted_gmt_time
+  section 33088 33971 set_formatted_local_time
+  section 33971 34472 caveats
+  section 34472 36284 installation
+  section 35597 36284 building as a dynamic module
+  section 36284 37353 compatibility
+  section 37353 37864 report bugs
+  section 37864 38008 source repository
+  section 38008 38175 changes
+  section 38175 38966 test suite
+  section 38966 39122 getting involved
+  section 39122 39327 author
+  section 39327 40780 copyright & license
+  section 40780 40939 see also
 
-dist srcache-nginx-module-0.33
+dist srcache-nginx-module-0.34
   aliases ngx_srcache ngx_http_srcache_filter_module
-  modules srcache-nginx-module-0.33
+  modules srcache-nginx-module-0.34
 
-module srcache-nginx-module-0.33
+module srcache-nginx-module-0.34
   aliases ngx_srcache
   section 18 220 name
   section 220 270 status

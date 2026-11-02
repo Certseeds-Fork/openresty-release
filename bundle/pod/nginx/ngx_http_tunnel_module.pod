@@ -653,3 +653,77 @@ C<SO_KEEPALIVE> socket option is turned on for the socket.
 
 
 
+=head2 tunnel_socket_rcvbuf
+
+
+B<syntax:> tunnel_socket_rcvbuf I<I<C<size>>>
+
+
+
+B<context:> I<http>
+
+
+B<context:> I<server>
+
+
+B<context:> I<location>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Sets the receive buffer size
+(the C<SO_RCVBUF> option)
+for outgoing connections to a backend server.
+The special value C<0> cancels the effect
+of the C<tunnel_socket_rcvbuf> directive
+inherited from the previous configuration level, which allows
+keeping the operating system’s settings in effect for the socket.
+
+
+
+
+
+
+
+=head2 tunnel_socket_sndbuf
+
+
+B<syntax:> tunnel_socket_sndbuf I<I<C<size>>>
+
+
+
+B<context:> I<http>
+
+
+B<context:> I<server>
+
+
+B<context:> I<location>
+
+
+
+This directive appeared in version 1.31.3.
+
+
+
+
+
+Sets the send buffer size
+(the C<SO_SNDBUF> option)
+for outgoing connections to a backend server.
+The special value C<0> cancels the effect
+of the C<tunnel_socket_sndbuf> directive
+inherited from the previous configuration level, which allows
+keeping the operating system’s settings in effect for the socket.
+
+
+
+
+
+
+
