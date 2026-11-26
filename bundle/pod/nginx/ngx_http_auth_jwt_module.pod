@@ -345,7 +345,7 @@ and the result was undefined for arrays.
 =head2 auth_jwt_key_cache
 
 
-B<syntax:> auth_jwt_key_cache I<I<C<time>>>
+B<syntax:> auth_jwt_key_cache I<I<C<time>> [C<refresh_on_miss>]>
 
 
 B<default:> I<0>
@@ -373,6 +373,21 @@ or from a subrequest,
 and sets caching time for them.
 Caching of keys obtained from variables is not supported.
 By default, caching of keys is disabled.
+
+
+
+
+
+The optional C<refresh_on_miss> parameter (1.31.8)
+enables reloading of the keys before the caching time expire
+if a token contains a nonempty key ID (C<kid>)
+that is not found in the cached keys:
+
+    
+    auth_jwt_key_cache 1h refresh_on_miss;
+
+
+The token is then checked using the reloaded keys.
 
 
 

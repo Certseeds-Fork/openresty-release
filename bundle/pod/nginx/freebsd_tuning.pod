@@ -81,37 +81,49 @@ When the application wants to send a data, it calls
 C<send> or C<write>
 system calls to place the data in the socket sending buffer.
 Then the kernel manages to send the data from the buffer to the client.
-In modern FreeBSD versions the default sizes of the socket receiving
-and sending buffers are respectively 64K and 32K.
-You may change them on the fly using the sysctls
+
+
+
+
+
+The initial sizes of the socket receiving and sending buffers
+are 64K and 32K respectively,
+and are set by the sysctls
 F<net.inet.tcp.recvspace> and
 F<net.inet.tcp.sendspace>.
-Of course the bigger buffer sizes may increase throughput,
-because connections may use bigger TCP sliding windows sizes.
-And on the Internet you may see recommendations to increase
-the buffer sizes to one or even several megabytes.
-However, such large buffer sizes are suitable for local networks
-or for networks under your control.
-Since on the Internet a slow network client may ask a large file
-and then it will download the file during several minutes if not hours.
-All this time the megabyte buffer will be bound to the slow client,
-although we may devote just several kilobytes to it.
+Then the kernel automatically grows the buffers of each connection
+as needed, up to the
+F<net.inet.tcp.recvbuf_max> and
+F<net.inet.tcp.sendbuf_max> values (8M by default).
+The sending buffer grows in F<net.inet.tcp.sendbuf_inc> steps
+only when it is nearly full and the client is able to accept more data,
+so the buffers of slow clients stay small,
+while fast clients may use bigger TCP window sizes
+and obtain higher throughput.
+Therefore there is no need to increase the initial buffer sizes.
 
 
 
 
 
-There is one more advantage of the large sending buffers for
-the web servers such as Apache which use the blocking IE<sol>O system calls.
-The server may place a whole large response in the sending buffer, then may
-close the connection, and let the kernel to send the response to a slow client,
-while the server is ready to serve other requests.
-You should decide what is it better to bind to a client in your case:
-a tens megabytes ApacheE<sol>mod_perl process
-or the hundreds kilobytes socket sending buffer.
-Note that nginx uses non-blocking IE<sol>O system calls
-and devotes just tens kilobytes to connections,
-therefore it does not require the large buffer sizes.
+Note that the buffers are not shrunk back on idle connections.
+If there are a lot of simultaneous connections and memory is scarce,
+the maximum amount of memory devoted to one connection can be limited by
+decreasing the F<net.inet.tcp.sendbuf_max> and
+F<net.inet.tcp.recvbuf_max> values.
+
+
+
+
+
+Setting buffer sizes explicitly with the C<sndbuf> and
+C<rcvbuf> parameters of the
+L<ngx_http_core_module> directive
+disables automatic sizing of the corresponding buffer
+for all connections accepted on the listen socket.
+Since nginx uses non-blocking IE<sol>O system calls
+and does not require large buffers to serve a lot of connections,
+these parameters are usually not needed.
 
 
 
@@ -125,6 +137,7 @@ memory chunks linked using the I<mbuf> structures.
 The mbuf size is 256 bytes and it can be used to store a small amount
 of data, for example, TCPE<sol>IP header. However, the mbufs point mostly
 to other data stored in the I<mbuf clusters> or I<jumbo clusters>,
+or directly to physical memory pages (I<unmapped mbufs>),
 and in this kind they are used as the chain links only.
 The mbuf cluster size is 2K.
 The jumbo cluster size can be equal to a CPU page size (4K for amd64),
@@ -132,74 +145,138 @@ The jumbo cluster size can be equal to a CPU page size (4K for amd64),
 The 9K and 16K jumbo clusters are used mainly in local networks with Ethernet
 frames larger than usual 1500 bytes, and they are beyond the scope of
 this article.
-The page size jumbo clusters are usually used for sending only,
-while the mbuf clusters are used for both sending and receiving.
+
+
+
+
+
+The limits of the mbufs and clusters are calculated at boot time
+from the amount of physical memory.
+The total memory available for mbufs and clusters,
+F<kern.ipc.maxmbufmem>, is a half of physical memory by default.
+The F<kern.ipc.nmbclusters> and F<kern.ipc.nmbjumbop>
+limits are calculated so that the mbuf clusters and the page size
+jumbo clusters each may take a quarter of this memory.
+For example, on a system with 16G of physical memory,
+this gives about one million mbuf clusters and
+about half a million page size jumbo clusters.
+Note that these are only limits: the memory is allocated on demand.
+These defaults are sufficient for most workloads.
+
+
+
+
 
 To see the current usage of the mbufs and clusters and their limits,
 you may run the command “C<netstat -m>”.
-Here is a sample from FreeBSD 7.2E<sol>amd64 with the default settings:
+The lines to watch are:
 
 
     
-    1477/<b>3773/5250 mbufs</b> in use (current/cache/total)
-    771/2203/<b>2974/25600 mbuf clusters</b> in use (current/cache/total/max)
-    771/1969 mbuf+clusters out of packet secondary zone in use
-       (current/cache)
-    296/863/<b>1159/12800 4k (page size) jumbo clusters</b> in use
-       (current/cache/total/max)
-    0/0/0/6400 9k jumbo clusters in use (current/cache/total/max)
-    0/0/0/3200 16k jumbo clusters in use (current/cache/total/max)
-    3095K/8801K/11896K bytes allocated to network(current/cache/total)
     0/0/0 requests for mbufs denied (mbufs/clusters/mbuf+clusters)
     0/0/0 requests for jumbo clusters denied (4k/9k/16k)
-    0/0/0 sfbufs in use (current/peak/max)
-    0 requests for sfbufs denied
-    0 requests for sfbufs delayed
-    523590 requests for I/O initiated by sendfile
-    0 calls to protocol drain routines
 
 
 
-There are 12800 page size jumbo clusters,
-therefore they can store only 50M of data.
-If you set the F<net.inet.tcp.sendspace> to 1M,
-then merely 50 slow clients will take all jumbo clusters
-requesting large files.
-
-
-
-
-
-You may increase the clusters limits on the fly using:
+Non-zero values there,
+as well as “C<kern.ipc.nmbclusters limit reached>”
+and similar messages in the kernel log,
+mean that the limits were exhausted.
+In this case the limits can be increased on the fly, for example:
 
 
     
-    sysctl kern.ipc.nmbclusters=200000
-    sysctl kern.ipc.nmbjumbop=100000
+    sysctl kern.ipc.nmbclusters=2000000
+    sysctl kern.ipc.nmbjumbop=1000000
 
 
 
-The former command increases the mbuf clusters limit
-and the latter increases page size jumbo clusters limit.
-Note that all allocated mbufs clusters will take about 440M physical memory:
-(200000 E<times> (2048 + 256)) because each mbuf cluster requires also the mbuf.
-All allocated page size jumbo clusters will take yet about 415M physical memory:
-(100000 E<times> (4096 + 256)).
-And together they may take 845M.
+The values cannot be decreased at runtime, and an attempt to set
+a value lower than the current one fails.
+The overall F<kern.ipc.maxmbufmem> limit can be changed
+only at boot time in F<E<sol>bootE<sol>loader.conf>,
+and it cannot exceed 3E<sol>4 of physical memory.
 
 
 
 
+=head1 sendfile
 
-There is way not to use the jumbo clusters while serving static files:
-the I<sendfile()> system call.
-The sendfile allows sending a file or its part to a socket directly
-without reading the parts in an application buffer.
-It creates the mbufs chain where the mbufs point to the file pages that are
-already present in FreeBSD cache memory, and passes the chain to
-the TCPE<sol>IP stack.
+
+
+The C<sendfile> system call allows sending a file or its part
+to a socket directly without reading the parts in an application buffer.
+It is enabled in nginx with the
+L<ngx_http_core_module> directive.
+The sendfile passes to the TCPE<sol>IP stack the file pages that are
+already present in FreeBSD cache memory, without copying them.
 Thus, sendfile decreases both CPU usage by omitting two memory copy operations,
-and memory usage by using the cached file pages.
+and memory usage by using the cached file pages
+instead of mbuf clusters and jumbo clusters.
+
+
+
+
+
+On platforms with a direct map of physical memory, such as amd64 and arm64,
+sendfile uses unmapped mbufs:
+each such mbuf points directly to several file pages
+(up to 5 pages on 64-bit platforms),
+so that fewer mbufs are needed and the pages need not be mapped
+into the kernel address space.
+This is controlled by the F<kern.ipc.mb_use_ext_pgs>
+sysctl, which is enabled by default on these platforms.
+For the same reason the I<sf_bufs> mappings are not used
+on these platforms, and need no tuning.
+
+
+
+
+
+When sending files from the UFS file system, sendfile does not block
+on disk IE<sol>O:
+if file pages are not in memory, it starts reading them asynchronously
+and queues them in the socket sending buffer as not yet ready data,
+which are sent as soon as the read completes.
+Note that this does not apply to ZFS:
+it caches file data in its own cache (ARC),
+the file pages are filled from it,
+and sendfile blocks while uncached data are read from disk.
+The sendfile statistics can be seen in the
+“C<netstat -m>” output.
+
+
+
+
+
+To read file pages, sendfile uses a pool of physical buffers
+of the vnode pager.
+If the pool is exhausted, sendfile blocks,
+and the process is seen in the “C<zonelimit>” state.
+The pool size can be increased with the
+F<vm.vnode_pbufs> tunable in F<E<sol>bootE<sol>loader.conf>.
+
+
+
+
+
+The kernel TLS (kTLS) allows using sendfile for SSL connections as well:
+the data are encrypted by the kernel when sending,
+which also requires unmapped mbufs.
+The kTLS support is included in the default kernel configuration
+(C<options KERN_TLS>) and is enabled by the
+F<kern.ipc.tls.enable> sysctl, which is on by default.
+In nginx, kTLS is used with OpenSSLE<nbsp>3.0 or newer built with kTLS support
+(the base system OpenSSL on amd64 and arm64 is built so by default),
+when enabled with the
+L<ngx_http_ssl_module> directive:
+
+
+    
+    ssl_conf_command  Options KTLS;
+
+
+
 
 
 
@@ -207,10 +284,61 @@ and memory usage by using the cached file pages.
 =head1 Outgoing connections
 
 
+
+Each outgoing connection, such as to a proxied server, uses
+a local port automatically chosen from the range of
+F<net.inet.ip.portrange.first> to
+F<net.inet.ip.portrange.last>,
+10000–65535 by default.
+The same local port can be used simultaneously for connections
+to different addresses and ports, thus the range limits the number
+of connections to the same proxied server.
+The connections closed by nginx are kept in the I<TIME_WAIT> state
+for 2 × F<net.inet.tcp.msl> (60 seconds by default)
+and keep using their ports.
+For connections to local addresses, the
+F<net.inet.tcp.msl_local> value is used instead,
+10 milliseconds by default.
+
+
+
+
+
+The preferred way to reduce the number of the outgoing connections
+is to use
+L<keepalive
+connections|ngx_http_upstream_module> to proxied servers.
+Otherwise, the range can be extended:
+
+
     
-    net.inet.ip.portrange.randomized=0
     net.inet.ip.portrange.first=1024
     net.inet.ip.portrange.last=65535
+
+
+
+Note that in this case the ports may clash with ports of other
+services listening on the same addresses.
+Other ways are to use several proxied server addresses or ports, or
+several local addresses with the
+L<ngx_http_proxy_module> directive.
+
+
+
+
+
+By default, the local port is chosen randomly.
+At high rates of outgoing connections, sequential port allocation
+can be used instead, so that each port is reused as late as possible:
+
+
+    
+    net.inet.ip.portrange.randomized=0
+
+
+
+Note that this makes local ports predictable,
+and thus makes spoofing attacks easier.
 
 
 
@@ -218,8 +346,23 @@ and memory usage by using the cached file pages.
 =head1 Finalizing connection
 
 
+
+When nginx closes a connection, the connection moves to the
+I<FIN_WAIT_2> state after the client acknowledges the closing,
+and stays there until the client closes the connection on its side.
+If the client never does this, for example, if it has disappeared,
+the connection is kept until it is idle for
+F<net.inet.tcp.keepcnt> × F<net.inet.tcp.keepintvl>,
+that is 10 minutes by default.
+The following setting allows dropping such connections after the
+F<net.inet.tcp.finwait2_timeout> (60 seconds by default):
+
+
     
     net.inet.tcp.fast_finwait2_recycle=1
+
+
+
 
 
 
